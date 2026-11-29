@@ -99,6 +99,39 @@
           "height": 70
         },
         "body": "Shanghai Ranking"
+      },
+      {
+        "title": "136th in the World",
+        "text": "SRMIST is ranked 136th in the world and 3rd in India in the latest UI GreenMetric World University Rankings (score 8510), up from 147th in the world and 4th in India in 2023.",
+        "badge": {
+          "src": "/assets/tiruchirappalli/accreditation/ui-greenmetric.png",
+          "alt": "UI GreenMetric World University Rankings logo",
+          "width": 211,
+          "height": 158
+        },
+        "body": "UI GreenMetric"
+      },
+      {
+        "title": "4th – Private / Self-financed",
+        "text": "SRMIST is ranked 4th among private and self-financed institutions in ARIIA 2021 (Atal Ranking of Institutions on Innovation Achievements), after placing 2nd in 2020 and 3rd in 2019.",
+        "badge": {
+          "src": "/assets/tiruchirappalli/accreditation/ariia.png",
+          "alt": "ARIIA logo",
+          "width": 255,
+          "height": 102
+        },
+        "body": "ARIIA"
+      },
+      {
+        "title": "753rd in the World",
+        "text": "SRMIST is ranked 753rd in the world and 70th in India in the SCImago Institutions Rankings 2021 – 401 in Research, 515 in Innovation and 237 in Societal impact.",
+        "badge": {
+          "src": "/assets/tiruchirappalli/accreditation/scimago-institutions-rankings.png",
+          "alt": "SCImago Institutions Rankings logo",
+          "width": 473,
+          "height": 158
+        },
+        "body": "SCImago Institutions Rankings"
       }
     ]
   },
@@ -1332,7 +1365,7 @@
     "intro": "Experience the best of Placement & Academic Excellence",
     "items": [
       {
-        "title": "Placement in the Fortune 5oo companies",
+        "title": "Placement in the Fortune 500 companies",
         "image": {
           "src": "/assets/tiruchirappalli/why/placement-fortune-500.webp",
           "alt": "Two SRMIST Tiruchirappalli students with folders outside the institute building",
@@ -1386,7 +1419,7 @@
         }
       },
       {
-        "title": "Located with in Trichy",
+        "title": "Located within Trichy",
         "image": {
           "src": "/assets/tiruchirappalli/why/located-in-trichy.webp",
           "alt": "Rockfort temple, Tiruchirappalli",

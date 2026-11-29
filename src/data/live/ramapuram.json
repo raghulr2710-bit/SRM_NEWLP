@@ -1514,7 +1514,7 @@
     "intro": "We focus on the enlightenment and enhancement of the students. We offer various facilities for the benefits of the students to make the learning environment a better place for them.",
     "items": [
       {
-        "title": "Placement in the Fortune 5oo companies",
+        "title": "Placement in the Fortune 500 companies",
         "image": {
           "src": "/assets/ramapuram/campus/why-placement-student-backpack.webp",
           "alt": "Smiling student with an SRM ID lanyard and a backpack on campus",
@@ -1523,7 +1523,7 @@
         }
       },
       {
-        "title": "Safely located with in Chennai city",
+        "title": "Safely located within Chennai city",
         "image": {
           "src": "/assets/ramapuram/infrastructure/campus-gate-buildings.webp",
           "alt": "SRM IST Ramapuram campus entrance gate and buildings beside the city road",
@@ -1878,6 +1878,139 @@
           "alt": "JPMorgan Chase",
           "width": 137,
           "height": 83
+        }
+      },
+      {
+        "name": "Ajay K M",
+        "batch": "2026 BATCH",
+        "department": "MCA",
+        "ctc": "CTC : 11.71 LPA",
+        "company": "Adobe",
+        "photo": {
+          "src": "/assets/ramapuram/placements/ajay-k-m.jpg",
+          "alt": "Ajay K M",
+          "width": 287,
+          "height": 423
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-adobe.png",
+          "alt": "Adobe",
+          "width": 109,
+          "height": 42
+        }
+      },
+      {
+        "name": "G V S Maneesh",
+        "batch": "2026 BATCH",
+        "department": "MCA",
+        "ctc": "CTC : 6.5 LPA",
+        "company": "Philips",
+        "photo": {
+          "src": "/assets/ramapuram/placements/g-v-s-maneesh.png",
+          "alt": "G V S Maneesh",
+          "width": 145,
+          "height": 143
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-philips.png",
+          "alt": "Philips",
+          "width": 100,
+          "height": 30
+        }
+      },
+      {
+        "name": "Komma Sumanvi",
+        "batch": "2027 BATCH",
+        "department": "MCA GenAI",
+        "ctc": "CTC : 7.6 LPA",
+        "company": "Deloitte",
+        "photo": {
+          "src": "/assets/ramapuram/placements/komma-sumanvi.png",
+          "alt": "Komma Sumanvi",
+          "width": 98,
+          "height": 84
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-deloitte.png",
+          "alt": "Deloitte",
+          "width": 104,
+          "height": 24
+        }
+      },
+      {
+        "name": "D Surendar",
+        "batch": "2026 BATCH",
+        "department": "M.Sc. Applied Data Science",
+        "ctc": "CTC : 5-7 LPA",
+        "company": "Launched",
+        "photo": {
+          "src": "/assets/ramapuram/placements/d-surendar.png",
+          "alt": "D Surendar",
+          "width": 91,
+          "height": 108
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-launched.png",
+          "alt": "Launched",
+          "width": 134,
+          "height": 40
+        }
+      },
+      {
+        "name": "S Rishpalakshmi",
+        "batch": "2026 BATCH",
+        "department": "BCA",
+        "ctc": "CTC : 4 LPA",
+        "company": "Corizo",
+        "photo": {
+          "src": "/assets/ramapuram/placements/s-rishpalakshmi.png",
+          "alt": "S Rishpalakshmi",
+          "width": 180,
+          "height": 179
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-corizo.png",
+          "alt": "Corizo",
+          "width": 231,
+          "height": 75
+        }
+      },
+      {
+        "name": "Yogeshwaran Paranthaman",
+        "batch": "2026 BATCH",
+        "department": "B.Com. A&F",
+        "ctc": "CTC : 4 LPA",
+        "company": "Savera National Trust",
+        "photo": {
+          "src": "/assets/ramapuram/placements/yogeshwaran-paranthaman.png",
+          "alt": "Yogeshwaran Paranthaman",
+          "width": 60,
+          "height": 72
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-savera.png",
+          "alt": "Savera National Trust",
+          "width": 108,
+          "height": 30
+        }
+      },
+      {
+        "name": "S Sanjay",
+        "batch": "2026 BATCH",
+        "department": "BCA Data Science",
+        "ctc": "CTC : 5-7 LPA",
+        "company": "Launched",
+        "photo": {
+          "src": "/assets/ramapuram/placements/s-sanjay.png",
+          "alt": "S Sanjay",
+          "width": 178,
+          "height": 209
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-launched-2.png",
+          "alt": "Launched",
+          "width": 301,
+          "height": 75
         }
       }
     ],
@@ -2314,6 +2447,18 @@
       {
         "url": "https://youtube.com/shorts/pDvOgqsGgb8",
         "title": "From the USA to SRMIST Ramapuram!"
+      },
+      {
+        "url": "https://youtube.com/shorts/OYkXAcwN_Co",
+        "title": "Library | FLABS, SRM Ramapuram"
+      },
+      {
+        "url": "https://youtube.com/shorts/I5HUr3422wk",
+        "title": "UG Placements | FLABS, SRM Ramapuram"
+      },
+      {
+        "url": "https://youtube.com/shorts/mLfF1pm4joQ",
+        "title": "Sports | FLABS, SRM Ramapuram"
       }
     ],
     "hideStories": true
