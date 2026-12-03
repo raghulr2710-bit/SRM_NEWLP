@@ -410,26 +410,17 @@ export function LiveCourses({
                                 )}
                                 {c.partTime && <span className="rounded-full bg-surface-alt px-2 py-0.5 text-xs font-semibold text-muted">Part time</span>}
                               </div>
+                              {/* closed card: duration top-right (full details show in the tiles when opened) */}
+                              {c.duration && !isOpen && (
+                                <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-xs font-medium text-muted">
+                                  <Clock aria-hidden="true" className="h-3.5 w-3.5 text-brand" />
+                                  <span className="capitalize">{c.duration}</span>
+                                </span>
+                              )}
                             </div>
                             <p title={c.title} className={`mt-2 font-display font-medium leading-[1.45] text-ink sm:mt-3 ${compactCards || name.length > 70 ? "text-[0.78125rem] tracking-tight" : name.length > 56 ? "text-[0.8125rem]" : "text-[0.9375rem]"} ${isOpen ? "" : `${name.length > 56 ? "line-clamp-3" : "line-clamp-2"} sm:min-h-[2.75rem]`}`}>
                               {name}
                             </p>
-                            {(c.duration || c.fees) && !isOpen && (
-                              <p className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-medium text-muted">
-                                {c.duration && (
-                                  <span className="inline-flex items-center gap-1">
-                                    <Clock aria-hidden="true" className="h-3.5 w-3.5 text-brand" />
-                                    <span className="capitalize">{c.duration}</span>
-                                  </span>
-                                )}
-                                {c.fees && (
-                                  <span className="inline-flex items-center gap-1">
-                                    <IndianRupee aria-hidden="true" className="h-3.5 w-3.5 text-brand" />
-                                    Fees <span className="font-semibold text-ink">{c.fees}</span>
-                                  </span>
-                                )}
-                              </p>
-                            )}
                             <AnimatePresence initial={false}>
                               {isOpen && (
                                 <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
