@@ -468,72 +468,71 @@
     "intro": "104 national and industry MoUs and 21 international MoUs – with partners such as the University of Liverpool (UK), University of Windsor (Canada), Northern Illinois University (USA) and RWTH Aachen University (Germany)."
   },
   "placements": {
-    "heading": "Our Star Achievers 2024-2025",
+    "heading": "Our Star Achievers 2026",
     "profiles": [
       {
-        "name": "Radhika Swaminathan",
-        "batch": "2025 Batch",
-        "ctc": "CTC: ₹ 30 LPA",
+        "name": "Jyothishree Rajkumar",
+        "batch": "2026 Batch",
+        "department": "B.Tech – IT",
+        "company": "Amazon",
+        "ctc": "50 LPA",
         "photo": {
-          "src": "/assets/easwari/placements/radhika-swaminathan.png",
-          "alt": "Radhika Swaminathan",
-          "width": 154,
-          "height": 154
+          "src": "/assets/easwari/placements/2026/jyothishree-rajkumar.jpg",
+          "alt": "Jyothishree Rajkumar",
+          "width": 480,
+          "height": 618
         }
       },
       {
-        "name": "Mohammed Anees",
-        "batch": "2025 Batch",
-        "ctc": "CTC: ₹ 40 LPA",
+        "name": "Gnana Pragadeesh K",
+        "batch": "2026 Batch",
+        "department": "B.Tech – IT",
+        "company": "Amazon",
+        "ctc": "50 LPA",
         "photo": {
-          "src": "/assets/easwari/placements/mohammed-anees.png",
-          "alt": "Mohammed Anees",
-          "width": 151,
-          "height": 151
+          "src": "/assets/easwari/placements/2026/gnana-pragadeesh-k.jpg",
+          "alt": "Gnana Pragadeesh K",
+          "width": 413,
+          "height": 531
         }
       },
       {
-        "name": "NARAYANA BHARATHRAJ",
-        "batch": "2025 Batch",
-        "ctc": "CTC: ₹ 40 LPA",
+        "name": "Shreya B",
+        "batch": "2026 Batch",
+        "department": "B.E – CSE",
+        "company": "Virtusa International",
+        "ctc": "50 LPA",
         "photo": {
-          "src": "/assets/easwari/placements/narayana-bharathraj.png",
-          "alt": "NARAYANA BHARATHRAJ",
-          "width": 163,
-          "height": 163
+          "src": "/assets/easwari/placements/2026/shreya-b.jpg",
+          "alt": "Shreya B",
+          "width": 252,
+          "height": 326
         }
       },
       {
-        "name": "Bhaarat Krishnan",
-        "batch": "2025 Batch",
-        "ctc": "CTC: ₹ 40 LPA",
+        "name": "Abuthahir S",
+        "batch": "2026 Batch",
+        "department": "B.E – CSE",
+        "company": "ServiceNow",
+        "ctc": "44 LPA",
         "photo": {
-          "src": "/assets/easwari/placements/bhaarat-krishnan.png",
-          "alt": "Bhaarat Krishnan",
-          "width": 159,
-          "height": 159
+          "src": "/assets/easwari/placements/2026/abuthahir-s.jpg",
+          "alt": "Abuthahir S",
+          "width": 413,
+          "height": 531
         }
       },
       {
-        "name": "Pranev SS",
-        "batch": "2025 Batch",
-        "ctc": "CTC: ₹ 47 LPA",
+        "name": "Kevin Denzil",
+        "batch": "2026 Batch",
+        "department": "B.E – CSE",
+        "company": "ServiceNow",
+        "ctc": "44 LPA",
         "photo": {
-          "src": "/assets/easwari/placements/pranev-ss.png",
-          "alt": "Pranev SS",
-          "width": 161,
-          "height": 161
-        }
-      },
-      {
-        "name": "Shreenidhi Balaji",
-        "batch": "2025 Batch",
-        "ctc": "CTC: ₹ 47 LPA",
-        "photo": {
-          "src": "/assets/easwari/placements/shreenidhi-balaji.png",
-          "alt": "Shreenidhi Balaji",
-          "width": 151,
-          "height": 151
+          "src": "/assets/easwari/placements/2026/kevin-denzil.jpg",
+          "alt": "Kevin Denzil",
+          "width": 413,
+          "height": 531
         }
       }
     ]

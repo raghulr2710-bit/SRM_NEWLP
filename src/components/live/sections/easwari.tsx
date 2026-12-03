@@ -111,57 +111,39 @@ function EasStats1({ live }: SectionProps) {
 
 type Profile = NonNullable<NonNullable<LiveData["placements"]>["profiles"]>[number];
 
+/** "50 LPA" → { amount: "50", unit: "LPA" } (falls back to the whole string). */
+function splitCtc(ctc: string) {
+  const m = ctc.replace(/^CTC\s*:?\s*/i, "").match(/^(₹?\s*[\d.,]+)\s*(.*)$/);
+  return m ? { amount: m[1].replace(/\s+/g, " "), unit: m[2] } : { amount: ctc, unit: "" };
+}
+
+/** Portrait placement card: full-height photo, maroon CTC tile overlapping it, name / programme / company below. */
 function ProfileCard({ p }: { p: Profile }) {
+  const ctc = p.ctc ? splitCtc(p.ctc) : null;
   return (
-    <article className="group flex h-full w-[17rem] flex-col overflow-hidden rounded-3xl sm:w-[19rem] border border-line bg-white text-center shadow-[0_18px_40px_-30px_rgba(60,10,20,0.5)] transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--hl)]">
-      <div className="relative h-24 overflow-hidden bg-gradient-to-br from-brand to-[var(--brand-deep)] sm:h-28">
-        <span aria-hidden="true" className="absolute inset-0 opacity-[0.12] [background-image:repeating-linear-gradient(135deg,white_0_1px,transparent_1px_12px)]" />
-        <span aria-hidden="true" className="absolute -right-6 -top-8 h-28 w-28 rounded-full border-[0.75rem] border-[var(--hl)]/35" />
+    <article className="group flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-line bg-white shadow-[0_24px_50px_-36px_rgba(60,10,20,0.55)] transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--hl)]">
+      <div className="relative aspect-[4/5] overflow-hidden bg-gradient-to-b from-surface-alt to-white">
+        <Pic img={p.photo as Img} sizes="(min-width:1024px) 260px, 70vw" className="object-top transition-transform duration-500 group-hover:scale-[1.03]" />
+        {p.batch && <span className="absolute left-3 top-3 rounded-full bg-brand px-2.5 py-1 text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-white">{p.batch}</span>}
       </div>
-      <span className="relative mx-auto -mt-16 h-32 w-32 overflow-hidden rounded-full bg-brand-soft ring-[5px] ring-white shadow-[0_14px_30px_-14px_rgba(60,10,20,0.6)]">
-        <Pic img={p.photo as Img} sizes="128px" className="object-top" />
-      </span>
-      <div className="flex flex-1 flex-col items-center px-5 pb-6 pt-4">
-        <h4 className="font-display text-xl font-semibold leading-tight text-ink">{p.name}</h4>
-        {p.batch && <p className="mt-1.5 text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-brand">{p.batch}</p>}
-        {p.department && <p className="mt-0.5 text-[0.8125rem] text-muted">{p.department}</p>}
-        {p.company && <p className="mt-0.5 truncate text-[0.8125rem] font-semibold text-ink">{p.company}</p>}
-        {p.ctc && (
-          <div className="mt-auto pt-3.5">
-            <span className="inline-block rounded-full bg-[var(--hl)] px-4 py-1.5 text-sm font-bold text-brand-ink">{p.ctc}</span>
-          </div>
-        )}
+      {ctc && (
+        <div className="relative z-[1] mx-3 -mt-8 flex items-end justify-between gap-2 rounded-2xl bg-gradient-to-br from-brand to-[var(--brand-deep)] px-4 py-3 text-white shadow-[0_14px_28px_-16px_rgba(60,10,20,0.7)]">
+          <span className="font-display text-[2rem] font-semibold leading-none tracking-tight text-[var(--hl)]">
+            {ctc.amount}
+            {ctc.unit && <span className="ml-1 text-base font-semibold text-white">{ctc.unit}</span>}
+          </span>
+          <span className="pb-0.5 text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-white/70">CTC</span>
+        </div>
+      )}
+      <div className="flex flex-1 flex-col px-4 pb-5 pt-3.5">
+        <h4 className="font-display text-lg font-semibold leading-tight text-ink">{p.name}</h4>
+        {p.department && <p className="mt-1 text-[0.8125rem] text-muted">{p.department}</p>}
       </div>
     </article>
   );
 }
 
-/** One marquee row (CSS .marquee-track: pauses on hover/focus; reduced motion wraps). */
-function MovingRow({ profiles, reverse = false, duplicateOnly = false }: { profiles: Profile[]; reverse?: boolean; duplicateOnly?: boolean }) {
-  const style = { "--marquee-duration": `${Math.max(profiles.length * 6, 30)}s`, animationDirection: reverse ? "reverse" : undefined } as CSSProperties;
-  return (
-    <div
-      aria-hidden={duplicateOnly || undefined}
-      inert={duplicateOnly || undefined}
-      className={`marquee relative overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)] motion-reduce:[mask-image:none] ${duplicateOnly ? "motion-reduce:hidden" : ""}`}
-    >
-      <ul className="marquee-track flex w-max gap-6 py-3 pr-6 motion-reduce:w-auto motion-reduce:justify-center" style={style}>
-        {profiles.map((p, i) => (
-          <li key={`a${i}`} className="shrink-0">
-            <ProfileCard p={p} />
-          </li>
-        ))}
-        {profiles.map((p, i) => (
-          <li key={`b${i}`} aria-hidden="true" inert className="shrink-0 motion-reduce:hidden">
-            <ProfileCard p={p} />
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
-
-/** Placements: Motion Studio magicui marquee — one auto-scrolling row of portrait cards (pauses on hover). */
+/** Placements: portrait cards – one row of five on desktop, swipeable row on phones. */
 function EasPlacements({ live }: SectionProps) {
   if (!live.placements) return null;
   const profiles = live.placements.profiles ?? [];
@@ -183,19 +165,15 @@ function EasPlacements({ live }: SectionProps) {
         ) : null}
       </div>
       {profiles.length ? (
-        <div className="relative space-y-3">
+        <div className="container-x relative">
           <h3 className="sr-only">Student placement profiles</h3>
-          {profiles.length >= 5 ? (
-            <MovingRow profiles={profiles} />
-          ) : (
-            <ul className="container-x flex flex-wrap justify-center gap-4">
-              {profiles.map((p) => (
-                <li key={p.name}>
-                  <ProfileCard p={p} />
-                </li>
-              ))}
-            </ul>
-          )}
+          <ul className={`no-scrollbar -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 pt-1 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 md:grid-cols-3 ${profiles.length >= 5 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
+            {profiles.map((p, i) => (
+              <Reveal as="li" key={p.name} delay={0.06 * i} className="w-[72%] shrink-0 snap-center sm:w-auto">
+                <ProfileCard p={p} />
+              </Reveal>
+            ))}
+          </ul>
         </div>
       ) : null}
     </section>
