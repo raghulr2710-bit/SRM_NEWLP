@@ -332,6 +332,8 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
           {has.rankings && <S.rankings {...sp} />}
           {live.stats2?.length ? <S.stats2 {...sp} /> : null}
           {live.highlightSlides?.length || live.facts?.length ? <S.highlights {...sp} /> : null}
+          {/* only campuses with an achievements design (default set has none) */}
+          {live.achievements?.items.length && S.achievements ? <S.achievements {...sp} /> : null}
           {has.testimonials && <S.testimonials {...sp} />}
           {has.campus && <S.campus {...sp} />}
           {has.admission && <S.admission {...sp} />}

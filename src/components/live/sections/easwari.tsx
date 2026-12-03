@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { CSSProperties } from "react";
 import {
   Award,
+  BookOpen,
   Briefcase,
   Building2,
   Camera,
@@ -12,6 +13,7 @@ import {
   Landmark,
   Mail,
   MapPin,
+  Medal,
   Phone,
   PlayCircle,
   Send,
@@ -36,7 +38,7 @@ import type { SectionProps, SectionSet } from "./types";
  * Maroon + Easwari yellow highlight; references from Motion Studio noted per section.
  */
 
-const FACT_ICONS: Record<string, LucideIcon> = { Hourglass, Users, GraduationCap, Building2, Trophy, Award };
+const FACT_ICONS: Record<string, LucideIcon> = { Hourglass, Users, GraduationCap, Building2, Trophy, Award, BookOpen };
 const STEP_ICONS: LucideIcon[] = [UserPlus, Smartphone, ClipboardList, Upload, Send];
 
 /** Promo: video left, text right (PromoVideo kept). */
@@ -236,7 +238,7 @@ function EasCollaborations({ live }: SectionProps) {
   return (
     <section id="collaborations" className="scroll-mt-10 bg-white py-12 lg:py-16">
       <div className="container-x">
-        <Heading>
+        <Heading intro={live.collaborations.intro}>
           {live.collaborations.heading}
         </Heading>
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
@@ -300,8 +302,16 @@ function EasRankings({ live }: SectionProps) {
 /** Highlights (facts): magicui number-ticker style stat tiles with a yellow top rule. */
 function EasHighlights({ live }: SectionProps) {
   if (!live.facts?.length) return null;
+  const fh = live.factsHeading;
   return (
-    <section aria-label="Highlights" className="bg-white py-12 lg:py-16">
+    <section aria-label={fh?.heading ?? "Highlights"} className="bg-white py-12 lg:py-16">
+      {fh && (
+        <div className="container-x">
+          <Heading eyebrow={fh.eyebrow} Icon={fh.eyebrow ? BookOpen : undefined} intro={fh.intro}>
+            {fh.heading}
+          </Heading>
+        </div>
+      )}
       <ul className={`container-x grid grid-cols-2 gap-3 sm:gap-4 ${live.facts.length <= 2 ? "max-w-3xl" : "lg:grid-cols-5"}`}>
         {live.facts.map((f, i) => {
           const Icon = FACT_ICONS[f.icon ?? ""] ?? Award;
@@ -321,6 +331,44 @@ function EasHighlights({ live }: SectionProps) {
           );
         })}
       </ul>
+    </section>
+  );
+}
+
+/** Achievements: maroon band – headline figures, then highlight cards (student wins + institutional honours). */
+function EasAchievements({ live }: SectionProps) {
+  const a = live.achievements;
+  if (!a?.items.length) return null;
+  return (
+    <section id="achievements" aria-label={a.heading} className="on-dark relative scroll-mt-10 overflow-hidden bg-gradient-to-br from-[var(--brand-deep)] to-brand py-12 text-on-brand lg:py-16">
+      <div aria-hidden="true" className="absolute inset-0 opacity-[0.07] [background-image:repeating-linear-gradient(135deg,white_0_1px,transparent_1px_18px)]" />
+      <span aria-hidden="true" className="absolute -right-16 -top-20 h-64 w-64 rounded-full border-[2.5rem] border-[var(--hl)]/15" />
+      <div className="container-x relative">
+        <Heading eyebrow="Achievements" Icon={Medal} intro={a.intro} light>
+          {a.heading}
+        </Heading>
+        {a.stats?.length ? (
+          <dl className="mx-auto mb-10 grid max-w-5xl grid-cols-2 gap-x-6 gap-y-8 lg:grid-cols-4 lg:divide-x lg:divide-white/15">
+            {a.stats.map((s, i) => (
+              <Reveal key={s.label} delay={0.06 * i} className="flex flex-col-reverse items-center text-center lg:px-4">
+                <dt className="mt-2 text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-white/75">{s.label}</dt>
+                <dd className="font-display text-[2rem] font-semibold leading-none tracking-tight text-[var(--hl)] sm:text-[2.5rem]">{s.value}</dd>
+              </Reveal>
+            ))}
+          </dl>
+        ) : null}
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {a.items.map((it, i) => (
+            <Reveal as="li" key={it.title} delay={0.05 * (i % 3)} className="flex h-full flex-col rounded-2xl border border-white/15 bg-white/[0.07] p-5 backdrop-blur-sm transition-[background-color,border-color] duration-300 hover:border-[var(--hl)]/60 hover:bg-white/[0.11] lg:p-6">
+              <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-[var(--hl)] px-2.5 py-0.5 text-xs font-bold text-brand-ink">
+                <Trophy aria-hidden="true" className="h-3 w-3" /> {it.tag}
+              </span>
+              <h3 className="mt-3 font-display text-lg font-semibold leading-snug text-white">{it.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/80">{it.text}</p>
+            </Reveal>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }
@@ -536,6 +584,7 @@ export const easwariSections: SectionSet = {
   collaborations: EasCollaborations,
   rankings: EasRankings,
   highlights: EasHighlights,
+  achievements: EasAchievements,
   testimonials: EasTestimonials,
   campus: EasCampus,
   admission: EasAdmission,

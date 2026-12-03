@@ -19,6 +19,7 @@ export type SectionKey =
   | "rankings"
   | "stats2"
   | "highlights"
+  | "achievements"
   | "testimonials"
   | "campus"
   | "admission"

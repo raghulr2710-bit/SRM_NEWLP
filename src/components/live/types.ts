@@ -43,6 +43,10 @@ export interface LiveData {
   stats2?: LiveStat[];
   /** Milestone row (auto-looping). icon = lucide name from MILESTONE_ICONS in LiveMotion.tsx. */
   facts?: (LiveStat & { icon?: string })[];
+  /** Optional heading/intro above the facts (where the campus design shows one). */
+  factsHeading?: { eyebrow?: string; heading: string; intro?: string };
+  /** Student + institutional achievements: headline figures and a few highlight cards. */
+  achievements?: { heading: string; intro?: string; stats?: LiveStat[]; items: { tag: string; title: string; text: string }[] };
   /** Highlight banners rebuilt as text (only if the site has such banners). */
   highlightSlides?: {
     parts: { text: string; big?: boolean; accent?: boolean; value?: number; suffix?: string }[];
@@ -73,7 +77,7 @@ export interface LiveData {
   steps?: { items: string[]; heading?: string; intro?: string; icons?: string[] };
   madeSimple?: { heading: string; subheading: string; items: string[] }; // "Title – detail"
   why?: { heading: string; intro?: string; items: { title: string; image: LiveImg | null }[] };
-  collaborations?: { heading: string; items: { name: string; logo: LiveImg | null }[] };
+  collaborations?: { heading: string; intro?: string; items: { name: string; logo: LiveImg | null }[] };
   placements?: {
     heading: string;
     cards?: { title: string; text: string }[];

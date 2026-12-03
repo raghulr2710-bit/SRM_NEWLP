@@ -24,8 +24,8 @@
     "heading": "Accreditation & Ranking 2025-2026",
     "items": [
       {
-        "title": "NBA",
-        "text": "National Board of Accreditation",
+        "title": "7 UG programmes accredited",
+        "text": "Seven undergraduate programmes are accredited by the National Board of Accreditation.",
         "badge": {
           "src": "/assets/easwari/accreditation/nba.png",
           "alt": "NBA logo",
@@ -35,8 +35,8 @@
         "body": "NBA"
       },
       {
-        "title": "NAAC",
-        "text": "National Assessment and Accreditation Council",
+        "title": "‘A’ Grade",
+        "text": "Accredited with an ‘A’ Grade by the National Assessment and Accreditation Council.",
         "badge": {
           "src": "/assets/easwari/accreditation/naac.png",
           "alt": "NAAC logo",
@@ -46,8 +46,8 @@
         "body": "NAAC"
       },
       {
-        "title": "NIRF",
-        "text": "National Institutional Ranking Framework",
+        "title": "101–150 band",
+        "text": "Ranked in the 101–150 band of the National Institutional Ranking Framework, Ministry of Education, Government of India.",
         "badge": {
           "src": "/assets/easwari/accreditation/nirf.webp",
           "alt": "NIRF logo",
@@ -57,8 +57,8 @@
         "body": "NIRF"
       },
       {
-        "title": "Autonomous",
-        "text": "An Autonomous Institution, Affiliated to Anna University",
+        "title": "Autonomous since 2019",
+        "text": "Granted autonomous status by the University Grants Commission (UGC) in 2019; affiliated to Anna University.",
         "badge": {
           "src": "/assets/easwari/accreditation/anna-university.png",
           "alt": "Anna University logo",
@@ -66,6 +66,30 @@
           "height": 84
         },
         "body": "Anna University"
+      },
+      {
+        "title": "4-Star Rating",
+        "text": "Institution’s Innovation Council, recognised by the Ministry of Education’s Innovation Cell, Government of India.",
+        "badge": null,
+        "body": "IIC – Ministry of Education"
+      },
+      {
+        "title": "AAA institutional rating",
+        "text": "NPTEL Local Chapter ranked 12th in India, 6th in Tamil Nadu and 3rd in Chennai.",
+        "badge": null,
+        "body": "NPTEL"
+      },
+      {
+        "title": "AAAA rating",
+        "text": "India’s Best Engineering Institutes 2026 rankings by Careers360.",
+        "badge": null,
+        "body": "Careers360"
+      },
+      {
+        "title": "Outstanding Excellence Award",
+        "text": "Conferred by the Institution of Engineering and Technology (IET).",
+        "badge": null,
+        "body": "IET"
       }
     ]
   },
@@ -389,7 +413,8 @@
           "height": 949
         }
       }
-    ]
+    ],
+    "intro": "A fully automated library with 1,00,000+ books and e-resources, a 300-bed multispeciality hospital on campus, separate hostels and a green campus with 900+ trees."
   },
   "collaborations": {
     "heading": "Global Academic Collaboration",
@@ -439,7 +464,8 @@
           "height": 153
         }
       }
-    ]
+    ],
+    "intro": "104 national and industry MoUs and 21 international MoUs – with partners such as the University of Liverpool (UK), University of Windsor (Canada), Northern Illinois University (USA) and RWTH Aachen University (Germany)."
   },
   "placements": {
     "heading": "Our Star Achievers 2024-2025",
@@ -863,5 +889,90 @@
     "Client feedback (Nov 2026): institution name used consistently as 'SRM Easwari, Chennai' – replaces 'SRM Easwari, Ramapuram' and 'SRM EEC' (Why heading/tab, promo text, meta.shortName, Life at… heading). Formal name 'SRM Easwari Engineering College' (video title, consent text) and the alumni tag 'SRM Easwari Alumni' unchanged.",
     "Client photos (Nov 2026): Why tiles 01–08 now use client-supplied photos (city aerial, ABB welding cell, NUS Singapore immersion, fest fireworks, green entrance, Placement Day 2022–2026, fashion show, Innovation Centre conclave); Life at SRM Easwari: Green Campus, Campus Fest (was Live Music on Campus), Student Clubs photos replaced and two Robotics Lab photos added (the awaited Robotics lab photo). All WebP, max 1600 px; matching of photos to tiles, titles and alt texts are ours.",
     "Life at SRM Easwari kept at 7 photos (gallery layout = 1 large + 6): old Computer Lab photo removed to make room for the two Robotics Lab photos."
-  ]
+  ],
+  "factsHeading": {
+    "eyebrow": "Research",
+    "heading": "Research & Innovation",
+    "intro": "Publications grew from 498 in 2024 to 872 in 2026, supported by 24 Centres of Excellence – including ABB Robotics, Texas Instruments, Nokia (Industry 5.0), Cisco and Microchip – and 23 faculty in the Top 1000 Scholarly Rankings."
+  },
+  "facts": [
+    {
+      "value": "872",
+      "label": "Research publications in 2026",
+      "icon": "BookOpen"
+    },
+    {
+      "value": "527",
+      "label": "Q1 & Q2 journal papers in 2026",
+      "icon": "Award"
+    },
+    {
+      "value": "7,475",
+      "label": "Citations in 2026",
+      "icon": "GraduationCap"
+    },
+    {
+      "value": "60",
+      "label": "Institutional h-index",
+      "icon": "Trophy"
+    },
+    {
+      "value": "4",
+      "label": "Faculty among the World’s Top 2% Scientists (Stanford–Elsevier)",
+      "icon": "Users"
+    }
+  ],
+  "achievements": {
+    "heading": "Student & Institutional Achievements",
+    "stats": [
+      {
+        "value": "6,500+",
+        "label": "Students in competitions"
+      },
+      {
+        "value": "800+",
+        "label": "Hackathons & contests"
+      },
+      {
+        "value": "342",
+        "label": "Winning titles"
+      },
+      {
+        "value": "₹26.5 L",
+        "label": "Prize money won"
+      }
+    ],
+    "items": [
+      {
+        "tag": "NASA",
+        "title": "NASA International Space Apps Challenge",
+        "text": "Team Photonics Odyssey won the Most Inspirational Award and placed among the top 10 global winners."
+      },
+      {
+        "tag": "MeitY, Govt. of India",
+        "title": "VYOMA Innovation Challenge",
+        "text": "Team Sahyak Mitra from the AI & ML department won a cash prize of ₹12,00,000."
+      },
+      {
+        "tag": "VLSI Society of India",
+        "title": "1-TOPS national finalist",
+        "text": "Team Micromind (ECE) is one of only 30 finalists from 500+ teams, including IITs, IISc and NITs."
+      },
+      {
+        "tag": "The Times of India",
+        "title": "Ideas for India Innovation Challenge 2026",
+        "text": "IT students Hemalatha Venkatesan and Dharshni R T are national winners, from 14,000+ registrations."
+      },
+      {
+        "tag": "NITTTR Chandigarh",
+        "title": "Best Outstanding Institution 2026",
+        "text": "Ranked Best Outstanding Institution in the Engineering College category."
+      },
+      {
+        "tag": "Government of Tamil Nadu",
+        "title": "Startup & innovation hub",
+        "text": "₹22 lakh StartupTN grant for a Pre-Incubation Centre, and recognised as the Chennai District Hub by EDII-TN."
+      }
+    ]
+  }
 }
