@@ -137,7 +137,6 @@ function ProfileCard({ p }: { p: Profile }) {
       )}
       <div className="flex flex-1 flex-col px-4 pb-5 pt-3.5">
         <h4 className="font-display text-lg font-semibold leading-tight text-ink">{p.name}</h4>
-        {p.department && <p className="mt-1 text-[0.8125rem] text-muted">{p.department}</p>}
       </div>
     </article>
   );
