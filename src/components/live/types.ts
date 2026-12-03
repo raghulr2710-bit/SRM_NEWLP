@@ -6,6 +6,14 @@
 
 export type LiveImg = { src: string; alt: string; width: number; height: number };
 
+/** Course details from a client course guide. careers = placement opportunities. */
+export interface CourseProfile {
+  overview: string;
+  careerPath?: string[];
+  careers: string[];
+  higherStudies: string[];
+}
+
 export interface LiveStat {
   value: string; // "5700+", "A++", "55 LPA"
   label: string;
@@ -57,7 +65,13 @@ export interface LiveData {
     heading: string;
     ugEligibility?: unknown; // see UgEligibility in LiveCourses.tsx (optional)
     flabsUgNote?: string;
-    lateralEntry?: { eligibility: string; programmes: string[]; degreeLabel?: string };
+    lateralEntry?: {
+      eligibility: string;
+      programmes: string[];
+      degreeLabel?: string;
+      /** per-programme details, keyed by the programme title */
+      profiles?: Record<string, { duration?: string; fees?: string; profile?: CourseProfile }>;
+    };
     /** one eligibility block per faculty tab (key = faculty); cards in that tab then show no "View eligibility" */
     commonEligibility?: Record<string, { items: { label: string; text: string }[]; note?: string }>;
     items: {
@@ -69,7 +83,11 @@ export interface LiveData {
       partTime: boolean;
       level: "UG" | "PG" | "Diploma" | "PhD" | string;
       /** course profile from a client course guide: overview, placement roles, higher-study options */
-      profile?: { overview: string; careers: string[]; higherStudies: string[] };
+      profile?: CourseProfile;
+      /** e.g. "4 years", "3 years 6 months" */
+      duration?: string;
+      /** formatted, e.g. "₹2,50,000" */
+      fees?: string;
       hideActions?: boolean;
     }[];
   };

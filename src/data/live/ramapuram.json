@@ -232,6 +232,7 @@
         "B.Tech – Civil Engineering",
         "B.Tech – Computer Science and Business systems (TCS)",
         "B.Tech – Computer Science and Engineering",
+        "B.Tech – Computer Science and Engineering (Data Science)",
         "B.Tech – Computer Science and Engineering with Specialization in Cloud Computing",
         "B.Tech – Computer Science and Engineering with Specialization in Gaming Technology",
         "B.Tech – Computer Science and Engineering with Specialization in Big data Analytics",
@@ -243,35 +244,512 @@
         "B.Tech – Information Technology",
         "B.Tech – Mechanical Engineering"
       ],
-      "degreeLabel": "B.Tech – Lateral Entry"
+      "degreeLabel": "B.Tech – Lateral Entry",
+      "profiles": {
+        "B.Tech – Biomedical Engineering": {
+          "duration": "3 years",
+          "fees": "₹2,50,000",
+          "profile": {
+            "overview": "The B.Tech in Biomedical Engineering program integrates engineering principles with medical and biological sciences to develop technologies that improve healthcare and patient outcomes. It covers areas such as medical instrumentation, biomedical devices, biomaterials, medical imaging, biomechanics and healthcare technologies. The program focuses on designing, developing and maintaining medical equipment and systems for diagnosis, treatment and patient monitoring. Students gain technical, analytical and practical skills, preparing them for careers in healthcare technology, medical device industries, hospitals, research and innovation.",
+            "careerPath": [
+              "Biomedical Engineer",
+              "Clinical Engineer",
+              "Medical Device Design Engineer",
+              "Service and Application Engineer"
+            ],
+            "careers": [
+              "Hospitals and medical device industries",
+              "Diagnostic and imaging centres",
+              "Healthcare technology and research organisations"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Biomedical Engineering",
+              "Medical Electronics",
+              "Medical Imaging",
+              "Bioinformatics"
+            ]
+          }
+        },
+        "B.Tech – Biotechnology": {
+          "duration": "3 years",
+          "fees": "₹2,50,000",
+          "profile": {
+            "overview": "The B.Tech in Biotechnology program combines biological sciences with engineering and technology to develop innovative solutions in healthcare, agriculture, food processing and environmental sustainability. It covers key areas such as molecular biology, genetics, microbiology, biochemistry, bioprocess engineering and bioinformatics. The program emphasizes laboratory techniques, research, biomanufacturing and biotechnology applications in real-world challenges.",
+            "careerPath": [
+              "Biotechnologist",
+              "Research Associate",
+              "Bioprocess Engineer",
+              "Quality Control Analyst"
+            ],
+            "careers": [
+              "Biotechnology and pharmaceutical companies",
+              "Food, agriculture and environmental industries",
+              "Research laboratories and healthcare"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Biotechnology",
+              "M.Sc. in Biotechnology or related fields",
+              "Bioinformatics",
+              "Ph.D. and research programmes"
+            ]
+          }
+        },
+        "B.Tech – Civil Engineering": {
+          "duration": "3 years",
+          "fees": "₹1,75,000",
+          "profile": {
+            "overview": "The B.Tech in Civil Engineering program focuses on the planning, design, construction and maintenance of infrastructure such as buildings, roads, bridges, dams and transportation systems. It covers core areas including structural engineering, geotechnical engineering, surveying, construction materials, transportation and environmental engineering. The program integrates engineering principles, modern technologies and sustainable construction practices to address real-world infrastructure challenges.",
+            "careerPath": [
+              "Civil Engineer",
+              "Site Engineer",
+              "Structural Design Engineer",
+              "Project Engineer"
+            ],
+            "careers": [
+              "Construction and infrastructure firms",
+              "Consultancy and project management",
+              "Government and urban development sectors"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Structural Engineering",
+              "Construction Engineering and Management",
+              "Geotechnical Engineering",
+              "Transportation Engineering"
+            ]
+          }
+        },
+        "B.Tech - Artificial Intelligence": {
+          "duration": "3 years",
+          "fees": "₹3,50,000",
+          "profile": {
+            "overview": "B.Tech. in Artificial Intelligence, or Bachelor of Technology in Artificial Intelligence, is a four-year engineering undergraduate degree programme. Artificial Intelligence’s major purpose is to develop an inference engine and knowledge-based systems to solve problems as an expert. Students are taught various computer science languages through which they can communicate with computer machines for the above purposes. The B.Tech. in Artificial Intelligence is aimed at helping students get a strong foundation in Computer Science and artificial intelligence in the first two years of courses. The development of intelligent machines as AI products, intelligent software as computer software, or applications using a combination of machine learning and artificial intelligence techniques will be covered in the next two years of courses.",
+            "careerPath": [
+              "AI Engineer",
+              "Machine Learning Engineer",
+              "Data Analyst",
+              "Computer Vision Engineer"
+            ],
+            "careers": [
+              "IT and software companies",
+              "AI product and analytics firms",
+              "Automation, finance and healthcare technology"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Artificial Intelligence",
+              "Data Science",
+              "Machine Learning",
+              "Computer Science"
+            ]
+          }
+        },
+        "B.Tech – Computer Science and Engineering": {
+          "duration": "3 years",
+          "fees": "₹3,50,000",
+          "profile": {
+            "overview": "Computer Science and Engineering is the study of theoretical and practical applications of computers in which the principles of mathematics, engineering, software, hardware etc. are applied. This field of engineering has revolutionized the growth of society for the last few decades and will continue to impact the world in the coming decades due to its technological advancements. It is a highly developing and evolving field and has brought along a lot of job opportunities leading to a surge in demand for computer science professionals. It plays a significant role in many fields such as banking, ecommerce, finance, healthcare, security, logistics and every field that one can think of. Pursuing computer science at the graduation level strengthens any students’ career options and makes a student highly sought after by the IT industry and helps him/her to land into the role of System Engineer, System Analyst, Data Scientist, Data Analyst, Software Programmer, Software Tester, Enterprise Architect or Research Analyst by inculcating the skills to build the future technology.",
+            "careerPath": [
+              "Software Developer",
+              "Systems Engineer",
+              "Application Developer",
+              "IT Consultant"
+            ],
+            "careers": [
+              "Software and IT services",
+              "Product development and technology companies",
+              "Fintech, startups and digital enterprises"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Computer Science and Engineering",
+              "Data Science",
+              "Cyber Security",
+              "AI and Machine Learning"
+            ]
+          }
+        },
+        "B.Tech – Computer Science and Engineering (Data Science)": {
+          "duration": "3 years",
+          "fees": "₹3,00,000",
+          "profile": {
+            "overview": "Data science has evolved as one of the most pioneering and in-demand career avenues. This interdisciplinary field amalgamates the deployment of scientific methodologies to transform the knowledge extracted from the data into tangible business insights. The field of Data science covers a very broad spectrum of technologies to facilitate the understanding of technical results from enormous data. The department offers a B.Tech CSE with a specialization in Data Science to facilitate the students development into skilled professionals capable of mining business values from data by leveraging statistical and analytical techniques.",
+            "careerPath": [
+              "Data Scientist",
+              "Data Analyst",
+              "Data Engineer",
+              "Big Data Engineer",
+              "AI Engineer"
+            ],
+            "careers": [
+              "Software and IT services",
+              "Product development and technology companies",
+              "Fintech, startups and digital enterprises"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Computer Science and Engineering",
+              "Data Science",
+              "Cyber Security",
+              "AI and Machine Learning"
+            ]
+          }
+        },
+        "B.Tech – Computer Science and Engineering with Specialization in Big data Analytics": {
+          "duration": "3 years",
+          "fees": "₹3,00,000",
+          "profile": {
+            "overview": "Big Data Analytics is a lucrative and endless cradle of business and informational insight that is eventually directed towards operational excellence in almost all industries and organizations. Harnessing big data technology would allow enterprises to exercise great profits and acquire a competitive edge by excavating voluminous data through modern architectures and technologies. The department offers a B.Tech. in CSE with a specialization in Big Data Analytics to equip students with knowledge and skills in cutting-edge technologies that are embraced by industries. The students are trained in data management, data mining, storage technologies, predictive analytics, machine learning, and deep learning to hone their skillset in big data.",
+            "careerPath": [
+              "Big Data Engineer",
+              "Data Analyst",
+              "Data Engineer",
+              "Business Intelligence Developer"
+            ],
+            "careers": [
+              "IT and analytics companies",
+              "Banking, retail and telecom",
+              "Data-driven product and consulting firms"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Data Science",
+              "Big Data Analytics",
+              "Computer Science",
+              "Business Analytics"
+            ]
+          }
+        },
+        "B.Tech – Computer Science and Engineering with Specialization in Cyber Security": {
+          "duration": "3 years",
+          "fees": "₹3,25,000",
+          "profile": {
+            "overview": "In today’s digital age, where technology is transforming every aspect of our lives, the need for skilled professionals who can protect our online systems and networks from cyber threats has become paramount. Our program is designed to equip students with the knowledge and skills required to tackle the ever-evolving challenges of cybersecurity. The B.Tech. program in Computer Science and Engineering with Specialization in Cybersecurity is a four-year undergraduate program aimed at providing students with a strong foundation in computer science principles while focusing on the specialized field of cybersecurity. The curriculum has been carefully crafted to blend theoretical knowledge with practical skills, ensuring that students gain a deep understanding of the underlying concepts and are capable of applying them in real-world scenarios.",
+            "careerPath": [
+              "Cybersecurity Analyst",
+              "Security Engineer",
+              "SOC Analyst",
+              "Penetration Testing Associate"
+            ],
+            "careers": [
+              "IT security and consulting companies",
+              "Banks and financial institutions",
+              "Government, telecom and enterprise security"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Cyber Security",
+              "Information Security",
+              "Computer Science",
+              "Digital Forensics"
+            ]
+          }
+        },
+        "B.Tech – Computer Science and Business systems (TCS)": {
+          "duration": "3 years",
+          "fees": "₹3,00,000",
+          "profile": {
+            "overview": "Computer Science and Business Systems (CSBS) attracts many aspirants as the course emphasizes computation, design, and deployment of programming languages, program design, hardware, software, and problem solving skills, with special mention of managerial skills. This course teaches the students to leverage the services and software to transform the raw data into tangible business decisions. The department offers a B.Tech. in Computer Science and Business Systems to develop professionally competent engineers with good business insights. This is an overwhelming career option for today’s technologists.",
+            "careerPath": [
+              "Business Systems Analyst",
+              "Software Developer",
+              "IT Consultant",
+              "Digital Transformation Associate"
+            ],
+            "careers": [
+              "IT and consulting companies",
+              "Enterprise technology and business systems",
+              "Digital services and product organisations"
+            ],
+            "higherStudies": [
+              "MBA in Business Analytics",
+              "M.Tech / MS in Computer Science",
+              "Information Systems",
+              "Technology Management"
+            ]
+          }
+        },
+        "B.Tech – Computer Science and Engineering with Specialization in Internet Of Things": {
+          "duration": "3 years",
+          "fees": "₹3,00,000",
+          "profile": {
+            "overview": "Smart City and Automation is the latest buzz world in every part of Universe. It all started with Industrial environment towards monitoring and control action like SCADA. Now with the development of Wireless Sensors, it has become easy to monitor the environment and communicate the data for quick action. The future of IoT has the potential to be limitless. Advances to the industrial internet will be accelerated through increased network agility, integrated artificial intelligence (AI) and the capacity to deploy, automate, orchestrate and secure diverse use cases at hyperscale. We in Department of Networking and Communications have started offering B. Tech in Computer Science and Engineering with specialization in IoT, from the year 2018. This Programme been offered with idea of educating the students with basic knowledge on IoT architecture, IoT Protocols, Wireless Networking, Edge/Fog Computing, Machine Learning with theoretical and practical experience.",
+            "careerPath": [
+              "IoT Developer",
+              "Embedded Systems Engineer",
+              "IoT Solutions Engineer",
+              "Automation Engineer"
+            ],
+            "careers": [
+              "Smart manufacturing and automation",
+              "IoT product companies",
+              "Smart infrastructure and connected healthcare"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in IoT",
+              "Embedded Systems",
+              "Computer Science",
+              "Robotics and Automation"
+            ]
+          }
+        },
+        "B.Tech – Computer Science and Engineering with Specialization in Gaming Technology": {
+          "duration": "3 years",
+          "fees": "₹2,75,000",
+          "profile": {
+            "overview": "The B.Tech in Computer Science and Engineering with a Specialization in Gaming Technology combines computing fundamentals with interactive game design and development. The program covers programming, game engines, computer graphics, animation, game physics, virtual reality and interactive media. It enables students to design, develop and implement engaging gaming experiences for various platforms. Graduates develop technical, creative and problem-solving skills, preparing them for careers in game development, graphics programming, interactive entertainment, simulation, AR/VR and digital media industries.",
+            "careerPath": [
+              "Game Developer",
+              "Gameplay Programmer",
+              "Graphics Programmer",
+              "Interactive Applications Developer"
+            ],
+            "careers": [
+              "Game studios and entertainment technology",
+              "Simulation and visualisation",
+              "AR/VR and interactive media companies"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Computer Science",
+              "Game Development",
+              "Computer Graphics",
+              "AR/VR technologies"
+            ]
+          }
+        },
+        "B.Tech – Computer Science and Engineering with Specialization in Cloud Computing": {
+          "duration": "3 years",
+          "fees": "₹3,00,000",
+          "profile": {
+            "overview": "Cloud Computing is one of the most transformative and high-demand domains in today’s digital era. Organizations worldwide are rapidly migrating applications, infrastructure, and legacy systems to cloud platforms to achieve scalability, flexibility, cost efficiency, resilience, and continuous innovation. To bridge the gap between academic learning and industry requirements, SRM Institute of Science and Technology has been offering a B.Tech in Computer Science and Engineering with Specialization in Cloud Computing since 2018. This widespread adoption has created strong demand for professionals such as Cloud Architects, DevOps Engineers, Site Reliability Engineers, Cloud Security Specialists, and Platform Engineers. The program is developed in collaboration with leading industry partners including Virtusa(Cloud-AWS), Cloud Security Alliance, Cyber Learning India Pvt.Ltd., Fortinet and Data Big Solution. The curriculum emphasizes hands-on, lab-driven learning with strong industry alignment. Students gain practical exposure to cloud architecture, cloud-native application development, DevOps automation, containerization, microservices, Infrastructure as Code (IaC), monitoring, and cloud security practices across public, private, and hybrid cloud environments, preparing them to design, deploy, and secure scalable enterprise solutions.",
+            "careerPath": [
+              "Cloud Engineer",
+              "Cloud Developer",
+              "DevOps Engineer",
+              "Systems Administrator"
+            ],
+            "careers": [
+              "Cloud service providers",
+              "IT and software companies",
+              "Enterprise infrastructure and digital platforms"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Computer Science",
+              "Cloud Computing",
+              "Cyber Security",
+              "Distributed Systems"
+            ]
+          }
+        },
+        "B.Tech – Electronics and Communication Engineering": {
+          "duration": "3 years",
+          "fees": "₹2,50,000",
+          "profile": {
+            "overview": "Electronics & Communication Engineering (ECE) is one of the most dynamic and impactful branches of engineering, driving innovation across industries and shaping the future of global technology. At SRM Institute of Science and Technology, the B.Tech ECE program equips students with a strong foundation in electronics, communication systems, embedded technologies, signal processing, and modern communication networks. This discipline plays a vital role in sectors such as telecommunications, healthcare, aerospace, consumer electronics, automation, defence, and smart infrastructure making ECE graduates highly versatile and industry-ready. The curriculum is designed to blend theoretical concepts with hands-on learning, enabling students to solve real-world engineering challenges. Students are trained to address national and global issues related to technology, sustainability, safety, and societal well-being. The program nurtures the ability to create economically viable, socially relevant, and technologically innovative solutions that cater to emerging needs.",
+            "careerPath": [
+              "Electronics Engineer",
+              "Communication Engineer",
+              "Embedded Systems Engineer",
+              "Design Engineer"
+            ],
+            "careers": [
+              "Electronics and semiconductor industries",
+              "Telecom and networking",
+              "Embedded and hardware product companies"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in ECE",
+              "VLSI Design",
+              "Communication Systems",
+              "Embedded Systems"
+            ]
+          }
+        },
+        "B.Tech - Electronics and Communications Engineering with specialization in Data Science": {
+          "duration": "3 years",
+          "fees": "₹2,75,000",
+          "profile": {
+            "overview": "There is an increasing demand of capturing, analyzing, and synthesizing large amount of data sets in a number of application domains such as new scientific discoveries, business applications, policy making, and healthcare etc. As a result, the study of Electronics and Communication Engineering with Specialization in Data science has become essential to cater to the growing need for professionals and researchers to deal with the future challenges. The curriculum of the program focuses on exposing the students to the essentials of applied statistics, applied mathematics, essential electronics and computer science required in the context of data science and its applications with strong emphasis on having hands-on experience with real-world problems.",
+            "careerPath": [
+              "Data Analyst",
+              "Data Scientist",
+              "Signal Processing Engineer",
+              "Data-driven Systems Engineer"
+            ],
+            "careers": [
+              "Electronics and telecom industries",
+              "Analytics and technology companies",
+              "IoT, signal processing and smart systems"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Data Science",
+              "Signal Processing",
+              "AI and Machine Learning",
+              "ECE"
+            ]
+          }
+        },
+        "B.Tech – Electrical and Electronics Engineering": {
+          "duration": "3 years",
+          "fees": "₹2,00,000",
+          "profile": {
+            "overview": "The B.Tech in Electrical and Electronics Engineering (EEE) program focuses on the generation, transmission, distribution and utilization of electrical energy. It covers key areas such as electrical machines, power systems, power electronics, control systems, circuit design and renewable energy technologies. The program emphasizes practical applications in electrical infrastructure, industrial automation, electric vehicles and smart energy systems. Students develop technical, analytical and problem-solving skills, preparing them for careers in power generation, electrical industries, renewable energy, automation, research and higher education.",
+            "careerPath": [
+              "Electrical Engineer",
+              "Power Systems Engineer",
+              "Control Systems Engineer",
+              "Electrical Design Engineer"
+            ],
+            "careers": [
+              "Power and energy industries",
+              "Electrical equipment and manufacturing",
+              "Renewable energy and infrastructure"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Electrical Engineering",
+              "Power Systems",
+              "Power Electronics",
+              "Renewable Energy"
+            ]
+          }
+        },
+        "B.Tech – Information Technology": {
+          "duration": "3 years",
+          "fees": "₹2,50,000",
+          "profile": {
+            "overview": "Technological advancements on human life are not complete without the role of Information Technology, along all axes. All-pervading nature of Information Technology is culminated with huge demand for education in the said field. The steady rise in the number of students opting to specialize in Information Technology is a testimony for that. Education in Information Technology imparts the knowledge through which the needs of users within an organizational and societal context can be met. Develops skills in software, information systems, networking, databases, cybersecurity and IT infrastructure for digital organisations.",
+            "careerPath": [
+              "IT Engineer",
+              "Software Developer",
+              "Systems Analyst",
+              "Network Engineer"
+            ],
+            "careers": [
+              "IT and software services",
+              "Enterprise technology",
+              "Digital solutions and infrastructure"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Information Technology",
+              "Computer Science",
+              "Cyber Security",
+              "Data Science"
+            ]
+          }
+        },
+        "B.Tech – Mechanical Engineering": {
+          "duration": "3 years",
+          "fees": "₹1,75,000",
+          "profile": {
+            "overview": "The B.Tech. in Mechanical Engineering is a comprehensive degree program. The goal of the mechanical engineering curriculum is to create a flexible undergraduate educational experience in design, mathematics, modeling, computing, management, engineering science, humanities, social sciences and fine arts. Principal study topics include fluid mechanics, thermodynamics & heat transfer, solid mechanics, materials engineering, manufacturing, energy systems, dynamics & control Computer Aided Design (CAD), Computer Integrated Manufacturing (CIM) and others. This broad and flexible program allows students to customize their programs to meet their objectives and particular career goals. Traditional students can prepare for technological careers in industry, graduate school or management.",
+            "careerPath": [
+              "Mechanical Design Engineer",
+              "Production Engineer",
+              "Quality Engineer",
+              "Maintenance Engineer"
+            ],
+            "careers": [
+              "Automotive and manufacturing industries",
+              "Energy and industrial equipment",
+              "Product design and engineering services"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Mechanical Engineering",
+              "Manufacturing Engineering",
+              "Thermal Engineering",
+              "Robotics and Automation"
+            ]
+          }
+        }
+      }
     },
     "items": [
       {
         "faculty": "ENGINEERING PROGRAMME",
         "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
         "title": "B.Tech - Biomedical Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Biology (PCM/PCB)",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Biology (PCM/PMB/PCB/PCB or Z (Botany or Zoology).",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,50,000",
+        "profile": {
+          "overview": "The B.Tech in Biomedical Engineering program integrates engineering principles with medical and biological sciences to develop technologies that improve healthcare and patient outcomes. It covers areas such as medical instrumentation, biomedical devices, biomaterials, medical imaging, biomechanics and healthcare technologies. The program focuses on designing, developing and maintaining medical equipment and systems for diagnosis, treatment and patient monitoring. Students gain technical, analytical and practical skills, preparing them for careers in healthcare technology, medical device industries, hospitals, research and innovation.",
+          "careerPath": [
+            "Biomedical Engineer",
+            "Clinical Engineer",
+            "Medical Device Design Engineer",
+            "Service and Application Engineer"
+          ],
+          "careers": [
+            "Hospitals and medical device industries",
+            "Diagnostic and imaging centres",
+            "Healthcare technology and research organisations"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Biomedical Engineering",
+            "Medical Electronics",
+            "Medical Imaging",
+            "Bioinformatics"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
         "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
         "title": "B.Tech - Biomedical Engineering with Specialization in Machine Intelligence",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Biology (PCM/PCB)",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Biology (PCM/PMB/PCB/PCB or Z (Botany or Zoology).",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,75,000",
+        "profile": {
+          "overview": "The B.Tech in Biomedical Engineering with a Specialization in Machine Intelligence combines biomedical engineering principles with Artificial Intelligence and Machine Learning to advance healthcare technologies. The program covers medical instrumentation, biomedical signal processing, medical imaging, biomechanics, data analytics and intelligent healthcare systems. It enables students to apply machine intelligence in disease prediction, medical image analysis, patient monitoring and personalized healthcare. Graduates develop interdisciplinary, analytical and technical skills, preparing them for careers in healthcare technology, medical devices, AI-driven healthcare, research and innovation.",
+          "careerPath": [
+            "Biomedical AI Engineer",
+            "Medical Device Design Engineer",
+            "Healthcare Data Analyst",
+            "Clinical Technology Specialist"
+          ],
+          "careers": [
+            "Medical device and healthcare technology companies",
+            "AI-enabled diagnostics and medical imaging",
+            "Hospitals, research labs and digital health firms"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Biomedical Engineering",
+            "Medical Imaging and Signal Processing",
+            "AI and Data Science",
+            "Bioinformatics"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
         "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
         "title": "B.Tech - Biotechnology",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Biology (PCM/PCB)",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Biology (PCM/PMB/PCB/PCB or Z (Botany or Zoology).",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,75,000",
+        "profile": {
+          "overview": "The B.Tech in Biotechnology program combines biological sciences with engineering and technology to develop innovative solutions in healthcare, agriculture, food processing and environmental sustainability. It covers key areas such as molecular biology, genetics, microbiology, biochemistry, bioprocess engineering and bioinformatics. The program emphasizes laboratory techniques, research, biomanufacturing and biotechnology applications in real-world challenges.",
+          "careerPath": [
+            "Biotechnologist",
+            "Research Associate",
+            "Bioprocess Engineer",
+            "Quality Control Analyst"
+          ],
+          "careers": [
+            "Biotechnology and pharmaceutical companies",
+            "Food, agriculture and environmental industries",
+            "Research laboratories and healthcare"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Biotechnology",
+            "M.Sc. in Biotechnology or related fields",
+            "Bioinformatics",
+            "Ph.D. and research programmes"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -280,7 +758,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,00,000",
+        "profile": {
+          "overview": "The B.Tech in Civil Engineering program focuses on the planning, design, construction and maintenance of infrastructure such as buildings, roads, bridges, dams and transportation systems. It covers core areas including structural engineering, geotechnical engineering, surveying, construction materials, transportation and environmental engineering. The program integrates engineering principles, modern technologies and sustainable construction practices to address real-world infrastructure challenges.",
+          "careerPath": [
+            "Civil Engineer",
+            "Site Engineer",
+            "Structural Design Engineer",
+            "Project Engineer"
+          ],
+          "careers": [
+            "Construction and infrastructure firms",
+            "Consultancy and project management",
+            "Government and urban development sectors"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Structural Engineering",
+            "Construction Engineering and Management",
+            "Geotechnical Engineering",
+            "Transportation Engineering"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -289,7 +789,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,75,000",
+        "profile": {
+          "overview": "Computer Science and Engineering is the study of theoretical and practical applications of computers in which the principles of mathematics, engineering, software, hardware etc. are applied. This field of engineering has revolutionized the growth of society for the last few decades and will continue to impact the world in the coming decades due to its technological advancements. It is a highly developing and evolving field and has brought along a lot of job opportunities leading to a surge in demand for computer science professionals. It plays a significant role in many fields such as banking, ecommerce, finance, healthcare, security, logistics and every field that one can think of. Pursuing computer science at the graduation level strengthens any students’ career options and makes a student highly sought after by the IT industry and helps him/her to land into the role of System Engineer, System Analyst, Data Scientist, Data Analyst, Software Programmer, Software Tester, Enterprise Architect or Research Analyst by inculcating the skills to build the future technology.",
+          "careerPath": [
+            "Software Developer",
+            "Systems Engineer",
+            "Application Developer",
+            "IT Consultant"
+          ],
+          "careers": [
+            "Software and IT services",
+            "Product development and technology companies",
+            "Fintech, startups and digital enterprises"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science and Engineering",
+            "Data Science",
+            "Cyber Security",
+            "AI and Machine Learning"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -298,7 +820,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,75,000",
+        "profile": {
+          "overview": "B.Tech. in Artificial Intelligence, or Bachelor of Technology in Artificial Intelligence, is a four-year engineering undergraduate degree programme. Artificial Intelligence’s major purpose is to develop an inference engine and knowledge-based systems to solve problems as an expert. Students are taught various computer science languages through which they can communicate with computer machines for the above purposes. The B.Tech. in Artificial Intelligence is aimed at helping students get a strong foundation in Computer Science and artificial intelligence in the first two years of courses. The development of intelligent machines as AI products, intelligent software as computer software, or applications using a combination of machine learning and artificial intelligence techniques will be covered in the next two years of courses.",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Engineer",
+            "Data Analyst",
+            "Computer Vision Engineer"
+          ],
+          "careers": [
+            "IT and software companies",
+            "AI product and analytics firms",
+            "Automation, finance and healthcare technology"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Artificial Intelligence",
+            "Data Science",
+            "Machine Learning",
+            "Computer Science"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -307,7 +851,30 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,25,000",
+        "profile": {
+          "overview": "Data science has evolved as one of the most pioneering and in-demand career avenues. This interdisciplinary field amalgamates the deployment of scientific methodologies to transform the knowledge extracted from the data into tangible business insights. The field of Data science covers a very broad spectrum of technologies to facilitate the understanding of technical results from enormous data. The department offers a B.Tech CSE with a specialization in Data Science to facilitate the students development into skilled professionals capable of mining business values from data by leveraging statistical and analytical techniques.",
+          "careerPath": [
+            "Data Scientist",
+            "Data Analyst",
+            "Data Engineer",
+            "Big Data Engineer",
+            "AI Engineer"
+          ],
+          "careers": [
+            "Software and IT services",
+            "Product development and technology companies",
+            "Fintech, startups and digital enterprises"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science and Engineering",
+            "Data Science",
+            "Cyber Security",
+            "AI and Machine Learning"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -316,7 +883,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,25,000",
+        "profile": {
+          "overview": "Computer Science and Business Systems (CSBS) attracts many aspirants as the course emphasizes computation, design, and deployment of programming languages, program design, hardware, software, and problem solving skills, with special mention of managerial skills. This course teaches the students to leverage the services and software to transform the raw data into tangible business decisions. The department offers a B.Tech. in Computer Science and Business Systems to develop professionally competent engineers with good business insights. This is an overwhelming career option for today’s technologists.",
+          "careerPath": [
+            "Business Systems Analyst",
+            "Software Developer",
+            "IT Consultant",
+            "Digital Transformation Associate"
+          ],
+          "careers": [
+            "IT and consulting companies",
+            "Enterprise technology and business systems",
+            "Digital services and product organisations"
+          ],
+          "higherStudies": [
+            "MBA in Business Analytics",
+            "M.Tech / MS in Computer Science",
+            "Information Systems",
+            "Technology Management"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -325,7 +914,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹4,00,000",
+        "profile": {
+          "overview": "Artificial intelligence (AI) is the simulation of human intelligence in robots that have been trained to think and act like humans. The phrase can also refer to any machine that demonstrates human-like characteristics like learning and problem-solving. Artificial intelligence’s finest feature is its ability to reason and take actions that have the best possibility of reaching a certain goal. Machine learning is a subset of artificial intelligence that relates to the concept of computer programs learning from and adapting to new data without the assistance of humans. Deep learning algorithms allow for this autonomous learning by absorbing large volumes of unstructured data, including text, photos, and video. After two decades of Google, social media, and widespread smartphone use, Artificial Intelligence (AI) will be the next Big Thing in technology transformation. Artificial intelligence has found a particular place in people’s homes and daily lives as Smart Home Assistants and smart cities. Artificial intelligence and machine learning are becoming increasingly important in fields such as health care, agriculture, manufacturing, and defense. Amazon Echo and Google Home are popular smart home devices that allow you to perform a range of tasks simply by speaking to them.",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Engineer",
+            "Data Scientist",
+            "Software Developer"
+          ],
+          "careers": [
+            "AI and software product companies",
+            "Analytics and automation",
+            "Healthcare, finance and technology sectors"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in AI and Machine Learning",
+            "Data Science",
+            "Computer Science",
+            "Robotics"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -334,7 +945,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,25,000",
+        "profile": {
+          "overview": "Cloud Computing is one of the most transformative and high-demand domains in today’s digital era. Organizations worldwide are rapidly migrating applications, infrastructure, and legacy systems to cloud platforms to achieve scalability, flexibility, cost efficiency, resilience, and continuous innovation. To bridge the gap between academic learning and industry requirements, SRM Institute of Science and Technology has been offering a B.Tech in Computer Science and Engineering with Specialization in Cloud Computing since 2018. This widespread adoption has created strong demand for professionals such as Cloud Architects, DevOps Engineers, Site Reliability Engineers, Cloud Security Specialists, and Platform Engineers. The program is developed in collaboration with leading industry partners including Virtusa(Cloud-AWS), Cloud Security Alliance, Cyber Learning India Pvt.Ltd., Fortinet and Data Big Solution. The curriculum emphasizes hands-on, lab-driven learning with strong industry alignment. Students gain practical exposure to cloud architecture, cloud-native application development, DevOps automation, containerization, microservices, Infrastructure as Code (IaC), monitoring, and cloud security practices across public, private, and hybrid cloud environments, preparing them to design, deploy, and secure scalable enterprise solutions.",
+          "careerPath": [
+            "Cloud Engineer",
+            "Cloud Developer",
+            "DevOps Engineer",
+            "Systems Administrator"
+          ],
+          "careers": [
+            "Cloud service providers",
+            "IT and software companies",
+            "Enterprise infrastructure and digital platforms"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science",
+            "Cloud Computing",
+            "Cyber Security",
+            "Distributed Systems"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -343,7 +976,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,75,000",
+        "profile": {
+          "overview": "The B.Tech in Computer Science and Engineering with a Specialization in Gaming Technology combines computing fundamentals with interactive game design and development. The program covers programming, game engines, computer graphics, animation, game physics, virtual reality and interactive media. It enables students to design, develop and implement engaging gaming experiences for various platforms. Graduates develop technical, creative and problem-solving skills, preparing them for careers in game development, graphics programming, interactive entertainment, simulation, AR/VR and digital media industries.",
+          "careerPath": [
+            "Game Developer",
+            "Gameplay Programmer",
+            "Graphics Programmer",
+            "Interactive Applications Developer"
+          ],
+          "careers": [
+            "Game studios and entertainment technology",
+            "Simulation and visualisation",
+            "AR/VR and interactive media companies"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science",
+            "Game Development",
+            "Computer Graphics",
+            "AR/VR technologies"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -352,7 +1007,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,25,000",
+        "profile": {
+          "overview": "Big Data Analytics is a lucrative and endless cradle of business and informational insight that is eventually directed towards operational excellence in almost all industries and organizations. Harnessing big data technology would allow enterprises to exercise great profits and acquire a competitive edge by excavating voluminous data through modern architectures and technologies. The department offers a B.Tech. in CSE with a specialization in Big Data Analytics to equip students with knowledge and skills in cutting-edge technologies that are embraced by industries. The students are trained in data management, data mining, storage technologies, predictive analytics, machine learning, and deep learning to hone their skillset in big data.",
+          "careerPath": [
+            "Big Data Engineer",
+            "Data Analyst",
+            "Data Engineer",
+            "Business Intelligence Developer"
+          ],
+          "careers": [
+            "IT and analytics companies",
+            "Banking, retail and telecom",
+            "Data-driven product and consulting firms"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Data Science",
+            "Big Data Analytics",
+            "Computer Science",
+            "Business Analytics"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -361,7 +1038,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,25,000",
+        "profile": {
+          "overview": "Smart City and Automation is the latest buzz world in every part of Universe. It all started with Industrial environment towards monitoring and control action like SCADA. Now with the development of Wireless Sensors, it has become easy to monitor the environment and communicate the data for quick action. The future of IoT has the potential to be limitless. Advances to the industrial internet will be accelerated through increased network agility, integrated artificial intelligence (AI) and the capacity to deploy, automate, orchestrate and secure diverse use cases at hyperscale. We in Department of Networking and Communications have started offering B. Tech in Computer Science and Engineering with specialization in IoT, from the year 2018. This Programme been offered with idea of educating the students with basic knowledge on IoT architecture, IoT Protocols, Wireless Networking, Edge/Fog Computing, Machine Learning with theoretical and practical experience.",
+          "careerPath": [
+            "IoT Developer",
+            "Embedded Systems Engineer",
+            "IoT Solutions Engineer",
+            "Automation Engineer"
+          ],
+          "careers": [
+            "Smart manufacturing and automation",
+            "IoT product companies",
+            "Smart infrastructure and connected healthcare"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in IoT",
+            "Embedded Systems",
+            "Computer Science",
+            "Robotics and Automation"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -370,7 +1069,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,50,000",
+        "profile": {
+          "overview": "In today’s digital age, where technology is transforming every aspect of our lives, the need for skilled professionals who can protect our online systems and networks from cyber threats has become paramount. Our program is designed to equip students with the knowledge and skills required to tackle the ever-evolving challenges of cybersecurity. The B.Tech. program in Computer Science and Engineering with Specialization in Cybersecurity is a four-year undergraduate program aimed at providing students with a strong foundation in computer science principles while focusing on the specialized field of cybersecurity. The curriculum has been carefully crafted to blend theoretical knowledge with practical skills, ensuring that students gain a deep understanding of the underlying concepts and are capable of applying them in real-world scenarios.",
+          "careerPath": [
+            "Cybersecurity Analyst",
+            "Security Engineer",
+            "SOC Analyst",
+            "Penetration Testing Associate"
+          ],
+          "careers": [
+            "IT security and consulting companies",
+            "Banks and financial institutions",
+            "Government, telecom and enterprise security"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Cyber Security",
+            "Information Security",
+            "Computer Science",
+            "Digital Forensics"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -379,7 +1100,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹3,00,000",
+        "profile": {
+          "overview": "There is an increasing demand of capturing, analyzing, and synthesizing large amount of data sets in a number of application domains such as new scientific discoveries, business applications, policy making, and healthcare etc. As a result, the study of Electronics and Communication Engineering with Specialization in Data science has become essential to cater to the growing need for professionals and researchers to deal with the future challenges. The curriculum of the program focuses on exposing the students to the essentials of applied statistics, applied mathematics, essential electronics and computer science required in the context of data science and its applications with strong emphasis on having hands-on experience with real-world problems.",
+          "careerPath": [
+            "Data Analyst",
+            "Data Scientist",
+            "Signal Processing Engineer",
+            "Data-driven Systems Engineer"
+          ],
+          "careers": [
+            "Electronics and telecom industries",
+            "Analytics and technology companies",
+            "IoT, signal processing and smart systems"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Data Science",
+            "Signal Processing",
+            "AI and Machine Learning",
+            "ECE"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -388,7 +1131,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,25,000",
+        "profile": {
+          "overview": "The B.Tech in Electrical and Electronics Engineering (EEE) program focuses on the generation, transmission, distribution and utilization of electrical energy. It covers key areas such as electrical machines, power systems, power electronics, control systems, circuit design and renewable energy technologies. The program emphasizes practical applications in electrical infrastructure, industrial automation, electric vehicles and smart energy systems. Students develop technical, analytical and problem-solving skills, preparing them for careers in power generation, electrical industries, renewable energy, automation, research and higher education.",
+          "careerPath": [
+            "Electrical Engineer",
+            "Power Systems Engineer",
+            "Control Systems Engineer",
+            "Electrical Design Engineer"
+          ],
+          "careers": [
+            "Power and energy industries",
+            "Electrical equipment and manufacturing",
+            "Renewable energy and infrastructure"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Electrical Engineering",
+            "Power Systems",
+            "Power Electronics",
+            "Renewable Energy"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -397,7 +1162,32 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,75,000",
+        "profile": {
+          "overview": "Electronics & Communication Engineering (ECE) is one of the most dynamic and impactful branches of engineering, driving innovation across industries and shaping the future of global technology. At SRM Institute of Science and Technology, the B.Tech ECE program equips students with a strong foundation in electronics, communication systems, embedded technologies, signal processing, and modern communication networks. This discipline plays a vital role in sectors such as telecommunications, healthcare, aerospace, consumer electronics, automation, defence, and smart infrastructure making ECE graduates highly versatile and industry-ready. The curriculum is designed to blend theoretical concepts with hands-on learning, enabling students to solve real-world engineering challenges. Students are trained to address national and global issues related to technology, sustainability, safety, and societal well-being. The program nurtures the ability to create economically viable, socially relevant, and technologically innovative solutions that cater to emerging needs.",
+          "careerPath": [
+            "Electronics Engineer",
+            "Communication Engineer",
+            "Embedded Systems Engineer",
+            "Design Engineer",
+            "VLSI Engineer"
+          ],
+          "careers": [
+            "Electronics and semiconductor industries",
+            "Telecom and networking",
+            "Embedded and hardware product companies"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in ECE",
+            "VLSI Design",
+            "Communication Systems",
+            "Embedded Systems",
+            "Electronics",
+            "Signal processing"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -406,7 +1196,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,75,000",
+        "profile": {
+          "overview": "Technological advancements on human life are not complete without the role of Information Technology, along all axes. All-pervading nature of Information Technology is culminated with huge demand for education in the said field. The steady rise in the number of students opting to specialize in Information Technology is a testimony for that. Education in Information Technology imparts the knowledge through which the needs of users within an organizational and societal context can be met. Develops skills in software, information systems, networking, databases, cybersecurity and IT infrastructure for digital organisations.",
+          "careerPath": [
+            "IT Engineer",
+            "Software Developer",
+            "Systems Analyst",
+            "Network Engineer"
+          ],
+          "careers": [
+            "IT and software services",
+            "Enterprise technology",
+            "Digital solutions and infrastructure"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Information Technology",
+            "Computer Science",
+            "Cyber Security",
+            "Data Science"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -415,7 +1227,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,00,000",
+        "profile": {
+          "overview": "The B.Tech. in Mechanical Engineering is a comprehensive degree program. The goal of the mechanical engineering curriculum is to create a flexible undergraduate educational experience in design, mathematics, modeling, computing, management, engineering science, humanities, social sciences and fine arts. Principal study topics include fluid mechanics, thermodynamics & heat transfer, solid mechanics, materials engineering, manufacturing, energy systems, dynamics & control Computer Aided Design (CAD), Computer Integrated Manufacturing (CIM) and others. This broad and flexible program allows students to customize their programs to meet their objectives and particular career goals. Traditional students can prepare for technological careers in industry, graduate school or management.",
+          "careerPath": [
+            "Mechanical Design Engineer",
+            "Production Engineer",
+            "Quality Engineer",
+            "Maintenance Engineer"
+          ],
+          "careers": [
+            "Automotive and manufacturing industries",
+            "Energy and industrial equipment",
+            "Product design and engineering services"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Mechanical Engineering",
+            "Manufacturing Engineering",
+            "Thermal Engineering",
+            "Robotics and Automation"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -424,7 +1258,29 @@
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹2,25,000",
+        "profile": {
+          "overview": "The B.Tech. in Mechanical Engineering with specialization in Artificial Intelligence and Machine Learning is a comprehensive degree program. The aim of Artificial Intelligence in Mechanical Engineering is to create undergraduates with a broader perspective of analyzing complex data, make accurate decisions and forecast, based on that data. In addition to core mechanical engineering courses, AI, machine learning and deep learning related course were included to make the graduates more professionals in their field of study. Traditional students can be molded with technological careers like AI, ML and Automation skills required for industry. The more interdisciplinary students can utilize this program as a launching pad for professional careers in business or public service.",
+          "careerPath": [
+            "Smart Manufacturing Engineer",
+            "Automation Engineer",
+            "AI Applications Engineer",
+            "Predictive Maintenance Engineer"
+          ],
+          "careers": [
+            "Manufacturing and automotive industries",
+            "Robotics and industrial automation",
+            "Product design and smart factories"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Mechanical Engineering",
+            "Robotics and Automation",
+            "AI and Machine Learning",
+            "Industrial Engineering"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -433,7 +1289,27 @@
         "eligibility": "B.E/B.Tech (Any Stream) (except B. Tech in Biotechnology and specialisations, Food Technology and specialisations), Four year Bachelor’s Degree in Mathematics, MCA/ M.Sc (CSE, IT) (or) any equivalent degree in the above Disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,20,000",
+        "profile": {
+          "overview": "M.Tech in Computer Science and Engineering is a two-year post-graduate program designed for engineers working in various fields to enhance their knowledge and skills with the latest technology developments in Computer Science and Information Technology and related fields. This course offers advanced knowledge of core fundaments in Data Structures and Algorithms, Computer networking, Database systems, Computer System Architecture, Software Engineering and a wide range of optional subjects involving the latest technologies and tools. One full semester is set aside for doing quality project work, with a research focus. This enhances students’ knowledge and also makes them job-focused.",
+          "careerPath": [
+            "Software Architect",
+            "Research Engineer",
+            "Systems Developer",
+            "Technical Specialist"
+          ],
+          "careers": [
+            "Software and technology companies",
+            "Research and innovation centres",
+            "Enterprise systems and product development"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Specialised research in computing and technology"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -442,7 +1318,27 @@
         "eligibility": "B.E/B.Tech (Any Stream) (except B. Tech in Biotechnology and specialisations, Food Technology and specialisations), Four year Bachelor’s Degree in Mathematics, MCA/ M.Sc. (CSE, IT) (or) any equivalent degree in the above Disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,20,000",
+        "profile": {
+          "overview": "The Department of Computer Science and Engineering offers the M. Tech. program in Artificial Intelligence and Machine Learning (AI & ML) to develop highly skilled professionals capable of designing intelligent systems and data-driven solutions for real-world problems. The program focuses on advanced concepts, research methodologies, and practical applications of AI and ML across diverse domains. The curriculum provides in-depth theoretical knowledge and hands-on experience in areas such as machine learning algorithms, deep learning, natural language processing, computer vision, data science, big data analytics, reinforcement learning, and intelligent decision-making systems. Students also gain exposure to ethical AI, responsible data usage, and model interpretability, ensuring socially responsible deployment of intelligent technologies.",
+          "careerPath": [
+            "AI Research Engineer",
+            "Machine Learning Specialist",
+            "AI Solutions Architect",
+            "Data Scientist"
+          ],
+          "careers": [
+            "AI product companies",
+            "Research labs and technology firms",
+            "Automation and analytics sectors"
+          ],
+          "higherStudies": [
+            "Ph.D. in AI or Machine Learning",
+            "Research in intelligent systems and computational applications"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -451,16 +1347,62 @@
         "eligibility": "B.E/B.Tech. (Any Stream) (except B. Tech in Biotechnology and specializations, Food Technology and specialisations), MCA/MSc Maths, Statistics, IT, Computer Science, Physics, Chemistry (or) any equivalent degree in the above disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,30,000",
+        "profile": {
+          "overview": "The M.Tech in Data Science focuses on advanced data analytics, statistical modelling, machine learning, data engineering and intelligent decision-making. The programme develops expertise in analysing complex datasets and solving real-world problems through data-driven technologies.",
+          "careerPath": [
+            "Data Scientist",
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "Data Engineer",
+            "Business Intelligence Specialist",
+            "Research Scientist"
+          ],
+          "careers": [
+            "IT and software companies",
+            "Data analytics and consulting firms",
+            "Banking and financial services",
+            "Healthcare and research organisations",
+            "E-commerce and technology companies"
+          ],
+          "higherStudies": [
+            "Ph.D. in Data Science",
+            "Ph.D. in Computer Science",
+            "Artificial Intelligence and Machine Learning research",
+            "Interdisciplinary research in computational analytics"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
         "section": "POSTGRADUATE PROGRAMME – Full Time",
         "title": "M.Tech – Cyber Security",
-        "eligibility": "BE/BTech (Any Stream) (or) MCA/MSc – in Maths/Statistics/IT/Computer Science (or) its equivalent with a minimum aggregate of 50%",
+        "eligibility": "BE/BTech (Any Stream) (or) MCA/MSc – in Maths/Statistics/IT/Computer Science (or) its equivalent with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,30,000",
+        "profile": {
+          "overview": "In an increasingly digitized world, safeguarding critical information systems and data infrastructure is paramount. The M.Tech in Cyber Security at SRM Institute of Science and Technology is an advanced postgraduate program engineered to equip future technologists with deep technical expertise in protecting networks, analyzing cyber threats, and handling sophisticated digital forensic investigations. The program bridges advanced theoretical concepts with real-world, hands-on experimentation. The curriculum evolves dynamically alongside emerging cyber threats. Students are exposed to state-of-the-art security analytics, advanced penetration testing, and digital forensics tools, backed by extensive research opportunities. The program features an industry-aligned curriculum continually updated with inputs from global cybersecurity organizations to cover defensive architecture, offensive hacking strategies, and compliance frameworks. Students also gain access to dedicated Networking and Cyber Security laboratories replicating enterprise architectures and live attack-defense environments.",
+          "careerPath": [
+            "Cybersecurity Specialist",
+            "Security Architect",
+            "Security Researcher",
+            "Digital Forensics Specialist"
+          ],
+          "careers": [
+            "Cybersecurity firms",
+            "IT, banking and government sectors",
+            "Security operations and consulting"
+          ],
+          "higherStudies": [
+            "Ph.D. in Cyber Security or Information Security",
+            "Research in privacy, cryptography and secure systems"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -469,7 +1411,29 @@
         "eligibility": "Eligibility for this B.E/B.Tech. in Automobile, Mechanical, EEE, EIE, ECE, Mechatronics, Manufacturing Engineering, M.Sc. (Physics, Electronics) (or) any equivalent degree in the above Disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "The Electric Vehicle Technology (EVT) programme will help students understand elements of engineering and technology in mobility applications using electric vehicles, a topic that is gaining momentum worldwide. The course will provide candidates with an understanding of EV/Electric vehicle design, including power, torque, and vehicle performance characteristics; Engine and/or Motor selection, MATLAB-Simulink Vehicle Modelling, Battery Pack design considerations and Power/Energy Density and storage, testing procedures, infrastructural, environmental, and economic aspects, etc.",
+          "careerPath": [
+            "EV Design Engineer",
+            "Electric Drives Engineer",
+            "Battery Systems Engineer",
+            "Power Electronics Engineer"
+          ],
+          "careers": [
+            "Electric vehicle manufacturers",
+            "EV component and battery industries",
+            "Charging infrastructure and energy technology"
+          ],
+          "higherStudies": [
+            "Ph.D. or advanced research in EV technologies",
+            "Power Electronics",
+            "Energy Systems",
+            "Electrical Engineering"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -478,7 +1442,28 @@
         "eligibility": "B.E./B.Tech. in Mechanical Engineering, Production Engineering, Automobile Engineering, Aerospace, Aeronautical Engineering, or Mechatronics Engineering (or) any equivalent degree in the above disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,20,000",
+        "profile": {
+          "overview": "This programme prepares students for design positions in industry that require skilful and innovative solutions to engineering problems in their field of specialization. Students are exposed to the latest software and industry practices. The programme is designed as an interdisciplinary one, focussing on real-time industry projects and practice-based-learning. Research takes place in the areas of design, assembly planning, optimization, analysis and synthesis, bio-mechanics, rapid prototyping, VR, and AR.",
+          "careerPath": [
+            "CAD Engineer",
+            "Product Design Engineer",
+            "Simulation Engineer",
+            "Design Analyst"
+          ],
+          "careers": [
+            "Automotive and manufacturing industries",
+            "Product design and engineering services",
+            "Aerospace and industrial design"
+          ],
+          "higherStudies": [
+            "Ph.D. or research in design and engineering",
+            "Mechanical Design",
+            "Computational Engineering"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -487,7 +1472,28 @@
         "eligibility": "B.E./B.Tech. in Civil, Civil Infrastructure Engineering, Civil with Computer Applications, Structural Engineering, Architectural Engineering, or B.Arch. (or) any equivalent degree in the above disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,20,000",
+        "profile": {
+          "overview": "The Construction Engineering and Management course has progressed extensively over the last two decades. The course curriculum has been designed to cater to the ever-expanding demands of research and industry, by zealously assimilating the views of stakeholders. The program focuses on advanced construction technologies, project planning and effective management of infrastructure projects. It covers construction project management, advanced construction materials, structural systems, cost estimation, contract management, project scheduling and construction safety.",
+          "careerPath": [
+            "Construction Project Manager",
+            "Planning Engineer",
+            "Quantity and Cost Engineer",
+            "Project Consultant"
+          ],
+          "careers": [
+            "Construction and infrastructure firms",
+            "Project management consultancies",
+            "Real estate and development organisations"
+          ],
+          "higherStudies": [
+            "Ph.D. in Construction Management",
+            "Project Management",
+            "Infrastructure Management"
+          ]
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -496,43 +1502,171 @@
         "eligibility": "B.E./B.Tech. in Civil, Civil Infrastructure Engineering, Civil with Computer Applications, Structural Engineering / Architectural Engineering (or) its equivalent degree in the above disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,20,000",
+        "profile": {
+          "overview": "The M.Tech in Structural Engineering at SRM Institute of Science and Technology (SRMIST) offers specialized knowledge in the analysis, design, and construction of structures, focusing on sustainability and resilience. The curriculum includes advanced topics like earthquake-resistant design, material mechanics, and structural dynamics, preparing students for complex engineering challenges. With access to state-of-the-art labs and research opportunities, students develop practical skills to innovate in the fields of civil infrastructure, urban planning, and environmental engineering. Graduates are well-equipped to pursue careers in construction firms, consultancy, government projects, and research organizations.",
+          "careerPath": [
+            "Structural Design Engineer",
+            "Structural Consultant",
+            "Project Engineer",
+            "Research Engineer"
+          ],
+          "careers": [
+            "Construction and infrastructure companies",
+            "Structural consultancy",
+            "Engineering design and project firms"
+          ],
+          "higherStudies": [
+            "Ph.D. in Structural Engineering",
+            "Advanced research in structural materials and infrastructure"
+          ]
+        }
       },
       {
         "faculty": "ARCHITECTURE PROGRAMME",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Arch - Architecture (Duration: 5 Years)",
-        "eligibility": "Pass in 10+2 scheme of examination with at least 50% aggregate marks in Physics, Chemistry and Mathematics and also at least 50% marks in aggregate of the 10+2 level examination or passed 10+3 Diploma Examination with Mathematics as compulsory subject with at least 50% marks in aggregate. Qualify an Aptitude Test in Architecture (NATA) conducted by the Council of Architecture or by a competent authority of the Central Government or the respective State Government complying with the admission norms prescribed by the Council of Architecture / competent authority. Eligibility norms will be aligned as per the norms amended by the Council of Architecture from time to time.",
+        "eligibility": "Pass in 10+2 scheme of examination with at least 50% aggregate marks in Physics, Chemistry and Mathematics and also at least 50% marks in aggregate of the 10+2 level examination or passed 10+3 Diploma Examination with Mathematics as compulsory subject with at least 50% marks in aggregate.\nQualify an Aptitude Test in Architecture (NATA) conducted by the Council of Architecture or by a competent authority of the Central Government or the respective State Government complying with the admission norms prescribed by the Council of Architecture / competent authority.\nEligibility norms will be aligned as per the norms amended by the Council of Architecture from time to time.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "5 years",
+        "fees": "₹2,00,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Architect",
+            "Architectural Designer",
+            "Urban Planner",
+            "Interior Design Consultant",
+            "BIM Specialist",
+            "Sustainable Design Consultant"
+          ],
+          "careers": [
+            "Architectural and design firms",
+            "Construction and real estate companies",
+            "Urban planning consultancies",
+            "Interior design firms",
+            "Infrastructure and project management companies"
+          ],
+          "higherStudies": [
+            "M.Arch in specialised areas",
+            "Master's in Urban Planning",
+            "Landscape Architecture",
+            "Sustainable Architecture",
+            "Ph.D. in Architecture"
+          ]
+        }
       },
       {
         "faculty": "ARCHITECTURE PROGRAMME",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Des - Interior Design (Duration 4 years)",
-        "eligibility": "Pass in 10+2 scheme of examination or any other equivalent examination conducted by any authority recognized by SRMIST with at least 50% aggregate marks in 10+2 level examination. Candidate can belong to any group of study (Science, Commerce, Fine Arts or any other stream). Candidates with UCEED score will be given preference.",
+        "eligibility": "Pass in 10+2 scheme of examination or any other equivalent examination conducted by any authority recognized by SRMIST with at least 50% aggregate marks in 10+2 level examination.\nA candidate can belong to any group of study (Science, Commerce, Fine Arts or any other stream).\nCandidates with a UCEED score will be given preference.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹1,50,000",
+        "profile": {
+          "overview": "The Bachelor of Design (B.Des) in Interior Design focuses on creating functional, aesthetic and sustainable interior spaces. The programme develops skills in space planning, interior architecture, furniture design, materials, lighting, colour concepts, 3D visualisation and design technology.",
+          "careerPath": [
+            "Interior Designer",
+            "Interior Space Planner",
+            "Furniture Designer",
+            "Exhibition Designer",
+            "Lighting Designer",
+            "3D Visualisation Specialist",
+            "Interior Design Consultant"
+          ],
+          "careers": [
+            "Interior design and architectural firms",
+            "Real estate and construction companies",
+            "Furniture and modular design industries",
+            "Hospitality and retail design sectors",
+            "Exhibition and event design companies",
+            "Interior design consultancies and startups"
+          ],
+          "higherStudies": [
+            "M.Des in Interior Design",
+            "M.Des in Spatial Design",
+            "Master's in Interior Architecture",
+            "Master's in Furniture Design",
+            "Master's in Sustainable Design",
+            "Ph.D. in Design and Built Environment"
+          ]
+        }
       },
       {
         "faculty": "ARCHITECTURE PROGRAMME",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Des - Industrial Design (Duration 4 years)",
-        "eligibility": "Pass in 10+2 scheme of examination or any other equivalent examination conducted by any authority recognized by SRMIST with at least 50% aggregate marks in 10+2 level examination. Candidate can belong to any group of study (Science, Commerce, Fine Arts or any other stream). Candidates with UCEED score will be given preference.",
+        "eligibility": "Pass in 10+2 scheme of examination or any other equivalent examination conducted by any authority recognized by SRMIST with at least 50% aggregate marks in 10+2 level examination.\nA candidate can belong to any group of study (Science, Commerce, Fine Arts or any other stream).\nCandidates with a UCEED score will be given preference.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "4 years",
+        "fees": "₹1,50,000",
+        "profile": {
+          "overview": "The B.Des in Industrial Design program focuses on creating innovative, functional and aesthetically appealing products that enhance user experiences. It covers design fundamentals, product development, sketching, 3D modelling, materials, ergonomics and design thinking. The program emphasizes creativity, problem-solving and sustainable design practices to develop user-centric solutions. Students gain practical design and technical skills, preparing them for careers in product design, industrial design, innovation, manufacturing and design consultancy.",
+          "careerPath": [
+            "Industrial Designer",
+            "Product Designer",
+            "UX/Product Design Associate",
+            "Design Researcher"
+          ],
+          "careers": [
+            "Product design studios",
+            "Manufacturing and consumer product industries",
+            "Innovation teams and design consultancies"
+          ],
+          "higherStudies": [
+            "M.Des in Industrial or Product Design",
+            "Interaction Design",
+            "Design Management",
+            "Design research"
+          ]
+        }
       },
       {
         "faculty": "ARCHITECTURE PROGRAMME",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Arch - Architecture and Construction Project Management",
-        "eligibility": "50% aggregate in the Bachelor of Architecture degree program or any other equivalent qualification recognized by the Council of Architecture / competent authority. Qualify in Post Graduate Entrance Test in Architecture (PG NATA) conducted by the Council of Architecture or by a competent authority of the Central Government or the respective State Government complying with the admission norms prescribed by the Council of Architecture / Competent Authority. Eligibility norms will be aligned as per the norms amended by the Council of Architecture from time to time.",
+        "eligibility": "50% aggregate in Bachelor of Architecture degree program or any other equivalent qualification recognized by the Council of Architecture / competent authority.\nQualify in Post Graduate Entrance Test in Architecture (PG NATA) conducted by the Council of Architecture or by a competent authority of the Central Government or the respective State Government complying with the admission norms prescribed by the Council of Architecture / Competent Authority.\nEligibility norms will be aligned as per the norms amended by the Council of Architecture from time to time.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,50,000",
+        "profile": {
+          "overview": "The M.Arch in Architecture and Construction Project Management integrates architectural design with project planning, construction management, cost estimation, contracts, scheduling and project execution. The programme prepares graduates to manage architectural and construction projects efficiently, with emphasis on quality, sustainability, coordination and professional practice.",
+          "careerPath": [
+            "Construction Project Manager",
+            "Project Architect",
+            "Planning and Scheduling Consultant",
+            "Construction Management Consultant",
+            "Project Coordinator",
+            "Cost and Estimation Consultant",
+            "Design and Construction Manager"
+          ],
+          "careers": [
+            "Construction and infrastructure companies",
+            "Architecture and project management consultancies",
+            "Real estate and property development firms",
+            "Construction planning and consultancy organisations",
+            "EPC (Engineering, Procurement and Construction) companies",
+            "Government infrastructure and development organisations"
+          ],
+          "higherStudies": [
+            "Ph.D. in Architecture",
+            "Ph.D. in Construction Management",
+            "Doctoral Research in Project Management",
+            "Research in Sustainable Construction and Infrastructure",
+            "Advanced studies in Urban Development and Built Environment"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -1418,7 +2552,29 @@
         "eligibility": "Passed 10th along with 3 years of diploma in relevant engineering or technology branch from a recognised DOTE Affiliated institution.",
         "lateralEntry": false,
         "partTime": true,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years 6 months",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "The B.Tech in Civil Engineering program focuses on the planning, design, construction and maintenance of infrastructure such as buildings, roads, bridges, dams and transportation systems. It covers core areas including structural engineering, geotechnical engineering, surveying, construction materials, transportation and environmental engineering. The program integrates engineering principles, modern technologies and sustainable construction practices to address real-world infrastructure challenges.",
+          "careerPath": [
+            "Civil Engineer",
+            "Site Engineer",
+            "Project Engineer",
+            "Construction Supervisor"
+          ],
+          "careers": [
+            "Construction and infrastructure",
+            "Engineering consultancy",
+            "Project execution and development"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Civil Engineering",
+            "Structural Engineering",
+            "Construction Management",
+            "Infrastructure Engineering"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL COURSES(WPC)",
@@ -1427,7 +2583,29 @@
         "eligibility": "Passed 10th along with 3 years of diploma in relevant engineering or technology branch from a recognised DOTE Affiliated institution.",
         "lateralEntry": false,
         "partTime": true,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years 6 months",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "The B.Tech in Electrical and Electronics Engineering (EEE) program focuses on the generation, transmission, distribution and utilization of electrical energy. It covers key areas such as electrical machines, power systems, power electronics, control systems, circuit design and renewable energy technologies. The program emphasizes practical applications in electrical infrastructure, industrial automation, electric vehicles and smart energy systems. Students develop technical, analytical and problem-solving skills, preparing them for careers in power generation, electrical industries, renewable energy, automation, research and higher education.",
+          "careerPath": [
+            "Electrical Engineer",
+            "Power Systems Specialist",
+            "Electrical Design Engineer",
+            "Maintenance Engineer"
+          ],
+          "careers": [
+            "Power and energy industries",
+            "Electrical manufacturing and infrastructure",
+            "Industrial maintenance and automation"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Electrical Engineering",
+            "Power Systems",
+            "Power Electronics",
+            "Energy Technologies"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL COURSES(WPC)",
@@ -1436,16 +2614,58 @@
         "eligibility": "Passed 10th along with 3 years of diploma in relevant engineering or technology branch from a recognised DOTE Affiliated institution.",
         "lateralEntry": false,
         "partTime": true,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years 6 months",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "The B.Tech in Mechanical Engineering program focuses on the design, development, manufacturing and maintenance of mechanical systems and machinery. It covers key areas such as engineering mechanics, thermodynamics, fluid mechanics, manufacturing technology, machine design and robotics. The program emphasizes practical applications in automotive, aerospace, manufacturing, energy and industrial automation sectors. Students develop technical, analytical and problem-solving skills, preparing them for careers in mechanical design, production, quality control, research and advanced manufacturing industries.",
+          "careerPath": [
+            "Mechanical Engineer",
+            "Design Engineer",
+            "Production Engineer",
+            "Quality Engineer"
+          ],
+          "careers": [
+            "Manufacturing and automotive sectors",
+            "Engineering services",
+            "Industrial operations and product development"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Mechanical Engineering",
+            "Manufacturing",
+            "Thermal Engineering",
+            "Design Engineering"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL COURSES(WPC)",
         "section": null,
         "title": "M.Tech - Structural Engineering (Part Time)",
-        "eligibility": "B.E./B.Tech. in Civil, Civil Infrastructure Engineering, Civil with Computer Applications, Structural Engineering / Architectural Engineering (or) its equivalent degree in the above disciplines with a minimum aggregate of 50%.",
+        "eligibility": "B.E./B.Tech. in Civil, Civil Infrastructure Engineering, Civil with Computer Applications, Structural Engineering / Architectural Engineering (or) its equivalent degree in the above disciplines with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": true,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "The M.Tech in Structural Engineering at SRM Institute of Science and Technology (SRMIST) offers specialized knowledge in the analysis, design, and construction of structures, focusing on sustainability and resilience. The curriculum includes advanced topics like earthquake-resistant design, material mechanics, and structural dynamics, preparing students for complex engineering challenges. With access to state-of-the-art labs and research opportunities, students develop practical skills to innovate in the fields of civil infrastructure, urban planning, and environmental engineering. Graduates are well-equipped to pursue careers in construction firms, consultancy, government projects, and research organizations.",
+          "careerPath": [
+            "Structural Engineer",
+            "Design Consultant",
+            "Project Engineer",
+            "Technical Specialist"
+          ],
+          "careers": [
+            "Structural consultancy",
+            "Construction and infrastructure",
+            "Engineering design organisations"
+          ],
+          "higherStudies": [
+            "Ph.D. in Structural Engineering",
+            "Advanced infrastructure and structural research"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL COURSES(WPC)",
@@ -1454,7 +2674,27 @@
         "eligibility": "B.E/B.Tech (Any Stream) (except B. Tech in Biotechnology and specialisations, Food Technology and specialisations), Four year Bachelor’s Degree in Mathematics, MCA/ M.Sc (CSE, IT) (or) any equivalent degree in the above Disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": true,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,30,000",
+        "profile": {
+          "overview": "M.Tech in Computer Science and Engineering is a two-year post-graduate program designed for engineers working in various fields to enhance their knowledge and skills with the latest technology developments in Computer Science and Information Technology and related fields. This course offers advanced knowledge of core fundaments in Data Structures and Algorithms, Computer networking, Database systems, Computer System Architecture, Software Engineering and a wide range of optional subjects involving the latest technologies and tools. One full semester is set aside for doing quality project work, with a research focus. This enhances students’ knowledge and also makes them job-focused.",
+          "careerPath": [
+            "Senior Software Developer",
+            "Systems Specialist",
+            "Technical Lead",
+            "Research and Development Engineer"
+          ],
+          "careers": [
+            "Software and IT industries",
+            "Enterprise technology",
+            "Research and product development"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Specialised research and advanced computing studies"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL COURSES(WPC)",
@@ -1463,7 +2703,27 @@
         "eligibility": "B.E/B.Tech (Any Stream) (except B. Tech in Biotechnology and specialisations, Food Technology and specialisations), Four year Bachelor’s Degree in Mathematics, MCA/ M.Sc. (CSE, IT) (or) any equivalent degree in the above Disciplines with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": true,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,50,000",
+        "profile": {
+          "overview": "The Department of Computer Science and Engineering offers the M. Tech. program in Artificial Intelligence and Machine Learning (AI & ML) to develop highly skilled professionals capable of designing intelligent systems and data-driven solutions for real-world problems. The program focuses on advanced concepts, research methodologies, and practical applications of AI and ML across diverse domains. The curriculum provides in-depth theoretical knowledge and hands-on experience in areas such as machine learning algorithms, deep learning, natural language processing, computer vision, data science, big data analytics, reinforcement learning, and intelligent decision-making systems. Students also gain exposure to ethical AI, responsible data usage, and model interpretability, ensuring socially responsible deployment of intelligent technologies.",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Specialist",
+            "Data Scientist",
+            "AI Technical Lead"
+          ],
+          "careers": [
+            "AI and technology companies",
+            "Analytics, automation and digital services",
+            "Research and innovation"
+          ],
+          "higherStudies": [
+            "Ph.D. in AI or Machine Learning",
+            "Advanced research in intelligent systems"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL COURSES(WPC)",
@@ -1472,7 +2732,27 @@
         "eligibility": "B.E./B.Tech. (any stream) (or) MCA/MSc – in Maths/Statistics/IT/Computer Science/Physics/Chemistry (or) its equivalent with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": true,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,30,000",
+        "profile": {
+          "overview": "The increase in demand for Data Science and AI skills in the market has led companies to hire employees with relevant knowledge. To meet this demand, SRM Institute of Science & Technology has launched an M.Tech Program in Data Science & Artificial Intelligence in collaboration with Great Learning. This degree program is offered in a weekend classroom format and includes industry-relevant projects for professionals who want to build job-ready skills. Professionals can learn career-critical skills without quitting their jobs. The program introduces the learners to in-demand skills tools, techniques and technologies like Python, SQL, Tableau, Hadoop, Spark, TensorFlow etc that run AI applications. At the end of the program, the learners will be able to develop ML and Deep Learning algorithms, draw data-driven insights and boost business outcomes. The learning model balances academic rigor and industry relevance with conceptual learning, hands-on labs, assignments and relevant projects in Data Science and AI.",
+          "careerPath": [
+            "AI Engineer",
+            "Data Scientist",
+            "Machine Learning Specialist",
+            "Research Engineer"
+          ],
+          "careers": [
+            "AI and analytics companies",
+            "Technology, finance and healthcare",
+            "Research and product development"
+          ],
+          "higherStudies": [
+            "Ph.D. in AI, Data Science or Computer Science",
+            "Advanced research and interdisciplinary doctoral programmes"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL COURSES(WPC)",
@@ -1481,7 +2761,34 @@
         "eligibility": "1. A Bachelor's degree with minimum aggregate of 50%\n2. Preference would be given to candidates with work experience",
         "lateralEntry": false,
         "partTime": true,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "The Master of Business Administration (MBA) develops managerial, leadership, analytical and entrepreneurial skills. The programme covers key business areas such as finance, marketing, human resources, operations, business analytics and strategic management.",
+          "careerPath": [
+            "Business Analyst",
+            "Marketing Manager",
+            "Financial Analyst",
+            "Human Resource Manager",
+            "Operations Manager",
+            "Business Development Manager",
+            "Entrepreneur"
+          ],
+          "careers": [
+            "Banking and financial institutions",
+            "IT and consulting companies",
+            "Manufacturing and service industries",
+            "Retail and e-commerce companies",
+            "Startups and multinational organisations"
+          ],
+          "higherStudies": [
+            "Ph.D. in Management",
+            "Doctor of Business Administration (DBA)",
+            "Research in Finance, Marketing or Human Resources",
+            "Specialised management and leadership programmes"
+          ]
+        }
       }
     ]
   },

@@ -13,6 +13,7 @@ import {
   Clock,
   Cpu,
   GraduationCap,
+  IndianRupee,
   Info,
   Ruler,
   Search,
@@ -30,7 +31,10 @@ export interface LiveCourse {
   lateralEntry: boolean;
   partTime: boolean;
   level: string;
-  profile?: { overview: string; careers: string[]; higherStudies: string[] };
+  /** careers = placement opportunities; careerPath = job roles */
+  profile?: { overview: string; careerPath?: string[]; careers: string[]; higherStudies: string[] };
+  duration?: string;
+  fees?: string;
   /** overrides the degree chip derived from the title (e.g. "B.Tech – Lateral Entry") */
   degree?: string;
   /** hide the "View eligibility" / "Enquire" footer (e.g. Ph.D. "Available in all disciplines") */
@@ -100,6 +104,7 @@ function splitSection(s: string) {
   const nice = title.charAt(0) + title.slice(1).toLowerCase();
   return { title: nice, duration: m ? m[1].toLowerCase() : null };
 }
+const LEVEL_LABEL: Record<string, string> = { UG: "Undergraduate", PG: "Postgraduate", Diploma: "Diploma", PhD: "Doctoral" };
 const LEVEL_OF = (c: LiveCourse) => (/DIPLOMA/i.test(c.section ?? "") ? "Diploma" : c.level === "PG" ? "PG" : c.level === "UG" ? "UG" : c.level);
 
 /**
@@ -125,7 +130,7 @@ export function LiveCourses({
   commonEligibility?: Record<string, { items: { label: string; text: string }[]; note?: string }>;
   /** compact cards: one small title size for all names, footer without grey band, button on the left */
   compactCards?: boolean;
-  lateral?: { eligibility: string; programmes: string[]; degreeLabel?: string };
+  lateral?: { eligibility: string; programmes: string[]; degreeLabel?: string; profiles?: Record<string, Pick<LiveCourse, "duration" | "fees" | "profile">> };
 }) {
   const { openEnquiry } = useEnquiry();
   const W = wording ?? { one: "course", many: "courses", group: "Faculty" };
@@ -146,7 +151,7 @@ export function LiveCourses({
 
   const base: LiveCourse[] =
     tab === LATERAL && lateral
-      ? lateral.programmes.map((t) => ({ faculty: LATERAL, section: LATERAL_SECTION, title: t, eligibility: lateral.eligibility, lateralEntry: true, partTime: false, level: "UG", degree: lateral.degreeLabel }))
+      ? lateral.programmes.map((t) => ({ faculty: LATERAL, section: LATERAL_SECTION, title: t, eligibility: lateral.eligibility, lateralEntry: true, partTime: false, level: "UG", degree: lateral.degreeLabel, ...lateral.profiles?.[t] }))
       : items.filter((i) => i.faculty === tab);
   const pool = query ? items : base;
   const levels = ["All", ...new Set(pool.map(LEVEL_OF))].filter((l, i, a) => a.indexOf(l) === i);
@@ -409,10 +414,47 @@ export function LiveCourses({
                             <p title={c.title} className={`mt-2 font-display font-medium leading-[1.45] text-ink sm:mt-3 ${compactCards || name.length > 70 ? "text-[0.78125rem] tracking-tight" : name.length > 56 ? "text-[0.8125rem]" : "text-[0.9375rem]"} ${isOpen ? "" : `${name.length > 56 ? "line-clamp-3" : "line-clamp-2"} sm:min-h-[2.75rem]`}`}>
                               {name}
                             </p>
+                            {(c.duration || c.fees) && !isOpen && (
+                              <p className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-medium text-muted">
+                                {c.duration && (
+                                  <span className="inline-flex items-center gap-1">
+                                    <Clock aria-hidden="true" className="h-3.5 w-3.5 text-brand" />
+                                    <span className="capitalize">{c.duration}</span>
+                                  </span>
+                                )}
+                                {c.fees && (
+                                  <span className="inline-flex items-center gap-1">
+                                    <IndianRupee aria-hidden="true" className="h-3.5 w-3.5 text-brand" />
+                                    Fees <span className="font-semibold text-ink">{c.fees}</span>
+                                  </span>
+                                )}
+                              </p>
+                            )}
                             <AnimatePresence initial={false}>
                               {isOpen && (
                                 <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
-                                  {c.profile && <p className="mt-3 text-sm leading-relaxed text-muted">{c.profile.overview}</p>}
+                                  {(c.duration || c.fees) && (
+                                    <dl className="mt-3 grid gap-2.5 sm:grid-cols-3">
+                                      {[
+                                        { t: "Degree Level", v: LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
+                                        { t: "Duration", v: c.duration, Icon: Clock },
+                                        { t: "Fees", v: c.fees, Icon: IndianRupee },
+                                      ]
+                                        .filter((m) => m.v)
+                                        .map(({ t, v, Icon }) => (
+                                          <div key={t} className="flex items-start gap-3 rounded-xl border border-line bg-white p-3 shadow-[0_1px_2px_rgba(10,20,50,0.04)]">
+                                            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[var(--hl)] text-brand-ink">
+                                              <Icon aria-hidden="true" className="h-[1.125rem] w-[1.125rem]" />
+                                            </span>
+                                            <span className="min-w-0">
+                                              <dt className="font-display text-sm font-semibold text-brand">{t}</dt>
+                                              <dd className="mt-0.5 text-sm font-medium capitalize text-ink">{v}</dd>
+                                            </span>
+                                          </div>
+                                        ))}
+                                    </dl>
+                                  )}
+                                  {c.profile?.overview && <p className="mt-3 text-sm leading-relaxed text-muted">{c.profile.overview}</p>}
                                   <div className="mt-3 rounded-xl border-l-4 border-[var(--hl)] bg-[var(--hl-soft)] p-3.5">
                                     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--hl-ink)]">Eligibility</p>
                                     <p className="mt-1.5 whitespace-pre-line text-sm leading-relaxed text-ink/80">
@@ -420,11 +462,12 @@ export function LiveCourses({
                                     </p>
                                   </div>
                                   {c.profile && (
-                                    <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                                    <div className={`mt-3 grid gap-3 sm:grid-cols-2 ${c.profile.careerPath?.length ? "lg:grid-cols-3" : ""}`}>
                                       {[
+                                        { t: "Career path", Icon: UserCog, items: c.profile.careerPath ?? [] },
                                         { t: "Placement opportunities", Icon: Briefcase, items: c.profile.careers },
                                         { t: "Higher studies", Icon: GraduationCap, items: c.profile.higherStudies },
-                                      ].map(({ t, Icon, items }) => (
+                                      ].filter((b) => b.items.length).map(({ t, Icon, items }) => (
                                         <div key={t} className="rounded-xl border border-line bg-surface-alt/60 p-3.5">
                                           <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-brand">
                                             <Icon aria-hidden="true" className="h-3.5 w-3.5" /> {t}
