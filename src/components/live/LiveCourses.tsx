@@ -34,6 +34,8 @@ export interface LiveCourse {
   /** careers = placement opportunities; careerPath = job roles */
   profile?: { overview: string; careerPath?: string[]; careers: string[]; higherStudies: string[] };
   duration?: string;
+  /** Optional honours / fourth-year information supplied with the duration. */
+  durationNote?: string;
   fees?: string;
   /** overrides the degree chip derived from the title (e.g. "B.Tech – Lateral Entry") */
   degree?: string;
@@ -445,6 +447,7 @@ export function LiveCourses({
                                         ))}
                                     </dl>
                                   )}
+                                  {c.durationNote && <p className="mt-3 text-sm leading-relaxed text-muted">{c.durationNote}</p>}
                                   {c.profile?.overview && <p className="mt-3 text-sm leading-relaxed text-muted">{c.profile.overview}</p>}
                                   <div className="mt-3 rounded-xl border-l-4 border-[var(--hl)] bg-[var(--hl-soft)] p-3.5">
                                     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--hl-ink)]">Eligibility</p>

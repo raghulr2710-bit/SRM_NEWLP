@@ -199,7 +199,7 @@ function MarqueeRow({ logos, reverse, duration }: { logos: Logo[]; reverse?: boo
     <div className="marquee relative overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)] motion-reduce:[mask-image:none]">
       <ul
         className="marquee-track flex w-max gap-3 py-1.5 motion-reduce:w-auto motion-reduce:flex-wrap motion-reduce:justify-center"
-        style={{ "--marquee-duration": `${duration}s`, animationDirection: reverse ? "reverse" : undefined } as CSSProperties}
+        style={{ "--marquee-duration": `${duration}s`, animationDirection: reverse ? "reverse" : undefined, paddingRight: 12 } as CSSProperties}
       >
         {[...logos, ...logos].map((l, i) => (
           <li

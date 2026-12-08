@@ -1,5 +1,4 @@
 import Image from "next/image";
-import type { CSSProperties } from "react";
 import {
   Award,
   BookOpen,
@@ -28,6 +27,7 @@ import { Reveal } from "@/components/common/Reveal";
 import { PhoneLink } from "@/components/common/Cta";
 import { btn } from "@/components/common/buttons";
 import { PromoVideo } from "../PromoVideo";
+import { LogoMarquee } from "../LiveMotion";
 import { Heading, Pic, PromoHeading, Value, type Img } from "../parts";
 import type { LiveData, LiveImg } from "../types";
 import { FocusGallery, SpotlightCard, TiltCard, TimelineRail, QuoteSlider, WhyShowcase } from "./easwari.client";
@@ -179,7 +179,7 @@ function EasPlacements({ live }: SectionProps) {
   );
 }
 
-/** Recruiters: logo grid with aceternity-components-hover-border-gradient style borders on hover. */
+/** Recruiters: two seamless logo rows moving in opposite directions. */
 function EasRecruiters({ live }: SectionProps) {
   if (!live.recruiters) return null;
   const logos = live.recruiters.logos.filter((l) => l.logo);
@@ -189,21 +189,7 @@ function EasRecruiters({ live }: SectionProps) {
         <Heading>
           {live.recruiters.heading}
         </Heading>
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
-          {logos.map((l, i) => (
-            <Reveal as="li" key={l.name} delay={0.03 * (i % 8)} className="group relative overflow-hidden rounded-xl bg-line p-px">
-              <span
-                aria-hidden="true"
-                className="absolute left-1/2 top-1/2 aspect-square w-[160%] -translate-x-1/2 -translate-y-1/2 opacity-0 transition-opacity duration-300 [background:conic-gradient(from_0deg,transparent_0deg,var(--brand)_70deg,var(--hl)_120deg,transparent_180deg,transparent_360deg)] group-hover:opacity-100 motion-safe:animate-spin motion-safe:[animation-duration:3.5s]"
-              />
-              <span className="relative block h-20 rounded-[11px] bg-white p-3">
-                <span className="relative block h-full w-full">
-                  <Pic img={l.logo} sizes="(min-width:1024px) 140px, (min-width:640px) 22vw, 45vw" contain />
-                </span>
-              </span>
-            </Reveal>
-          ))}
-        </ul>
+        <LogoMarquee logos={logos} />
       </div>
     </section>
   );

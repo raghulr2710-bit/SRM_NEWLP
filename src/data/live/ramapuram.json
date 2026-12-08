@@ -1672,221 +1672,304 @@
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Commerce",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Commerce program is an undergraduate degree designed to impart analytical skills, financial literacy, business acumen, knowledge of business laws, and taxation. The curriculum aims to prepare students for diverse professional careers in banking, accounting, insurance, and financial management by combining core commerce principles with practical, industry-aligned knowledge.",
+          "overview": "Bachelor of Commerce is an undergraduate degree program designed to impart analytical skills, financial literacy, business acumen, knowledge of business laws, and taxation, with the aim of preparing students for careers in banking, accounting, insurance, and finance. The program focuses on equipping students with the practical knowledge needed to succeed in various sectors of business and finance.",
           "careers": [
-            "Accountant",
-            "Financial Analyst",
-            "Junior Auditor",
-            "Tax Consultant",
-            "Business Analyst"
+            "Accountancy",
+            "Finance",
+            "Marketing",
+            "Business Management",
+            "Entrepreneurship",
+            "Banking and Finance"
           ],
           "higherStudies": [
-            "Master of Commerce (M.Com)",
-            "Master of Business Administration (MBA)",
-            "Chartered Accountancy (CA)",
-            "Cost and Management Accountancy (CMA)",
-            "Company Secretaryship (CS)"
+            "Master's in Commerce (M.Com.)",
+            "Master's in Business Administration (MBA)",
+            "Professional Certifications"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Corporate Secretaryship",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "Bachelor of Commerce in Corporate Secretaryship is an undergraduate program designed to build expertise in corporate law, corporate governance, and corporate management. This program equips students with the skills required to excel as company secretaries or corporate governance professionals. The curriculum provides a thorough understanding of corporate law and its practical applications across diverse business environments. Core subjects include Business Law, Corporate Law, Company Secretaryship, Corporate Governance, Financial Management, and Taxation, offering students a well-rounded education in the field.",
+          "careers": [
+            "Corporate Secretary",
+            "Compliance Officer",
+            "Legal Assistant",
+            "Corporate Governance Specialist",
+            "Executive Assistant",
+            "Legal and Regulatory Analyst"
+          ],
+          "higherStudies": [
+            "Master's in Corporate Secretaryship",
+            "Master's in Business Law",
+            "Company Secretary (CS) Professional Course",
+            "Postgraduate Diploma in Corporate Governance"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Accounting and Finance",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Commerce in Accounting and Finance is an undergraduate program designed to offer in-depth knowledge in Accounts, Cost Accounting, Financial Management, and Taxation. Beyond technical core subjects, the program fosters broader social awareness and a deeper understanding of accounting and finance within a societal context.",
+          "overview": "Bachelor of Commerce in Accounting and Finance is an undergraduate program designed to offer in-depth knowledge in areas such as Accounts, Cost Accounting, Financial Management, and Taxation. In addition to these core subjects, the program fosters a broader perspective by encouraging social awareness and a deeper understanding of Accounting and Finance in a societal context.",
           "careers": [
-            "Chartered Accountant (CA)",
-            "Certified Public Accountant (CPA)",
-            "Management Accountant",
-            "Forensic Accountant",
-            "Financial Analyst"
+            "Accounting",
+            "Financial Analysis",
+            "Taxation",
+            "Auditing",
+            "Banking and Finance",
+            "Investment Management"
           ],
           "higherStudies": [
-            "Master's in Commerce (M.Com.) with focus on Accounting and Finance",
+            "Master's in Commerce (M.Com.) with a focus on Accounting and Finance",
             "Master's in Business Administration (MBA) with Finance specialization",
-            "Master's in Professional Accounting",
-            "Master's in Finance and Accounting",
-            "Chartered Professional Accountant (CPA) Program"
+            "Professional Certifications"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Information Systems and Management",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Commerce in Information System and Management is a dynamic undergraduate program designed to cultivate knowledge, technical skills, a positive attitude, and strong ethical values through interactive learning. The program equips students to adapt to rapidly changing business environments, ensuring proficiency in information systems and management.",
+          "overview": "Bachelor of Commerce in Information System and Management is an undergraduate program which is designed to develop knowledge, skills, a positive attitude, and strong ethical values through innovative and interactive learning approaches. The program equips students to adapt to the rapidly changing business environment, ensuring proficiency in the field of information systems and management.",
           "careers": [
             "IT Manager",
             "Systems Analyst",
             "Project Manager",
             "Business Intelligence Analyst",
-            "Database Administrator"
+            "Database Administrator",
+            "E-Commerce Specialist"
           ],
           "higherStudies": [
             "Master's in Information Systems Management",
             "Master's in Business Administration (MBA) with IT focus",
-            "Master's in Business Analytics",
-            "Master's in Computer Applications (M.C.A.)",
-            "Professional IT & Systems Certifications"
+            "Professional Certifications"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Professional Accounting",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,60,000",
+        "profile": {
+          "overview": "Bachelor of Commerce in Professional Accounting is an undergraduate program designed to prepare students with the skills and knowledge necessary for a thriving career in accounting. The program provides a solid foundation in accounting principles, financial management, taxation, auditing, and related disciplines, equipping students for diverse opportunities in the accounting and finance sectors.",
+          "careers": [
+            "Chartered Accountant (CA)",
+            "Certified Public Accountant (CPA)",
+            "Management Accountant",
+            "Forensic Accountant",
+            "Financial Analyst",
+            "Tax Consultant",
+            "Auditor",
+            "Financial Controller"
+          ],
+          "higherStudies": [
+            "Master's in Professional Accounting",
+            "Master's in Finance and Accounting",
+            "Chartered Professional Accountant (CPA) Program",
+            "MBA in Accounting"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Strategic Finance",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,25,000",
+        "profile": {
+          "overview": "Bachelor of Commerce in Strategic Finance is an undergraduate program designed to address the evolving needs of the contemporary business world, emphasizing the development of a solid foundation in financial principles and strategic decision-making. The curriculum explores key areas such as finance, risk management, investment strategies, and business analytics, providing students with a comprehensive understanding of these crucial business domains.",
+          "careers": [
+            "Financial Analyst",
+            "Investment Banker",
+            "Finance Manager",
+            "Risk Analyst",
+            "Financial Consultant",
+            "Treasury Analyst"
+          ],
+          "higherStudies": [
+            "Master's in Finance or Financial Management",
+            "Chartered Financial Analyst (CFA) Program",
+            "Master of Business Administration (MBA) in Finance",
+            "Certifications in Financial Planning",
+            "Postgraduate Diploma in Financial Risk Management",
+            "Professional Courses in Strategic Management"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - International Accounting & Finance",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Commerce in International Accounting and Finance provides a comprehensive foundation in accounting principles, global financial management, international taxation, and auditing. It equips students with the expertise needed to excel in international financial environments.",
+          "overview": "Bachelor of Commerce in International Accounting and Finance is an undergraduate program designed to prepare students with the expertise needed to excel in global accounting and finance. The course offers a comprehensive foundation in accounting principles, financial management, taxation, and auditing, equipping students with the skills for success in international financial environments.",
           "careers": [
             "Financial Analyst",
             "Corporate Financial Manager",
             "International Auditor",
             "Investment Analyst",
-            "Global Tax Consultant"
+            "Global Tax Consultant",
+            "Treasury Analyst",
+            "Financial Controller (International)",
+            "Risk Management Specialist"
           ],
           "higherStudies": [
             "Master's in International Finance",
             "Master's in Global Accounting",
             "MBA in Finance",
-            "Chartered Financial Analyst (CFA) Certification",
-            "Certified Public Accountant (CPA) Global Certification"
+            "Chartered Financial Analyst (CFA) Certification"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,25,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Logistics",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "1. A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Commerce (Honours) in Logistics focuses on supply chain management, freight forwarding, inventory control, and international trade operations. Integrated with core commerce principles, it prepares graduates to streamline global supply chains and manage modern commercial logistics.",
+          "overview": "Bachelor of Commerce in Logistics is an undergraduate program designed to develop expertise in logistics management, supply chain operations, transportation, warehousing, and distribution management. This program equips students with the knowledge and practical skills required to manage the movement, storage, and distribution of goods efficiently across domestic and international markets.\n\nThe curriculum provides a comprehensive understanding of logistics operations and supply chain management, preparing students to meet the growing demands of the logistics and transportation industry. Core subjects include Logistics Management, Supply Chain Management, Transportation Management, Warehouse Management, Inventory Management, International Trade, Export and Import Management, Shipping and Freight Forwarding, and Business Management, offering students a well-rounded education in the field.",
           "careers": [
-            "Supply Chain Analyst",
             "Logistics Executive",
-            "Inventory Control Manager",
-            "Freight Forwarding Specialist",
-            "Procurement Manager"
+            "Supply Chain Analyst",
+            "Warehouse Operations Executive",
+            "Transportation Coordinator",
+            "Inventory Control Executive",
+            "Shipping and Freight Forwarding Executive"
           ],
           "higherStudies": [
-            "MBA in Supply Chain & Logistics Management",
-            "M.Sc. in Supply Chain Management",
-            "Master of Commerce (M.Com.)",
-            "Post Graduate Diploma in Logistics & Shipping",
-            "Certified Supply Chain Professional (CSCP)"
+            "Master's in Logistics and Supply Chain Management",
+            "MBA in Logistics and Supply Chain Management",
+            "Master's in International Business",
+            "Master's in Shipping and Port Management"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Computer Applications",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Commerce in Computer Applications merges commerce and IT. It equips students with practical skills in accounting, business principles, and computer programming, preparing graduates for roles in business analysis, software development, and IT consulting.",
+          "overview": "Bachelor of Commerce in Computer Applications is an undergraduate program merging commerce and IT. It equips students with skills in accounting, business, and programming, fostering a holistic approach to tackle evolving industry demands. Graduates are prepared for roles in business analysis, software development, and IT consulting.",
           "careers": [
-            "Software Developer",
-            "Web Developer",
-            "Database Administrator",
-            "IT Consultant",
-            "Systems Analyst"
+            "Software Development",
+            "Web Development",
+            "Database Administration",
+            "IT Consulting",
+            "Systems Analysis",
+            "E-Commerce Management"
           ],
           "higherStudies": [
             "Master's in Computer Applications (M.C.A.)",
             "Master's in Information Technology",
-            "MBA in Information Systems",
-            "Master's in Data Science",
-            "Professional IT Certifications (e.g., Oracle / Microsoft)"
+            "Professional Certifications (e.g., Oracle Certified Professional, Microsoft Certified Professional)"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,00,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Banking, Financial Services and Insurance",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Commerce in Banking, Financial Services, and Insurance (BFSI) is structured to impart core principles of banking operations, retail banking, risk and recovery management, and FOREX & treasury. The course equips students with practical skills to be productive from day one in the financial sector.",
+          "overview": "Bachelor of Commerce in Banking, Financial Services, and Insurance (BFSI) is an undergraduate program designed to impart the principles of banking, branch operations, retail banking, risk and recovery management, and foreign exchange (FOREX) & treasury. The course aims to equip students with the skills and knowledge needed to be productive from day one in the fields of banking, insurance, and finance. It is structured to prepare students for the dynamic demands of the BFSI sector, ensuring they are ready to contribute immediately upon entering the workforce.",
           "careers": [
-            "Banking and Financial Services Executive",
-            "Insurance Underwriter",
-            "Investment Banking Associate",
-            "Risk Management Specialist",
-            "Wealth Manager"
+            "Banking and Financial Services",
+            "Insurance",
+            "Investment Banking",
+            "Risk Management",
+            "Wealth Management",
+            "Financial Analysis"
           ],
           "higherStudies": [
             "Master's in Banking and Finance",
             "Master's in Financial Services",
             "Chartered Financial Analyst (CFA) Program",
-            "Insurance and Risk Management Courses",
-            "MBA in Finance"
+            "Insurance and Risk Management Courses"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,00,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Business Analytics",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The B.Com. Business Analytics program is a multidisciplinary initiative integrating commerce fundamentals with data science, digital technology, strategic decision-making, and business intelligence. It prepares graduates to become analytically empowered professionals capable of navigating complex digital economies.",
+          "overview": "The B.Com Business Analytics flagship programme is a transformative, future-focused, and multidisciplinary academic initiative designed to redefine undergraduate commerce education in India. By seamlessly integrating commerce fundamentals with data science, digital technology, strategic decision-making, and business intelligence, the programme prepares graduates to become analytically empowered professionals capable of navigating complex business environments. It equips students with advanced digital competencies, hands-on analytical tools, data-driven problem-solving skills, and real-world industry exposure, fostering an agile mindset essential for leadership in the digital economy. The curriculum is highly flexible, offering students a wide range of elective options to tailor their learning according to their interests and career aspirations. Additionally, the programme supports credit transfer through recognized micro-credential courses, allowing students to gain academic credit for relevant online or industry-aligned learning. Drawing on insights from multiple discipline finance, marketing, operations, computer science, and statistics—the programme ensures a holistic, multidisciplinary learning experience that balances theoretical understanding with practical application.",
           "careers": [
             "Business Analyst",
             "Operations Analyst",
@@ -1895,257 +1978,387 @@
             "Market Research Analyst"
           ],
           "higherStudies": [
-            "Master of Business Administration (MBA)",
-            "Master of Commerce (M.Com)",
-            "M.Sc. in Finance / Accounting / Business Analytics",
-            "Chartered Accountant (CA) / Cost and Management Accountant (CMA)",
-            "Chartered Financial Analyst (CFA) / ACCA / CPA"
+            "MBA (Master of Business Administration)",
+            "M.Com (Master of Commerce)",
+            "M.Sc. (Finance / Accounting / Business Analytics)",
+            "CA (Chartered Accountant)",
+            "CMA (Cost and Management Accountant)",
+            "CFA (Chartered Financial Analyst)",
+            "ACCA (Association of Chartered Certified Accountants)",
+            "CPA (Certified Public Accountant)",
+            "PGDM (Post Graduate Diploma in Management)"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,20,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Fintech",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "1. A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,20,000",
+        "profile": {
+          "overview": "Bachelor of Commerce in FinTech (Financial Technology) is an undergraduate program designed to develop expertise in financial services, digital banking, financial technology, and emerging financial innovations. This program equips students with the knowledge and skills required to understand the integration of finance and technology in the modern business environment.\n\nThe curriculum provides a comprehensive understanding of traditional financial concepts combined with emerging technologies used in the financial services industry. It prepares students to adapt to the rapidly evolving digital finance sector. Core subjects include Financial Management, Financial Accounting, Banking and Insurance, Digital Banking, Financial Technology, Investment Management, Financial Markets, Blockchain Technology, Cryptocurrency Fundamentals, Data Analytics, and Risk Management, offering students a well-rounded education in finance and technology.",
+          "careers": [
+            "FinTech Analyst",
+            "Financial Analyst",
+            "Digital Banking Executive",
+            "Investment Analyst",
+            "Banking Operations Executive",
+            "Financial Data Analyst",
+            "Payment Operations Executive"
+          ],
+          "higherStudies": [
+            "Master's in Financial Technology (FinTech)",
+            "MBA in Finance",
+            "MBA in Financial Technology",
+            "Master's in Financial Analytics",
+            "Master's in Banking and Financial Services",
+            "Master's in Business Analytics"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Com* - Finance and Taxation (embedded with Coaching for Chartered Accountant (CA))",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,60,000",
+        "profile": {
+          "overview": "Bachelor of Commerce in Finance and Taxation is an undergraduate program integrating commerce with specialized coaching for Chartered Accountancy (CA). It equips students with in-depth knowledge of finance, taxation, and business principles, preparing them for careers as CA professionals. The curriculum focuses on practical skills, ensuring graduates are well-prepared to handle the complexities of financial management and taxation across various industries.",
+          "careers": [
+            "Chartered Accountant",
+            "Tax Consultant",
+            "Auditor",
+            "Financial Analyst",
+            "Corporate Finance Officer",
+            "Accounting Manager"
+          ],
+          "higherStudies": [
+            "Chartered Accountant (CA) Professional Course",
+            "Master's in Finance and Taxation",
+            "Master's in Business Administration (MBA) with Finance specialization"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.A* - English",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Arts in English program focuses on English literature, linguistics, phonetics, creative writing, and literary history. It fosters critical thinking, analytical depth, and advanced communication skills.",
+          "overview": "Bachelor of Arts in English is an undergraduate program focused on the study of English literature, including linguistics, phonetics, history, and more. The course helps students develop expertise in learning, speaking, reading, and writing, enhancing their skills and efficiency. This degree fosters critical thinking, analytical skills, and strong communication abilities.",
           "careers": [
-            "Content Writer & Blogger",
-            "Copywriter",
-            "Technical Writer",
-            "Public Relations Officer",
-            "Editorial & Publishing Assistant"
+            "Journalism",
+            "Content Writing and Blogging",
+            "Creative Writing",
+            "Teaching and Academia",
+            "Copywriting",
+            "Technical Writing",
+            "Digital Marketing",
+            "Publishing"
           ],
           "higherStudies": [
-            "Master's in English Literature / Creative Writing",
             "Master's in Journalism or Mass Communication",
             "Master's in Digital Marketing or Technical Writing",
-            "Master of Education (M.Ed.)",
-            "MBA in Marketing or Communication"
+            "Master's in English Literature or Creative Writing",
+            "Master's in Business Administration (MBA) with a Focus on Marketing or Communication",
+            "Master's in Education (M.Ed.)",
+            "Master's in Digital Humanities",
+            "Master's in Public Relations",
+            "Master's in Library and Information Science"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹60,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.A* - Journalism and Mass Communications",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Arts in Journalism and Mass Communication focuses on core media concepts, news reporting, broadcast media, public relations, digital journalism, and multimedia production to prepare students for dynamic media careers.",
+          "overview": "Bachelor of Arts in Journalism and Mass Communication is an undergraduate program designed for students aspiring to build careers in journalism and media. The course focuses on equipping students with essential journalistic and media skills, providing a strong foundation in the core concepts of the field.",
           "careers": [
-            "News Reporter & Writer",
-            "Digital Media & Online Journalist",
-            "Editorial Executive",
-            "Public Relations (PR) Specialist",
-            "Multimedia Producer"
+            "News Reporting and Writing Broadcast Journalism",
+            "Digital Media and Online Journalism",
+            "Editorial Roles",
+            "Public Relations (PR)",
+            "Multimedia Production",
+            "Photojournalism",
+            "Social Media Management"
           ],
           "higherStudies": [
             "Master's in Journalism or Mass Communication",
             "Master's in Public Relations",
             "Master's in Digital Media",
-            "Master's in Communication Studies",
-            "Master's in Film & Media Studies"
+            "Master's in Communication Studies"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹60,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "BCA* - Computer applications",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%. Mandatory subjects : 10 + 2 (Higher Secondary) with Mathematics / Business Mathematics / Statistics / Business Statistics/ Allied Mathematics / Computer Science/ Computer Application as one of the core subjects",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%.\nMandatory subjects :\n10 + 2 (Higher Secondary) with Mathematics / Business Mathematics / Statistics / Business Statistics/ Allied Mathematics / Computer Science/ Computer Application as one of the core subjects.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Computer Applications program provides a solid foundation in software development, programming languages, database management, web development, computer networks, and information security.",
+          "overview": "Bachelor of Computer Applications is an undergraduate program designed to provide students with a solid foundation in computer science and applications. The curriculum emphasizes software and application development, computer programming, database management, and web development. Additionally, students gain knowledge in computer networks, operating systems, and information security.",
           "careers": [
             "Software Developer",
             "Web Developer",
-            "Systems Analyst",
+            "System Analyst",
             "Database Administrator",
-            "Network Administrator"
+            "Network Administrator",
+            "IT Consultant",
+            "Mobile App Developer",
+            "Quality Assurance Analyst"
           ],
           "higherStudies": [
             "Master's in Computer Applications (M.C.A.)",
             "Master's in Information Technology (M.I.T.)",
-            "MBA in Information Systems",
+            "Master's in Business Administration (M.B.A.) in Information Systems",
             "Master's in Data Science",
             "Master's in Computer Science"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "BCA* - Data Science",
-        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognised government or competent authority with a minimum aggregate of 50%. Mandatory subjects : 10 + 2 (Higher Secondary) with Mathematics / Business Mathematics / Statistics / Business Statistics/ Allied Mathematics / Computer Science/ Computer Application as one of the core subjects.",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%.\nMandatory subjects :\n10 + 2 (Higher Secondary) with Mathematics / Business Mathematics / Statistics / Business Statistics/ Allied Mathematics / Computer Science/ Computer Application as one of the core subjects.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Computer Applications in Data Science blends computer science fundamentals with data analysis, machine learning, and artificial intelligence. It equips students to meet industry demand for data professionals across tech, finance, and healthcare sectors.",
+          "overview": "Bachelor of Computer Applications in Data Science is an undergraduate degree designed to equip students with the foundational knowledge of computer science, data analysis, machine learning, and artificial intelligence (AI). This program blends the principles of computing and data science to address the growing demand for data professionals in various industries, including finance, healthcare, technology, and business analytics.",
           "careers": [
             "Data Analyst",
             "Machine Learning Engineer",
             "Big Data Engineer",
             "Business Intelligence Analyst",
-            "Data Scientist"
+            "Data Scientist",
+            "Database Administrator",
+            "Data Engineer",
+            "IoT Data Analyst"
           ],
           "higherStudies": [
             "Master's in Data Science",
             "Master's in Machine Learning",
-            "Master's in Big Data Analytics",
-            "Master of Computer Applications (MCA)",
-            "M.Sc. in Artificial Intelligence"
+            "Master's in Big Data Analytics"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "BCA*- Computer Applications with Specialization in Generative AI",
-        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognised government or competent authority with a minimum aggregate of 50%. Mandatory subjects : 10 + 2 (Higher Secondary) with Mathematics / Business Mathematics / Statistics / Business Statistics/ Allied Mathematics / Computer Science/ Computer Application as one of the core subjects.",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG"
-      },
-      {
-        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
-        "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Sc* - Biotechnology",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% Mandatory subjects :1. Biology 2. Atleast one of Physics/ Chemistry/ Computer Science/ Mathematics/ Psychology or any Life Science subjects.",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG"
-      },
-      {
-        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
-        "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Sc* - Computer science",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognised government or competent authority with a minimum aggregate of 50%. Mandatory subjects :1. Atleast one of Mathematics / Business Mathematics / Statistics / Allied Mathematics.",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%.\nMandatory subjects :\n10 + 2 (Higher Secondary) with Mathematics / Business Mathematics / Statistics / Business Statistics/ Allied Mathematics / Computer Science/ Computer Application as one of the core subjects.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000",
         "profile": {
-          "overview": "The Bachelor of Science in Computer Science covers theoretical computing foundations and practical experience in hardware, software, and systems development. It prepares graduates to innovate technological solutions for complex computing problems.",
-          "careers": [
-            "Software Developer",
-            "Systems Analyst",
-            "Database Administrator",
-            "Network Engineer",
-            "Cybersecurity Analyst"
-          ],
-          "higherStudies": [
-            "Master's in Computer Science",
-            "Master's in Information Technology",
-            "Master's in Artificial Intelligence",
-            "Master of Computer Applications (MCA)",
-            "M.Sc. in Applied Data Science"
-          ]
-        }
-      },
-      {
-        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
-        "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Sc* - Computer Science with Specialization in Cyber Security",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognised government or competent authority with a minimum aggregate of 50%. Mandatory subjects :1. Atleast one of Mathematics / Business Mathematics / Statistics / Allied Mathematics.",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "profile": {
-          "overview": "This program blends core computer science concepts with a specialized focus on protecting digital systems, ethical hacking, network security, and cryptography to defend against cyber threats in connected environments.",
-          "careers": [
-            "Cybersecurity Analyst",
-            "Network Security Engineer",
-            "Incident Responder",
-            "Security Consultant",
-            "Ethical Hacker"
-          ],
-          "higherStudies": [
-            "Master's in Cybersecurity",
-            "Master's in Information Security",
-            "CISSP Certification Program",
-            "Certified Ethical Hacker (CEH) Professional Certification",
-            "Master's in Computer Science"
-          ]
-        }
-      },
-      {
-        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
-        "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Sc* - Computer Science With Specialization in Artificial Intelligence and Machine Learning",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognised government or competent authority with a minimum aggregate of 50%. Mandatory subjects :1. Atleast one of Mathematics / Business Mathematics / Statistics / Allied Mathematics.",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "profile": {
-          "overview": "This specialization imparts computing skills alongside advanced training in neural networks, deep learning, natural language processing, and machine learning to design autonomous, intelligent systems.",
+          "overview": "Bachelor of Computer Applications in Generative Artificial Intelligence offers a cutting-edge curriculum designed to equip students with the skills to innovate and lead in the fast-evolving world of AI. This program blends foundational computer science knowledge with specialized training in AI, focusing on generative models, neural networks, natural language processing, and machine learning.",
           "careers": [
             "AI/ML Engineer",
             "Research Scientist in AI",
             "Computer Vision Engineer",
             "NLP Specialist",
-            "AI Consultant"
+            "AI Consultant",
+            "Data Scientist with AI Focus"
           ],
           "higherStudies": [
             "M.Sc. Artificial Intelligence",
-            "M.Sc. Data Science and Analytics",
-            "M.Sc. Robotics and Automation",
-            "M.Sc. Natural Language Processing (NLP)",
-            "M.Sc. Cybersecurity with AI"
+            "M.Sc. Data Science",
+            "M.Sc. Machine Learning",
+            "M.Sc Computational Linguistics",
+            "M.Sc. in Business Analytics"
           ]
         }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Sc* - Computer Science with Specialization in Agentic AI",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognised government or competent authority with a minimum aggregate of 50%. Mandatory subjects :1. Atleast one of Mathematics / Business Mathematics / Statistics / Allied Mathematics.",
+        "title": "B.Sc* - Biotechnology",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50%\nMandatory subjects :\nBiology\nAtleast one of Physics/ Chemistry/ Computer Science/ Mathematics/ Psychology or any Life Science subjects.",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,35,000",
+        "profile": {
+          "overview": "Bachelor of Science in Biotechnology is an undergraduate program designed to provide students with a comprehensive understanding of biotechnology, its applications, and its impact across various sectors, including healthcare, agriculture, and the environment. The program focuses on equipping students with the skills needed to pursue careers as professionals in biotechnology. It covers foundational science subjects such as biochemistry, genetics, microbiology, and molecular biology, along with advanced topics like recombinant DNA technology, genetic engineering, and bioprocess engineering. The curriculum includes courses such as Cell Biology, Immunology, Biostatistics, Bioinformatics, and Bioprocess Engineering.",
+          "careers": [
+            "Biotechnologist",
+            "Research Scientist",
+            "Laboratory Manager",
+            "Quality Control Analyst",
+            "Pharmaceutical Sales Representative",
+            "Environmental Biotechnologist"
+          ],
+          "higherStudies": [
+            "Master's in Biotechnology",
+            "Master's in Molecular Biology",
+            "Postgraduate Diploma in Bioinformatics"
+          ]
+        }
+      },
+      {
+        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
+        "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
+        "title": "B.Sc* - Computer science",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%.\nMandatory subjects :\nAtleast one of Mathematics / Business Mathematics / Statistics / Allied Mathematics.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "This honours program builds a strong computer science foundation, enriched with specialization in Agentic AI, autonomous intelligent agents, multi-agent systems, and cognitive architectures.",
+          "overview": "Bachelor of Science in Computer Science is an undergraduate program that covers topics related to computer science, computer applications, and associated services. This program equips students with in-depth knowledge of both the theoretical foundations and practical experience in the hardware and software aspects of computers. It emphasizes the integration of theoretical concepts with practical applications, enhancing students' critical thinking, analytical, and problem-solving abilities. These skills enable students to develop new technologies and innovate solutions to complex problems.",
           "careers": [
-            "AI Engineer",
-            "Machine Learning Developer",
-            "Research Analyst",
-            "Intelligent Systems Specialist",
-            "Autonomous Systems / Robotics Specialist"
+            "Software Developer",
+            "Systems Analyst",
+            "Database Administrator",
+            "Network Engineer",
+            "Cybersecurity Analyst",
+            "Data Scientist"
           ],
           "higherStudies": [
-            "M.S. in Artificial Intelligence",
-            "Ph.D. in Artificial Intelligence",
-            "M.S. / Ph.D. in Machine Learning",
-            "M.S. / Ph.D. in Robotics",
-            "M.S. / Ph.D. in Cognitive Computing"
+            "Master's in Computer Science",
+            "Master's in Information Technology",
+            "Master's in Artificial Intelligence"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
+      },
+      {
+        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
+        "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
+        "title": "B.Sc* - Computer Science with Specialization in Cyber Security",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%.\nMandatory subjects :\nAtleast one of Mathematics / Business Mathematics / Statistics / Allied Mathematics.",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "profile": {
+          "overview": "Bachelor of Science in Computer Science w/s in Cyber Security blends core computer science concepts with a focus on protecting digital systems. The program covers programming, networking, and ethical hacking, equipping students with the skills to analyze and defend against cyber threats. Graduates are prepared to secure information systems in an increasingly interconnected and digital world.",
+          "careers": [
+            "Cybersecurity Analyst",
+            "Network Security Engineer",
+            "Incident Responder",
+            "Security Consultant",
+            "Ethical Hacker",
+            "Security Software Developer"
+          ],
+          "higherStudies": [
+            "Master's in Cybersecurity",
+            "Master's in Information Security",
+            "Certified Information Systems Security Professional (CISSP) Certification",
+            "Certified Ethical Hacker (CEH) Certification"
+          ]
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
+      },
+      {
+        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
+        "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
+        "title": "B.Sc* - Computer Science With Specialization in Artificial Intelligence and Machine Learning",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognised government or competent authority with a minimum aggregate of 50%.\nMandatory subjects :\nAtleast one of Mathematics / Business Mathematics / Statistics / Allied Mathematics.",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "profile": {
+          "overview": "Bachelor of Science in Computer Science w/s in Artificial Intelligence and Machine Learning is designed to provide students with a strong foundation in computing, programming, and data science, while also imparting specialized knowledge in AI and ML techniques. The program covers core computer science and mathematics subjects, progressing to advanced topics such as machine learning, neural networks, deep learning, and natural language processing. The goal is to equip students with the skills to design, implement, and assess intelligent systems that can learn and adapt to new data. By the end of the program, students will be prepared to apply AI and ML methods to tackle complex real-world problems, develop models, and build systems that exhibit autonomy and predictive capabilities.",
+          "careers": [
+            "AI/ML Engineer",
+            "Research Scientist in AI",
+            "Computer Vision Engineer",
+            "NLP Specialist",
+            "AI Consultant",
+            "Data Scientist with AI Focus"
+          ],
+          "higherStudies": [
+            "M.Sc. Artificial Intelligence",
+            "M.Sc Data Science and Analytics",
+            "M.Sc Robotics and Automation",
+            "M.Sc Natural Language Processing (NLP)",
+            "M.Sc. Computational Finance",
+            "M.Sc. Bioinformatics",
+            "M.Sc. Game Design/Virtual Reality",
+            "M.Sc. Cybersecurity with AI"
+          ]
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
+      },
+      {
+        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
+        "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
+        "title": "B.Sc* - Computer Science with Specialization in Agentic AI",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%.",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "profile": {
+          "overview": "The B.Sc. Computer Science with Specialization in Agentic AI is an undergraduate programme designed to develop expertise in computer science, artificial intelligence, and autonomous intelligent systems. The programme focuses on AI agents, machine learning, deep learning, natural language processing, generative AI, and intelligent automation. Students gain hands-on experience in designing, developing, and deploying AI-powered applications that can reason, make decisions, and perform tasks autonomously. The curriculum prepares graduates to become innovative technology professionals capable of addressing real-world challenges through intelligent and AI-driven solutions.",
+          "careers": [
+            "Agentic AI Developer",
+            "Artificial Intelligence Engineer",
+            "Machine Learning Engineer",
+            "Generative AI Developer",
+            "AI Application Developer",
+            "Python Developer",
+            "Data Analyst",
+            "Data Scientist"
+          ],
+          "higherStudies": [
+            "Master's in Artificial Intelligence",
+            "Master's in Agentic AI and Autonomous Systems",
+            "Master's in Machine Learning",
+            "Master's in Data Science",
+            "Master's in Computer Science"
+          ]
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2154,103 +2367,182 @@
         "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognised government or competent authority with a minimum aggregate of 50%. Mandatory subjects :1. Atleast one of Mathematics / Business Mathematics / Statistics / Allied Mathematics.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,10,000",
+        "profile": {
+          "overview": "The B.Sc. Computer Science with Specialization in Data Science is an undergraduate programme designed to develop strong foundations in computer science, statistics, data analytics, and computational techniques. The programme focuses on Python programming, database management, data mining, big data analytics, artificial intelligence, and machine learning. Students gain practical expertise in data collection, processing, visualization, statistical modelling, and predictive analytics to extract meaningful insights from complex datasets. The curriculum prepares graduates to solve real-world problems through data-driven decision-making and pursue careers in data science, analytics, and emerging technology domains.",
+          "careers": [
+            "Data Scientist",
+            "Data Analyst",
+            "Data Engineer",
+            "Business Intelligence Analyst",
+            "Machine Learning Engineer",
+            "Big Data Analyst",
+            "Data Visualization Specialist"
+          ],
+          "higherStudies": [
+            "Master's in Data Science",
+            "Master's in Artificial Intelligence",
+            "Master's in Machine Learning",
+            "Master's in Computer Science",
+            "Master's in Big Data Analytics"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Sc* - Mathematics with Specialization in Computational Finance",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50%. Mandatory subjects :1. Atleast one of Mathematics / Business Mathematics / Statistics / Business Statistics / Allied Mathematics.",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50%\nMandatory subjects :\nMathematics / Business Mathematics / Statistics / Business Statistics / Allied Mathematics",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "The Bachelor of Science in Mathematics with Specialization in Computational Finance integrates mathematical theory with financial modeling and computational tools. The course prepares students to analyze complex financial systems, manage risk, and develop quantitative strategies, equipping them for careers in banking, investment, and financial analytics.",
+          "careers": [
+            "Quantitative Analyst Specialist",
+            "Data Scientist Expert",
+            "Financial Model Developer",
+            "Business Analyst Manager"
+          ],
+          "higherStudies": [
+            "M.Sc. Computational Finance",
+            "M.Sc. Data Science",
+            "MBA Finance Management",
+            "M.Sc Maths"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Sc* - Statistics",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% Mandatory subjects : Atleast one of Mathematics / Statistics.",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50%\nMandatory subjects :\nAtleast one of Mathematics/ Statistics",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "Bachelor of Science in Statistics is an undergraduate program that focuses on the collection, analysis, interpretation, and presentation of data. This program equips students with the statistical tools and techniques required to analyze quantitative data, make informed decisions, and solve problems across a wide range of fields such as economics, medicine, business, social sciences, and more. It prepares students for careers in research, data analysis, business intelligence, finance, and other sectors that rely on data-driven insights.",
+          "careers": [
+            "Statistician",
+            "Data Analyst",
+            "Research Analyst",
+            "Biostatistician",
+            "Market Researcher",
+            "Actuarial Analyst"
+          ],
+          "higherStudies": [
+            "Master's in Statistics",
+            "Master's in Data Science",
+            "Master's in Applied Statistics"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Sc* - Visual Communication",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) Any group (or) 10+3 Year Diploma. (Minimum Aggregate of 50%)",
+        "eligibility": "10 + 2 (Higher Secondary) Any group (or) 10+3 Year Diploma. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Science in Visual Communication introduces digital expression techniques, photo/video editing software, animation tools, web design, and advertising strategies for the creative industry.",
+          "overview": "Bachelor of Science in Visual Communication is an undergraduate program that introduces students to various methods of expressing ideas and concepts through digital media. The course focuses on teaching students how to use tools such as photo and video editing software, animation programs, and other communication technologies effectively. Visual communication plays a pivotal role in fields like marketing and advertising, making it an essential aspect of many modern industries. Students also gain skills in designing websites, creating advertisements, and developing marketing strategies, preparing them for diverse career opportunities in the creative sector.",
           "careers": [
             "Graphic Designer",
             "Visual Communication Specialist",
             "Multimedia Artist",
             "Art Director",
-            "Web Designer"
+            "Web Designer",
+            "Branding and Advertising Specialist"
           ],
           "higherStudies": [
             "Master's in Visual Communication",
             "Master's in Graphic Design",
             "Master's in Multimedia Arts",
-            "Postgraduate Diploma in Advertising",
-            "M.Sc. in Film & Media Production"
+            "Postgraduate Diploma in Advertising"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,00,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Sc* - Visual Communication with Specialization in Artificial Intelligence",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) Any group (or) 10+3 Year Diploma. (Minimum Aggregate of 50%)",
+        "eligibility": "10 + 2 (Higher Secondary) Any group (or) 10+3 Year Diploma. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "This modern interdisciplinary program connects visual communication and digital art with AI tools, generative design, automated digital presentation, and intelligent media content creation.",
+          "overview": "The B.Sc. Visual Communication with  Artificial Intelligence is an interdisciplinary undergraduate programme that integrates creative media, visual storytelling, digital design, and emerging AI technologies. The programme focuses on graphic designing, photography, filmmaking, animation, visual effects, digital media production, and AI-powered content creation. Students gain practical expertise in Generative AI, AI-assisted media production, intelligent design tools, interactive media, digital marketing, and multimedia technologies. The curriculum prepares graduates to combine creativity with artificial intelligence to develop innovative visual content and transform the future of media, entertainment, advertising, and digital communication.",
           "careers": [
-            "AI Visual Content Creator",
-            "Digital Media Strategist",
-            "Generative AI Designer",
-            "Multimedia Artist",
-            "Creative Technology Director"
+            "AI Content Creator",
+            "Graphic Designer",
+            "UI/UX Designer",
+            "Generative AI Media Specialist",
+            "Multimedia Designer",
+            "Animation and VFX Artist",
+            "Motion Graphics Designer",
+            "Film and Video Editor",
+            "Digital Media Strategist"
           ],
           "higherStudies": [
             "Master's in Visual Communication",
-            "Master's in Generative Design & AI",
-            "Master's in Multimedia Arts",
-            "Postgraduate Diploma in Digital Media & AI",
-            "M.Sc. in Creative Technologies"
+            "Master's in Artificial Intelligence",
+            "Master's in Multimedia and Animation",
+            "Master's in Digital Media and Communication",
+            "Master's in Film and Television Production",
+            "Master's in Graphic and Communication Design",
+            "Master's in User Experience (UX) and Interaction Design"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,00,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Sc* - Artificial Intelligence and Animation",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or Diploma in Engineering) with Computer Science / Mathematics / IT / Visual Arts.",
+        "eligibility": "10 + 2 (Higher Secondary) Any group (or) 10+3 Year Diploma. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "This specialized science program merges 3D animation, visual effects, and digital modeling with artificial intelligence algorithms to build high-end media, gaming, and interactive content.",
+          "overview": "The B.Sc. Artificial Intelligence and Animation is an interdisciplinary undergraduate programme that combines artificial intelligence, animation, digital art, and creative media technologies. The programme focuses on 2D and 3D animation, character design, modelling, visual effects, motion graphics, Generative AI, and AI-powered animation tools. Students gain practical expertise in intelligent content creation, computer-generated imagery (CGI), game design, virtual production, and AI-assisted animation techniques. The curriculum prepares graduates to create innovative digital content and pursue careers in animation, gaming, visual effects, film production, and emerging AI-driven creative industries.",
           "careers": [
-            "3D Animator",
-            "AI Graphics Engineer",
-            "VFX Artist",
-            "Game Developer",
-            "Character Modeler"
+            "AI Animation Specialist",
+            "2D Animation Artist",
+            "3D Animation Artist",
+            "Character Designer",
+            "3D Modelling Artist",
+            "Visual Effects (VFX) Artist",
+            "Motion Graphics Designer",
+            "Game Designer"
           ],
           "higherStudies": [
-            "Master's in Animation & VFX",
-            "Master's in Game Design / Virtual Reality",
-            "M.Sc. in Computer Graphics & AI",
+            "Master's in Animation and Visual Effects",
+            "Master's in Artificial Intelligence",
+            "Master's in 3D Animation and Computer Graphics",
+            "Master's in Game Design and Development",
+            "Master's in Multimedia Technology",
             "Master's in Digital Media Production",
-            "Advanced Diploma in 3D Technologies"
+            "Master's in Visual Communication"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹90,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2282,10 +2574,33 @@
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Sc* - Digital Film Technology",
-        "eligibility": "Eligibility Criteria - A pass in 10+2 (Higher Secondary) Any Group. (Minimum aggregate of 50%).",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,35,000",
+        "profile": {
+          "overview": "A Bachelor of Science (B.Sc.) program in Digital Film Technology is designed to provide students with a comprehensive understanding of the technical and creative aspects of film production. This program typically combines theoretical knowledge with hands-on practical experience to prepare students for careers in the film and entertainment industry.",
+          "careers": [
+            "Cinematographer",
+            "Film Editor",
+            "Sound Designer",
+            "Film Director",
+            "Screenwriter",
+            "VFX Artist"
+          ],
+          "higherStudies": [
+            "Master of Fine Arts (MFA) in Film Production",
+            "Master of Science (M.Sc.) in Film Technology",
+            "Postgraduate Diploma in Film Editing or Cinematography",
+            "Film and Media Studies Master's Programs",
+            "Digital Media or Multimedia Production Courses",
+            "International Film Schools and Programs",
+            "Professional Certifications in Film Editing or Visual Effects"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2294,33 +2609,55 @@
         "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹80,000",
+        "profile": {
+          "overview": "Bachelor of Science in Fashion Designing is an undergraduate program that provides advanced knowledge in fashion design, requiring significant creativity from students. The course includes training in modern design software such as Corel Draw, Adobe Photoshop, and Illustrator. Students explore the history and origins of fashion, as well as the elements and principles of design, marketing, merchandising, and the basics of textiles. Upon completion, graduates can pursue various job roles within the fashion industry.",
+          "careers": [
+            "Fashion Designer",
+            "Textile Designer",
+            "Merchandiser",
+            "Fashion Illustrator",
+            "Fashion Consultant",
+            "Stylist"
+          ],
+          "higherStudies": [
+            "Master's in Fashion Designing",
+            "Master's in Textile Design",
+            "Fashion Management Programs",
+            "Postgraduate Diploma in Fashion Merchandising"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Sc* - Psychology",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Science in Psychology focuses on mental sciences, human nature, and behavioral dynamics. It prepares graduates for healthcare, counseling, childcare, and human resources careers.",
+          "overview": "Bachelor of Science in Psychology is an undergraduate program focused on the study of psychology and fundamental mental sciences, offering a comprehensive understanding of human nature and behavior in response to various stimuli. Graduates gain the skills necessary for careers in the healthcare industry, with common roles including psychologists, health counselors, therapists, and childcare counselors.",
           "careers": [
-            "Psychologist Assistant",
-            "Counseling Assistant",
+            "Psychologist",
+            "Counseling Psychologist",
             "Human Resources Specialist",
             "Clinical Research Assistant",
-            "Mental Health Advocate"
+            "Mental Health Advocate",
+            "School Counselor"
           ],
           "higherStudies": [
             "Master's in Psychology",
             "Master's in Clinical Psychology",
-            "Master's in Counseling Psychology",
-            "Master's in Organizational Psychology",
             "Postgraduate Diploma in Counseling"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
+        "fees": "₹1,00,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2329,106 +2666,330 @@
         "eligibility": "A pass in B.A (English) with a minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹50,000",
+        "profile": {
+          "overview": "Master of Arts in English is a two-year degree program aimed at fostering a renewed scholarly interest in literature and its diverse sub-genres. With a contemporary and varied curriculum, the course adopts a multidisciplinary approach, offering students a valuable opportunity to advance their careers and gain in-depth expertise in the field of literature.",
+          "careers": [
+            "Writer/Author",
+            "Editor",
+            "Communications Specialist",
+            "Literary Agent",
+            "Researcher"
+          ],
+          "higherStudies": [
+            "Creative Writing Programs",
+            "Master of Fine Arts (MFA) in Creative Writing",
+            "Journalism and Media Studies",
+            "Digital Humanities and Technology in English Studies",
+            "Comparative Literature Programs",
+            "Publishing and Editing Courses"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Com - Commerce (Duration 2 years)",
-        "eligibility": "Eligibility Criteria - 1. A pass in any UG degree with Commerce and Accountancy as major subjects. 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in any UG degree with Commerce and Accountancy as major subjects.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹50,000",
+        "profile": {
+          "overview": "Master of Commerce is a two-year degree program designed to provide students with specialized knowledge, along with creative and problem-solving skills, through innovative courses and activities. The program encourages a research-driven culture and supports students in closely examining the flow of capital, taxes, and revenues, while analyzing the interactions between resources, markets, and consumers.",
+          "careers": [
+            "Financial Analyst",
+            "Chartered Accountant",
+            "Financial Manager",
+            "Tax Consultant",
+            "Auditor",
+            "Investment Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Commerce",
+            "Professional Certifications",
+            "Master of Business Administration (MBA)"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Com - Accounting and Finance (Duration 2 years)",
-        "eligibility": "Eligibility Criteria - 1. A pass in any UG degree with Commerce and Accountancy as major subjects. 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in any UG degree with Commerce and Accountancy as major subjects.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹40,000",
+        "profile": {
+          "overview": "Master of Commerce in Accounting and Finance is a two-year degree program that offers an advanced, systematic study of finance and accounting, preparing students for research and teaching roles. A key aspect of the course is socially responsible financial management, where students examine the impact of financial decisions on societal well-being, the environment, and company shareholders.",
+          "careers": [
+            "Financial Analyst",
+            "Chartered Accountant",
+            "Financial Manager",
+            "Tax Consultant",
+            "Auditor",
+            "Investment Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Accounting or Finance",
+            "Chartered Financial Analyst (CFA) Certification",
+            "Master of Business Administration (MBA) in Finance",
+            "Certification in Risk Management Assurance (CRMA)",
+            "Diploma in International Financial Reporting (DipIFR)"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "MCA - Computer applications(Duration 2 years)",
-        "eligibility": "Eligibility Criteria - 1. A Pass in BCA / B.Sc. in Computer Science / B.Sc. in Information Technology / B.Sc in Computer Technology / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU (OR) A Pass in B.Sc. / B.Com. / B.A. from University recognized/certified by UGC / SRMIST / AIU with Mathematics/ Business Mathematics/ Statistics/Business Statistics/Applied Mathematics at 10+2 Level or at Graduation Level. 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A Pass in BCA / B.Sc. in Computer Science / B.Sc. in Information Technology / B.Sc in Computer Technology / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU (OR) A Pass in B.Sc. / B.Com. / B.A. from University recognized/certified by UGC / SRMIST / AIU with Mathematics/ Business Mathematics/ Statistics/Business Statistics/Applied Mathematics at 10+2 Level or at Graduation Level.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹1,35,000",
+        "profile": {
+          "overview": "Master of Computer Applications is a two-year program designed to provide a strong foundation in both theoretical and practical aspects of computer software development. The program emphasizes applying software technology to solve real-world problems in mathematics, computing, networking, and commerce. It offers a comprehensive curriculum that covers fundamental computing concepts and advanced topics.",
+          "careers": [
+            "Software Developer/Engineer",
+            "Systems Analyst",
+            "Database Administrator",
+            "IT Consultant",
+            "Network Administrator",
+            "Project Manager"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science or Related Field",
+            "Specialized Master's Programs",
+            "Professional Certifications",
+            "MBA in Information Technology Management",
+            "Postgraduate Diploma Programs",
+            "Networking and Conferences"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "MCA - Computer Application with Specialization Generative AI",
-        "eligibility": "Eligibility Criteria - 1. A Pass in BCA / B.Sc. in Computer Science / B.Sc. in Information Technology / B.Sc in Computer Technology / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU (OR) A Pass in B.Sc. / B.Com. / B.A. from University recognized/certified by UGC / SRMIST / AIU with Mathematics/ Business Mathematics/ Statistics/Business Statistics/Applied Mathematics at 10+2 Level or at Graduation Level. 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A Pass in BCA / B.Sc. in Computer Science / B.Sc. in Information Technology / B.Sc in Computer Technology / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU (OR) A Pass in B.Sc. / B.Com. / B.A. from University recognized/certified by UGC / SRMIST / AIU with Mathematics/ Business Mathematics/ Statistics/Business Statistics/Applied Mathematics at 10+2 Level or at Graduation Level.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹1,60,000",
+        "profile": {
+          "overview": "Master of Computer Applications with specialization in Generative AI is a comprehensive two-year program designed to equip students with the knowledge and skills to excel in the rapidly evolving field of artificial intelligence. This program offers a deep dive into the theoretical foundations of computer science, combined with hands-on training in the latest advancements in Generative AI.",
+          "careers": [
+            "AI/ML Engineer",
+            "Research Scientist in AI",
+            "Computer Vision Engineer",
+            "NLP Specialist",
+            "AI Consultant",
+            "Data Scientist with AI Focus"
+          ],
+          "higherStudies": [
+            "Master's in Artificial Intelligence",
+            "Ph.D. in Artificial Intelligence or Generative Systems"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Biotechnology",
-        "eligibility": "Eligibility Criteria - 1. A pass in one of B.Sc. Biotechnology (or) B.Sc. Biology (or) B.Sc. Microbiology (or) B.Sc. Biochemistry (or) B.Sc Medical Lab Technology (or)B.Sc. Agriculture (or) B.Sc. Physics (or) B.Sc. Botany (or) B.Sc. Zoology (or) B.Sc. Chemistry (or) B.Tech. Biotech (or) MBBS (or) BDS (or) BVSC (or) Genetics (or) any UG course with Biotechnology as one of the subjects. 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in one of B.Sc. Biotechnology (or) B.Sc. Biology (or) B.Sc. Microbiology (or) B.Sc. Biochemistry (or) B.Sc Medical Lab Technology (or) B.Sc. Agriculture (or) B.Sc. Physics (or) B.Sc. Botany (or) B.Sc. Zoology (or) B.Sc. Chemistry (or) B.Tech. Biotech (or) MBBS (or) BDS (or) BVSC (or) Genetics (or) any UG course with Biotechnology as one of the subjects.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "Master of Science in Biotechnology is a two-year degree program designed to offer specialized scientific knowledge alongside practical skills training, preparing students for diverse career opportunities in fields such as healthcare, forensics, industrial processing, and more. The curriculum includes in-depth studies in areas like Immunology, Fermentation Technology, Tumor Biology, Genetics, Cell Technology, Environmental Biotechnology, Advanced Biological Chemistry, Molecular Biology, and Animal Biotechnology, among others.",
+          "careers": [
+            "Biotechnologist",
+            "Research Scientist",
+            "Pharmaceutical Researcher",
+            "Clinical Research Associate",
+            "Bioinformatics Specialist",
+            "Quality Control Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Biotechnology or Related Field",
+            "Specialized Master's Programs",
+            "Research Internships",
+            "Professional Certifications"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Fashion Design",
-        "eligibility": "Eligibility Criteria - A pass in any UG degree with a minimum aggregate of 50%.",
+        "eligibility": "A pass in any UG degree.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹80,000",
+        "profile": {
+          "overview": "The Master of Science in Fashion Designing is a two-year postgraduate degree programme designed to develop advanced knowledge and creative skills in fashion design, textile technology, garment construction, and apparel production. Throughout the programme, students gain expertise in fashion illustration, pattern making, draping, fashion styling, and design development. The course emphasizes creativity, innovation, current fashion trends, and sustainable design practices, preparing students to meet real-world challenges in the fashion industry. By the end of the programme, graduates will be equipped with strong theoretical knowledge and practical skills to pursue successful careers in fashion design, merchandising, styling, and entrepreneurship.",
+          "careers": [
+            "Costume Designer",
+            "Product Developer",
+            "Fashion Consultant / Stylist",
+            "Quality Control / Production Manager",
+            "Research Associate"
+          ],
+          "higherStudies": [
+            "Ph.D. in Fashion Design / Textile Design",
+            "PG Diploma in Fashion Styling",
+            "Certification in Fashion Forecasting & Trend Analysis"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Applied Data science",
-        "eligibility": "Eligibility Criteria - 1. A pass in B.Sc Computer Science / BCA / B.Sc IT / B.Sc Mathematics / B.Sc Statistics/ B.Sc Physics/ B.Sc Electronics / B.Voc Data Science and Analytics/ B.Sc Computer System and Design/ B.Sc Triple major subjects with Computer Science as one of the Major subjects / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in B.Sc Computer Science / BCA / B.Sc IT / B.Sc Mathematics / B.Sc Statistics/ B.Sc Physics/ B.Sc Electronics / B.Voc Data Science and Analytics/ B.Sc Computer System and Design/ B.Sc Triple major subjects with Computer Science as one of the Major subjects / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹1,00,000",
+        "profile": {
+          "overview": "Master of Science in Applied Data Science is a two-year degree program aimed at preparing professionals to manage and analyze complex datasets, interpret their content, and communicate the insights and implications effectively to managers and decision-makers. This program equips you with advanced knowledge, techniques, and processes necessary for implementing data science and artificial intelligence solutions.",
+          "careers": [
+            "Data Scientist",
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "Business Intelligence Analyst",
+            "Data Engineer",
+            "Statistician"
+          ],
+          "higherStudies": [
+            "Ph.D. in Data Science or Related Field",
+            "Specialized Master's Programs",
+            "Research Internships"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Visual communication",
-        "eligibility": "Eligibility Criteria - A pass in any UG degree with a minimum aggregate of 50%.",
+        "eligibility": "A pass in any UG degree with a minimum aggregate of 50%.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹80,000",
+        "profile": {
+          "overview": "Master of Science in Visual Communication is a two-year degree program that encourages students to actively participate in the process of expressing their ideas, thoughts, and emotions through various visual mediums. The program is designed to nurture the creative process by integrating artistic expression with cutting-edge technology. Students will explore how to effectively communicate messages and concepts through visual design, utilizing both traditional and digital tools. The course aims to develop students' skills in combining artistic creativity with technological innovation, preparing them for careers where they can shape visual narratives in fields such as advertising, media, branding, and digital content creation.",
+          "careers": [
+            "Graphic Designer",
+            "Art Director",
+            "Multimedia Artist",
+            "Web Designer",
+            "Visual Communication Specialist",
+            "Creative Director"
+          ],
+          "higherStudies": [
+            "Ph.D. in Visual Communication or Related Field",
+            "Specialized Master's Programs",
+            "Certifications in Design Software",
+            "Professional Development Workshops",
+            "Collaborative Projects and Internships"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Computer Science",
-        "eligibility": "Eligibility Criteria - 1. A pass in B.Sc. Computer Science (or) B.Sc. (IT) (or) BCA (or) B.Sc. Mathematics (or) B.Sc. Statistics (or) B.Sc. Physics (or) B.Sc. Electronics (or) B.Sc. Triple Major with Computer Science as one of the major subjects. 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in B.Sc. Computer Science (or) B.Sc. (IT) (or) BCA (or) B.Sc. Mathematics (or) B.Sc. Statistics (or) B.Sc. Physics (or) B.Sc. Electronics (or) B.Sc. Triple Major with Computer Science as one of the major subjects.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹50,000",
+        "profile": {
+          "overview": "Master of Science in Computer Science is a two-year degree program designed to explore programming, advanced computer networks, cloud development, and information systems. Throughout the program, you will gain knowledge of key concepts, techniques, and technologies, preparing you to tackle real-world challenges and develop effective systems or solutions. By the end of the course, you will have a solid foundation in both theoretical principles and practical skills, ready to apply your expertise to real-world problems in computer science.",
+          "careers": [
+            "Software Engineer/Developer",
+            "Systems Analyst",
+            "Data Scientist",
+            "IT Consultant",
+            "Network Architect",
+            "Research Scientist in Computer Science"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Specialized Master's Programs",
+            "MBA in Information Technology Management"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Computer Science with specialization in Cyber Security",
-        "eligibility": "Eligibility Criteria - 1. A pass in B.Sc. Computer Science (or) B.Sc. (IT) (or) BCA (or) B.Sc. Mathematics (or) B.Sc. Statistics (or) B.Sc. Physics (or) B.Sc. Electronics (or) B.Sc. Triple Major with Computer Science as one of the major subjects. 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in B.Sc. Computer Science (or) B.Sc. (IT) (or) BCA (or) B.Sc. Mathematics (or) B.Sc. Statistics (or) B.Sc. Physics (or) B.Sc. Electronics (or) B.Sc. Triple Major with Computer Science as one of the major subjects.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹50,000",
+        "profile": {
+          "overview": "Master of Science in Cyber Security is a two-year degree program designed to explore programming, advanced computer networks, cloud development, and information systems. Throughout the program, you will gain knowledge of key concepts, techniques, and technologies, preparing you to tackle real-world challenges and develop effective systems or solutions. By the end of the course, you will have a solid foundation in both theoretical principles and practical skills, ready to apply your expertise to real-world problems in computer science.",
+          "careers": [
+            "Software Developer",
+            "Data Analyst",
+            "System Administrator",
+            "Cloud Engineer",
+            "Network Engineer",
+            "Cyber Security Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Professional Certifications",
+            "Master of Business Administration (MBA)"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Computer Science with specialization in Artificial Intelligence and Machine Learning",
-        "eligibility": "Eligibility Criteria - 1. A pass in B.Sc. Computer Science (or) B.Sc. (IT) (or) BCA (or) B.Sc. Mathematics (or) B.Sc. Statistics (or) B.Sc. Physics (or) B.Sc. Electronics (or) B.Sc. Triple Major with Computer Science as one of the major subjects. 2. A minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in B.Sc. Computer Science (or) B.Sc. (IT) (or) BCA (or) B.Sc. Mathematics (or) B.Sc. Statistics (or) B.Sc. Physics (or) B.Sc. Electronics (or) B.Sc. Triple Major with Computer Science as one of the major subjects.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 Years",
+        "fees": "₹50,000",
+        "profile": {
+          "overview": "Master of Science in Artificial Intelligence and Machine Learning is a two-year degree program designed to explore programming, advanced computer networks, cloud development, and information systems. Throughout the program, you will gain knowledge of key concepts, techniques, and technologies, preparing you to tackle real-world challenges and develop effective systems or solutions. By the end of the course, you will have a solid foundation in both theoretical principles and practical skills, ready to apply your expertise to real-world problems in computer science.",
+          "careers": [
+            "Software Developer",
+            "Data Analyst",
+            "System Administrator",
+            "Cloud Engineer",
+            "Network Engineer",
+            "Cyber Security Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Professional Certifications",
+            "Master of Business Administration (MBA)"
+          ]
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2474,22 +3035,26 @@
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The Bachelor of Business Administration program provides fundamental training in business management, organizational behavior, marketing, financial principles, human resources, and strategic decision-making to build modern corporate leadership skills.",
+          "overview": "Bachelor of Business Administration (BBA) is one of the popular three years Bachelor degree program for students who wish to make their career in the field of business management that involves functional areas such as Finance, Sales & Marketing, Human Resource Management and Information technology. BBA course in SRM offers knowledge and training in management and impart leadership skills to prepare them for managerial roles and to become future entrepreneurs. Important Note: Students can choose to add a 4th year to their education to obtain a BBA (Hons.) degree in accordance with NEP regulations.",
           "careers": [
-            "Management Trainee",
-            "Business Development Executive",
-            "Marketing Specialist",
-            "Human Resources Generalist",
-            "Operations Associate"
+            "Data Scientist.",
+            "Digital Marketer.",
+            "Product Manager.",
+            "Business Administration Researcher.",
+            "Human Resource Manager.",
+            "Business Development Manager.",
+            "Business Consultant"
           ],
           "higherStudies": [
-            "Master of Business Administration (MBA)",
-            "Post Graduate Diploma in Management (PGDM)",
-            "Master's in Human Resource Management",
-            "Master's in International Business",
-            "Certified Management Accountant (CMA)"
+            "Master of Business Administration (MBA) with Specialization Options (e.g., Finance, Marketing, Human Resource Management)",
+            "Master of Science (M.Sc.) in Business Analytics",
+            "Master of Philosophy (M.Phil.) in Business Administration",
+            "Doctor of Philosophy (Ph.D.) in Business Management"
           ]
-        }
+        },
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a BBA (Hons.) degree in accordance with NEP regulations.",
+        "fees": "₹1,35,000"
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -2498,34 +3063,95 @@
         "eligibility": "A Pass in Higher Secondary Examination with Minimum eligibility of aggregate of 50% in +2 (Preference will be given to students without any break in study)",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "duration": "3 years",
+        "durationNote": "Students can choose to add a 4th year to their education to obtain a BBA (Hons.) degree in accordance with NEP regulations.",
+        "fees": "₹1,35,000",
+        "profile": {
+          "overview": "At SRM, the 3 years undergraduate course of BBA Data Science is an opportunity to get yourself job-ready with expert education and learning. As a unique course, the program offers exposure to business and its administrative activities and teaches students in many ways - how to tackle an environment that demands statistical/data analysis. It teaches about the right organizational skills, data handling, data modeling, and other applications that can help deal with an organization’s data. Exploring data sets ends methodological and technical skills that must be rightfully learned, grasped, and mastered. With our BBA/BBA (Hons.) program, learners get a deep insight into data-driven decision-making. The program aims to deliver to youthful scholars distinctive operation careers who are aiming to make an inestimable career in technology-grounded operation. Important Note: Students can choose to add a 4th year to their education to obtain a BBA (Hons.) degree in accordance with NEP regulations.",
+          "careers": [
+            "Data Scientist.",
+            "Digital Marketer.",
+            "Product Manager.",
+            "Business Administration Researcher.",
+            "Human Resource Manager.",
+            "Business Development Manager.",
+            "Business Consultant"
+          ],
+          "higherStudies": [
+            "Master of Business Administration (MBA) with Specialization Options (e.g., Finance, Marketing, Human Resource Management)",
+            "Master of Science (M.Sc.) in Business Analytics",
+            "Master of Philosophy (M.Phil.) in Business Administration",
+            "Doctor of Philosophy (Ph.D.) in Business Management"
+          ]
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "MBA - Business Administration (Duration 2 years)",
-        "eligibility": "1. A Bachelor's degree with minimum aggregate of 50%. 2. Admission will be done through SRM Joint Entrance Examination for Management (SRMJEEM) followed by a Personal Interview. Students with eligible entrance scores in CAT/XAT/MAT/GMAT/NMAT/CMAT/TANCET will be granted direct consideration for the personal interview. 3. Preference would be given to candidates with work experience.",
+        "eligibility": "A Bachelor's degree with minimum aggregate of 50%.\nAdmission will be done through SRM Joint Entrance Examination for Management (SRMJEEM) followed by a Personal Interview. Students with eligible entrance scores in CAT/XAT/MAT/GMAT/NMAT/CMAT/TANCET will be granted direct consideration for the Personal Interview.\nPreference would be given to candidates with work experience.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹3,35,000",
+        "profile": {
+          "overview": "The MBA @ SRM is a unique experience of participative learning. You will apply the theories learned in the classroom to solve the workplace challenges; learn to collaborate and work effectively in teams across and within functional areas, enhance your communication skills, sharpen critical and analytical thinking, deepen your ethical decision-making in business contexts, and proactively anticipate rapidly changing business challenges in a global economy. You will have the opportunity to build a supportive network of fellow students from different professions, backgrounds, and nationalities. The program is designed to offer in-depth knowledge and hands-on experience through several carefully chiselled modules in each area of Business Administration.",
+          "careers": [
+            "General management roles, consulting, strategy roles, leadership positions in finance, operations, HR, and marketing in top companies, including multinational corporations (MNCs) and consulting firms."
+          ],
+          "higherStudies": [
+            "Ph.D. in Business Administration.",
+            "Doctorate in Management (DBA)",
+            "specialized certifications like CFA",
+            "Six Sigma",
+            "Project Management Professional (PMP)."
+          ]
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "MBA - Artificial Intelligence and Data Science (Duration 2 years)",
-        "eligibility": "1. A Bachelor's degree with minimum aggregate of 50%. 2. Admission will be done through SRM Joint Entrance Examination for Management (SRMJEEM) followed by a Personal Interview. Students with eligible entrance scores in CAT/XAT/MAT/GMAT/NMAT/CMAT/TANCET will be granted direct consideration for the personal interview. 3. Preference would be given to candidates with work experience.",
+        "eligibility": "A Bachelor's degree with minimum aggregate of 50%.\nAdmission will be done through SRM Joint Entrance Examination for Management (SRMJEEM) followed by a Personal Interview. Students with eligible entrance scores in CAT/XAT/MAT/GMAT/NMAT/CMAT/TANCET will be granted direct consideration for the Personal Interview.\nPreference would be given to candidates with work experience.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹3,55,000",
+        "profile": {
+          "overview": "MBA - Artificial Intelligence and Data Science @ SRM in Business is a unique 2-years full-time interdisciplinary program that will cover AI's foundations, principles, and techniques and business subjects such as economics, accounting, finance, and marketing. The department will be driven by its commitment to excel in research, design and development of next generation cutting-edge technologies in the area of Artificial Intelligence and Data Science. The Artificial Intelligence and Data Science program is designed to prepare students to gain practical knowledge of data analytics methods and apply it in interdisciplinary domain.",
+          "careers": [
+            "Data scientist, machine learning engineer, business intelligence analyst, AI product manager, positions in tech companies, financial institutions, healthcare, and consultancies."
+          ],
+          "higherStudies": [
+            "Ph.D. in AI and Machine Learning.",
+            "Data Science and Analytics, specialized certifications in AI, machine learning,",
+            "and big data."
+          ]
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "MBA - Business Analytics (Duration 2 years)",
-        "eligibility": "1. A Bachelor's degree with minimum aggregate of 50%. 2. Admission will be done through SRM Joint Entrance Examination for Management (SRMJEEM) followed by a Personal Interview. Students with eligible entrance scores in CAT/XAT/MAT/GMAT/NMAT/CMAT/TANCET will be granted direct consideration for the personal interview. 3. Preference would be given to candidates with work experience.",
+        "eligibility": "A Bachelor's degree with minimum aggregate of 50%.\nAdmission will be done through SRM Joint Entrance Examination for Management (SRMJEEM) followed by a Personal Interview. Students with eligible entrance scores in CAT/XAT/MAT/GMAT/NMAT/CMAT/TANCET will be granted direct consideration for the Personal Interview.\nPreference would be given to candidates with work experience.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "duration": "2 years",
+        "fees": "₹3,55,000",
+        "profile": {
+          "overview": "The MBA - Business Analytics @ SRM is a designed to handle the current challenges in the Business World. Information is the key to success. This programme starts with the identification of correct data sources, data collection, analysis and application to solve the day-to-day and strategic issues of organisation. For Converting raw data to insights, Real-time cases and data use cases are employed as a part of the pedagogy. Advanced techniques and tools like neural networking, prediction algorithm, and forecasting methods are used for simulating business strategies.",
+          "careers": [
+            "Business analyst, data analyst, data scientist, roles in consulting, e-commerce, finance, healthcare, marketing firms, and IT companies."
+          ],
+          "higherStudies": [
+            "Ph.D. in Business Analytics",
+            "Data Science, specialized certifications (e.g., SAS, Tableau, SQL, Google Analytics)."
+          ]
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",

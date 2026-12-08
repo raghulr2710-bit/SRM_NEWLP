@@ -86,6 +86,8 @@ export interface LiveData {
       profile?: CourseProfile;
       /** e.g. "4 years", "3 years 6 months" */
       duration?: string;
+      /** Optional fourth-year honours information. */
+      durationNote?: string;
       /** formatted, e.g. "₹2,50,000" */
       fees?: string;
       hideActions?: boolean;

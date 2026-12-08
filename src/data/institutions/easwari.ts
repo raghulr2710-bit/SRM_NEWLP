@@ -142,7 +142,7 @@ export const easwari: Institution = {
   seo: {
     title: "Easwari Engineering College Admissions 2027–28 | B.E., B.Tech, M.E., MBA, MCA",
     description:
-      "Apply to Easwari Engineering College (SRM Easwari), Ramapuram, Chennai for 2027–28. An autonomous institution affiliated to Anna University. 15 UG and 8 PG programmes.",
+      "Apply to Easwari Engineering College (SRM Easwari), Ramapuram, Chennai for 2027–28. An autonomous institution affiliated to Anna University. 15 UG programmes, 7 PG programmes and Ph.D. in all disciplines.",
     keywords: [
       "Easwari Engineering College admissions 2027",
       "SRM Easwari B.E.",
@@ -266,7 +266,7 @@ export const easwari: Institution = {
           level: "Research",
           department: "Research",
           eligibility: PG_ELIG,
-          notes: "Listed under the Postgraduate tab on the admissions page.",
+          notes: "Ph.D. available in all disciplines, listed separately from postgraduate programmes.",
         },
         ["Available in all Disciplines"],
       ),
@@ -275,7 +275,7 @@ export const easwari: Institution = {
 
   placements: {
     image: OFFICIAL.placementMnc,
-    heading: "2025 Record Setting Placements With Highest Package of 51 LPA from Top Companies",
+    heading: "2026 Record Setting Placements With Highest Package of 51 LPA from Top Companies",
     intro: "2025 was a record-setting year at SRM Easwari, with a highest package of 51 LPA from top companies.",
     stats: [
       { value: 51, suffix: " LPA", label: "Highest package (2025)" },
@@ -487,7 +487,7 @@ export const easwari: Institution = {
   faqs: [
     {
       q: "Which programmes does Easwari Engineering College offer?",
-      a: "15 UG programmes (B.E. and B.Tech., including Robotics and Automation, Artificial Intelligence and Data Science, Cyber Security and Computer Science and Business System with TCS partnership) and 8 PG options (M.E., MBA, MCA and Ph.D. in all disciplines).",
+      a: "15 UG programmes (B.E. and B.Tech., including Robotics and Automation, Artificial Intelligence and Data Science, Cyber Security and Computer Science and Business System with TCS partnership), 7 PG programmes (M.E., MBA and MCA), and Ph.D. available in all disciplines.",
     },
     {
       q: "What is the eligibility for B.E. / B.Tech.?",
