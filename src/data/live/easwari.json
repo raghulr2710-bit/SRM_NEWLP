@@ -131,7 +131,7 @@
       {
         "faculty": "UNDERGRADUATE",
         "section": null,
-        "title": "B.E. Bio Medical Engineering",
+        "title": "B.E. Biomedical Engineering",
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
@@ -239,7 +239,7 @@
       {
         "faculty": "UNDERGRADUATE",
         "section": null,
-        "title": "B.Tech. Computer Science and Business System (with TCS partnership)",
+        "title": "B.Tech. Computer Science and Business Systems (with TCS partnership)",
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
@@ -266,7 +266,7 @@
       {
         "faculty": "POSTGRADUATE",
         "section": null,
-        "title": "MCA – Master of Computer Application",
+        "title": "MCA – Master of Computer Applications",
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
@@ -686,7 +686,7 @@
       }
     ]
   },
-  "ctaHeading": "2026 Record Setting Placements With Highest Package of 51 LPA from Top Companies",
+  "ctaHeading": "2026 Record Setting Placements With Highest Package of 50 LPA from Top Companies",
   "campus": {
     "heading": "Life at SRM Easwari, Chennai",
     "items": [

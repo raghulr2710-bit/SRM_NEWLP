@@ -138,12 +138,14 @@ export function LiveCourses({
   const W = wording ?? { one: "course", many: "courses", group: "Faculty" };
   const Many = W.many.charAt(0).toUpperCase() + W.many.slice(1);
   const faculties = useMemo(() => [...new Set(items.map((i) => i.faculty)), ...(lateral?.programmes.length ? [LATERAL] : [])], [items, lateral]);
+  // Notes such as "Ph.D. – Available in all Disciplines" (no Enquire button) are not programmes: leave them out of the counts.
   const counts = useMemo(() => {
     const m = new Map<string, number>();
-    items.forEach((i) => m.set(i.faculty, (m.get(i.faculty) ?? 0) + 1));
+    items.forEach((i) => m.set(i.faculty, (m.get(i.faculty) ?? 0) + (i.hideActions ? 0 : 1)));
     if (lateral) m.set(LATERAL, lateral.programmes.length);
     return m;
   }, [items, lateral]);
+  const total = useMemo(() => items.filter((i) => !i.hideActions).length, [items]);
 
   const [tab, setTab] = useState(faculties[0]);
   const [level, setLevel] = useState<string>("All");
@@ -203,7 +205,7 @@ export function LiveCourses({
               <span className="block text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-white/70">Choose a</span>
               <span className="block font-display text-base font-semibold">{W.group}</span>
             </span>
-            <span className="relative rounded-full bg-[var(--hl)] px-2.5 py-0.5 text-xs font-bold text-brand-ink">{items.length} {W.many}</span>
+            <span className="relative rounded-full bg-[var(--hl)] px-2.5 py-0.5 text-xs font-bold text-brand-ink">{total} {W.many}</span>
           </div>
           <ul ref={strip} role="tablist" className="no-scrollbar relative -mx-5 flex gap-2 overflow-x-auto px-5 lg:mx-0 lg:flex-col lg:gap-1.5 lg:overflow-visible lg:px-0">
             {faculties.map((f) => {
@@ -224,7 +226,7 @@ export function LiveCourses({
                       <Icon aria-hidden="true" className="h-4 w-4" />
                     </span>
                     <span className={`flex-1 whitespace-nowrap lg:whitespace-normal lg:leading-snug ${label(f).length > 30 ? "lg:text-[0.8125rem] lg:tracking-tight" : ""}`}>{label(f)}</span>
-                    <span className={`rounded-full px-2 py-0.5 text-xs font-semibold tabular-nums ${active ? "bg-white/20 text-white" : "bg-brand-soft text-brand"}`}>{counts.get(f)}</span>
+                    {counts.get(f) ? <span className={`rounded-full px-2 py-0.5 text-xs font-semibold tabular-nums ${active ? "bg-white/20 text-white" : "bg-brand-soft text-brand"}`}>{counts.get(f)}</span> : null}
                   </button>
                 </li>
               );
@@ -246,7 +248,7 @@ export function LiveCourses({
                 setQ(e.target.value);
                 setLevel("All");
               }}
-              placeholder={`Search all ${items.length} ${W.many} or eligibility…`}
+              placeholder={`Search all ${total} ${W.many} or eligibility…`}
               className="min-h-11 w-full rounded-xl bg-surface-alt pl-10 pr-10 text-sm outline-none transition-[box-shadow,background-color] focus:bg-white focus:ring-4 focus:ring-brand/15"
             />
             {q && (

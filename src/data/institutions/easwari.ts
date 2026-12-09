@@ -232,14 +232,14 @@ export const easwari: Institution = {
         { degree: "B.Tech.", level: "UG", department: "Computing", eligibility: UG_ELIG },
         [
           "Artificial Intelligence and Data Science",
-          ["Computer Science and Business System (with TCS partnership)", { notes: "Offered in partnership with TCS." }],
+          ["Computer Science and Business Systems (with TCS partnership)", { notes: "Offered in partnership with TCS." }],
           "Information Technology",
         ],
       ),
       ...group(
         { degree: "B.E. / B.Tech.", level: "UG", department: "Life Sciences", eligibility: UG_ELIG },
         [
-          ["Bio Medical Engineering", { degree: "B.E." }],
+          ["Biomedical Engineering", { degree: "B.E." }],
           ["Bio Technology", { degree: "B.Tech." }],
         ],
       ),
@@ -257,7 +257,7 @@ export const easwari: Institution = {
         { degree: "MBA / MCA", level: "PG", department: "Management & Computer Applications", eligibility: PG_ELIG },
         [
           ["Master of Business Administration", { degree: "MBA" }],
-          ["Master of Computer Application", { degree: "MCA" }],
+          ["Master of Computer Applications", { degree: "MCA" }],
         ],
       ),
       ...group(
@@ -275,7 +275,7 @@ export const easwari: Institution = {
 
   placements: {
     image: OFFICIAL.placementMnc,
-    heading: "2026 Record Setting Placements With Highest Package of 51 LPA from Top Companies",
+    heading: "2026 Record Setting Placements With Highest Package of 50 LPA from Top Companies",
     intro: "2025 was a record-setting year at SRM Easwari, with a highest package of 51 LPA from top companies.",
     stats: [
       { value: 51, suffix: " LPA", label: "Highest package (2025)" },
@@ -315,7 +315,7 @@ export const easwari: Institution = {
     highlights: [
       {
         title: "TCS partnership",
-        body: "B.Tech. Computer Science and Business System is offered with TCS.",
+        body: "B.Tech. Computer Science and Business Systems is offered with TCS.",
         source: "Courses Offered, official admissions page",
       },
       {
@@ -487,7 +487,7 @@ export const easwari: Institution = {
   faqs: [
     {
       q: "Which programmes does Easwari Engineering College offer?",
-      a: "15 UG programmes (B.E. and B.Tech., including Robotics and Automation, Artificial Intelligence and Data Science, Cyber Security and Computer Science and Business System with TCS partnership), 7 PG programmes (M.E., MBA and MCA), and Ph.D. available in all disciplines.",
+      a: "15 UG programmes (B.E. and B.Tech., including Robotics and Automation, Artificial Intelligence and Data Science, Cyber Security and Computer Science and Business Systems with TCS partnership), 7 PG programmes (M.E., MBA and MCA), and Ph.D. available in all disciplines.",
     },
     {
       q: "What is the eligibility for B.E. / B.Tech.?",
