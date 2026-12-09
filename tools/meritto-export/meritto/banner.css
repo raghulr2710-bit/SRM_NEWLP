@@ -1,0 +1,103 @@
+/* Meritto native registration form in the hero banner.
+   The desktop grid columns below are filled in per campus from the hero's own widths. */
+#lp #top {
+  overflow: visible;
+}
+
+#lp #top > .container-x {
+  height: auto;
+  max-height: none;
+}
+
+#lp #top #enquire {
+  align-self: center;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin-top: 0;
+}
+
+#lp #meritto-form {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+#lp #meritto-form > *,
+#lp #meritto-form form,
+#lp #meritto-form iframe {
+  max-width: 100%;
+}
+
+/* Some native templates position this wrapper over their banner. Here it is
+   an ordinary grid item, so its content must contribute to the banner height. */
+#lp #meritto-form .formContainer {
+  position: static;
+  float: none;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  transform: none;
+}
+
+/* Native Register/Login markup uses Bootstrap 3 panel/tab class names. */
+#lp #meritto-form .panel {
+  width: 100%;
+  margin-bottom: 0;
+  background: #fff;
+  border: 1px solid #e2e5ec;
+  border-radius: 0.5rem;
+}
+
+#lp #meritto-form .panel-heading .nav-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#lp #meritto-form .panel-heading .nav-tabs > li {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+}
+
+#lp #meritto-form .panel-heading .nav-tabs > li > a {
+  display: block;
+  min-height: 44px;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+#lp #meritto-form .panel-body {
+  padding: 1rem;
+}
+
+/* .in is present on the initially active native tab; Bootstrap 4 uses .show. */
+#lp #meritto-form .tab-pane.active.in {
+  display: block;
+  opacity: 1;
+}
+
+@media (min-width: 1024px) {
+  #lp #top > .container-x {
+    min-height: clamp(36rem, calc(100svh - 4.5rem), 52rem);
+    padding-bottom: 1.5rem;
+    grid-template-columns: @GRID@;
+  }
+}
+
+@media (max-width: 1023.98px) {
+  #lp #top > .container-x {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* The final CTA's decorative student extends past the page on desktop.
+   Clip that horizontal decoration while allowing its vertical overlap. */
+#lp main > section.on-dark:last-of-type {
+  overflow-x: clip;
+  overflow-y: visible;
+}
