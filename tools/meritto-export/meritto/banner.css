@@ -82,10 +82,22 @@
 }
 
 @media (min-width: 1024px) {
+  /* No bottom padding on the row: the student image must sit on the banner's bottom
+     edge however tall the native form is. The form keeps its own space below. */
   #lp #top > .container-x {
     min-height: clamp(36rem, calc(100svh - 4.5rem), 52rem);
-    padding-bottom: 1.5rem;
+    padding-bottom: 0;
     grid-template-columns: @GRID@;
+  }
+
+  #lp #top #enquire {
+    margin-bottom: 1.5rem;
+  }
+
+  /* Image column: fill the whole row height and stay anchored to the bottom. */
+  #lp #top > .container-x > :nth-child(2) {
+    align-self: stretch;
+    height: auto;
   }
 }
 
