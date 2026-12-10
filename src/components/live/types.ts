@@ -90,6 +90,8 @@ export interface LiveData {
       durationNote?: string;
       /** formatted, e.g. "₹2,50,000" */
       fees?: string;
+      /** marked "New Course" in the client's course & fee list */
+      isNew?: boolean;
       hideActions?: boolean;
     }[];
   };
