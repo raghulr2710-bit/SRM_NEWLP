@@ -362,9 +362,9 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
           {/* only campuses with an achievements design (default set has none) */}
           {live.achievements?.items.length && S.achievements ? <S.achievements {...sp} /> : null}
           {has.testimonials && <S.testimonials {...sp} />}
+          {has.campus && <S.campus {...sp} />}
           {/* only campuses with an alumni-voices design (default set has none) */}
           {live.alumniVoices?.items.length && S.alumniVoices ? <S.alumniVoices {...sp} /> : null}
-          {has.campus && <S.campus {...sp} />}
           {has.admission && <S.admission {...sp} />}
           {has.faqs && <S.faqs {...sp} />}
           <S.contact {...sp} />

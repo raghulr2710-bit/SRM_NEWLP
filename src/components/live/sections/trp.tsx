@@ -345,7 +345,7 @@ function TrpAlumniVoices({ live }: SectionProps) {
   const a = live.alumniVoices;
   if (!a?.items.length) return null;
   return (
-    <section id="alumni-voices" className="relative scroll-mt-10 overflow-hidden bg-surface-alt py-12 lg:py-16">
+    <section id="alumni-voices" className="relative scroll-mt-10 overflow-hidden bg-white py-12 lg:py-16">
       <div aria-hidden="true" className="absolute -right-24 top-10 h-72 w-72 rounded-full bg-[radial-gradient(circle,color-mix(in_srgb,var(--hl)_25%,transparent),transparent_65%)]" />
       <div className="container-x relative">
         <Heading eyebrow="Alumni voices" Icon={GraduationCap} intro={a.intro}>
