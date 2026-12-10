@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
-import { BookOpen, GraduationCap, Phone } from "lucide-react";
+import { BookOpen, Globe2, GraduationCap, Phone } from "lucide-react";
 import type { Institution, ThemeTokens } from "@/types/institution";
 import type { LiveData, LiveImg } from "./types";
 import { ThemeScope } from "@/components/common/ThemeScope";
@@ -242,6 +242,32 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                     {site.courseWording ? `${site.courseWording.many.charAt(0).toUpperCase()}${site.courseWording.many.slice(1)} we offer` : "Courses we offer"}
                   </a>
                 </div>
+                {/* Looping international scholarship cards (pauses on hover/focus; static list for reduced motion) */}
+                {live.hero.scholarships?.items.length ? (
+                  <div className="hero-rise mt-6 max-w-[34rem]" style={d(0.26)}>
+                    <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-brand">
+                      <Globe2 aria-hidden="true" className="h-4 w-4" strokeWidth={2} />
+                      {live.hero.scholarships.heading}
+                    </p>
+                    <div className="marquee relative mt-3 overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_5%,black_95%,transparent)] motion-reduce:[mask-image:none]">
+                      <ul aria-label={live.hero.scholarships.heading} className="marquee-track flex w-max gap-3 py-1 pr-3 motion-reduce:w-auto motion-reduce:flex-col motion-reduce:pr-0" style={{ "--marquee-duration": "34s" } as CSSProperties}>
+                        {[0, 1].map((copy) =>
+                          live.hero.scholarships!.items.map((s) => (
+                            <li key={`${copy}-${s.title}`} aria-hidden={copy ? true : undefined} className={`flex w-[19rem] shrink-0 items-center gap-2.5 rounded-xl border border-line bg-white/95 px-3 py-2.5 sm:w-[22rem] lg:w-[27rem] motion-reduce:w-auto ${copy ? "motion-reduce:hidden" : ""}`}>
+                              <span className="flex h-10 min-w-10 shrink-0 items-center justify-center rounded-lg bg-brand px-1.5 font-display text-[0.8125rem] font-bold text-white">
+                                {s.value ?? <Globe2 aria-hidden="true" className="h-4 w-4 text-[var(--hl)]" strokeWidth={2} />}
+                              </span>
+                              <span className="min-w-0">
+                                <span className="block truncate text-[0.8125rem] font-semibold leading-tight text-ink">{s.title}</span>
+                                <span className="mt-0.5 block text-xs leading-[1.35] text-muted">{s.text}</span>
+                              </span>
+                            </li>
+                          )),
+                        )}
+                      </ul>
+                    </div>
+                  </div>
+                ) : null}
                 {/* Looping ranking / accreditation logo strip */}
                 {badges.length > 0 && !site.hideHeroBadges && (
                 <div className="hero-rise marquee relative mt-8 max-w-[30rem] overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_10%,black_90%,transparent)] motion-reduce:[mask-image:none]" style={d(0.28)}>
@@ -332,9 +358,12 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
           {has.rankings && <S.rankings {...sp} />}
           {live.stats2?.length ? <S.stats2 {...sp} /> : null}
           {live.highlightSlides?.length || live.facts?.length ? <S.highlights {...sp} /> : null}
+          {live.research?.stats.length && S.research ? <S.research {...sp} /> : null}
           {/* only campuses with an achievements design (default set has none) */}
           {live.achievements?.items.length && S.achievements ? <S.achievements {...sp} /> : null}
           {has.testimonials && <S.testimonials {...sp} />}
+          {/* only campuses with an alumni-voices design (default set has none) */}
+          {live.alumniVoices?.items.length && S.alumniVoices ? <S.alumniVoices {...sp} /> : null}
           {has.campus && <S.campus {...sp} />}
           {has.admission && <S.admission {...sp} />}
           {has.faqs && <S.faqs {...sp} />}

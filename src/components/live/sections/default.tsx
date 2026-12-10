@@ -433,8 +433,8 @@ export function CtaSection({ live }: SectionProps) {
   return <CtaBand text={live.ctaHeading} student={live.ctaStudent} />;
 }
 
-/** Every section has a default design except "achievements" (campus-specific, optional). */
-export const defaultSections: Required<Omit<SectionSet, "achievements">> = {
+/** Every section has a default design except "achievements" and "alumniVoices" (campus-specific, optional). */
+export const defaultSections: Required<Omit<SectionSet, "achievements" | "alumniVoices" | "research">> = {
   promo: PromoSection,
   why: WhySection,
   stats1: Stats1Section,

@@ -38,6 +38,8 @@ export interface LiveData {
     text?: string;
     /** Pill above the headline and form-card title, e.g. "Admissions Open 2027". */
     formHeading: string;
+    /** Looping scholarship cards under the hero buttons (TRP). value = big figure; a globe icon shows when absent. */
+    scholarships?: { heading: string; items: { value?: string; title: string; text: string }[] };
   };
   logo: LiveImg;
   rankings?: {
@@ -54,7 +56,9 @@ export interface LiveData {
   /** Optional heading/intro above the facts (where the campus design shows one). */
   factsHeading?: { eyebrow?: string; heading: string; intro?: string };
   /** Student + institutional achievements: headline figures and a few highlight cards. */
-  achievements?: { heading: string; intro?: string; stats?: LiveStat[]; items: { tag: string; title: string; text: string }[] };
+  achievements?: { heading: string; intro?: string; stats?: LiveStat[]; itemsHeading?: string; items: { tag?: string; title: string; text: string }[] };
+  /** Research & Innovation stat tiles (TRP). */
+  research?: { eyebrow?: string; heading: string; intro?: string; stats: (LiveStat & { icon?: string })[] };
   /** Highlight banners rebuilt as text (only if the site has such banners). */
   highlightSlides?: {
     parts: { text: string; big?: boolean; accent?: boolean; value?: number; suffix?: string }[];
@@ -132,6 +136,8 @@ export interface LiveData {
     /** true = hide the stacked featured stories; only the video slider shows */
     hideStories?: boolean;
   };
+  /** Written alumni testimonials (quote + photo), shown as their own section where the campus design has one. */
+  alumniVoices?: { heading: string; intro?: string; items: { name: string; line2: string; line3?: string; quote: string; photo: LiveImg }[] };
   faqs?: { heading: string; items: { q: string; a: string }[] };
   /** MoU partner logos (TRP highlights band) */
   mou?: { heading: string; intro?: string; logos: { name: string; logo: LiveImg }[] };

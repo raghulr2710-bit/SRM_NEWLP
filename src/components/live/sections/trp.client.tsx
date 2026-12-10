@@ -476,6 +476,13 @@ export function TrpParallaxCampus({ items }: { items: CampusImg[] }) {
           ))}
         </div>
       )}
+      {rest.length > 4 && (
+        <div className="mt-4 hidden grid-cols-3 gap-4 lg:grid xl:mt-5 xl:gap-5">
+          {rest.slice(4).map((p) => (
+            <CampusTile key={p.src + p.title} p={p} aspect="aspect-[4/3]" sizes="(min-width:1320px) 420px, 33vw" />
+          ))}
+        </div>
+      )}
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:hidden">
         {items.map((p, i) => (
           <div key={p.src + p.title} className={i === 0 ? "sm:col-span-2" : ""}>

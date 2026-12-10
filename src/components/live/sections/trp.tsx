@@ -25,7 +25,9 @@ import { AutoScrollRow } from "../AutoScrollRow";
 import { Heading, Pic, Value, type Img, CtaStudent } from "../parts";
 import type { LiveImg } from "../types";
 import type { SectionProps, SectionSet } from "./types";
-import { TrpFlipCard, TrpParallaxCampus, TrpQuoteCarousel, TrpStickyWhy, TrpTiltProfile, TrpVelocityLogos } from "./trp.client";
+import { TrpParallaxCampus, TrpQuoteCarousel, TrpStickyWhy, TrpTiltProfile, TrpVelocityLogos } from "./trp.client";
+import { QuoteSlider } from "./easwari.client";
+import { EasAchievements, EasRankings, FACT_ICONS as RESEARCH_ICONS } from "./easwari";
 
 /**
  * SRM TRP Engineering College section designs: modern, hands-on, industry-ready engineering.
@@ -36,6 +38,21 @@ import { TrpFlipCard, TrpParallaxCampus, TrpQuoteCarousel, TrpStickyWhy, TrpTilt
 const focusRing = "focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[var(--hl)]";
 const gridPattern =
   "[background-image:linear-gradient(rgba(255,255,255,0.9)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.9)_1px,transparent_1px)] [background-size:44px_44px]";
+
+/** Approval/accreditation pill (logo + name) used in the promo panel. `hidden` = duplicate copy for the loop. */
+function BadgePill({ r, hidden }: { r: { body: string; badge?: LiveImg | null }; hidden?: boolean }) {
+  if (!r.badge) return null;
+  return (
+    <li aria-hidden={hidden || undefined} className={`flex shrink-0 items-center gap-2.5 rounded-full bg-white/10 py-1.5 pl-1.5 pr-4 ring-1 ring-white/15 ${hidden ? "motion-reduce:hidden" : ""}`}>
+      <span className="relative h-9 w-9 overflow-hidden rounded-full bg-white p-1">
+        <span className="relative block h-full w-full">
+          <Pic img={r.badge} sizes="36px" contain />
+        </span>
+      </span>
+      <span className="whitespace-nowrap text-sm font-semibold text-white">{r.body}</span>
+    </li>
+  );
+}
 
 /* Promo — full-width video with a text card overlapping its bottom-left on desktop (stacked on
    mobile); replaces the default `aceternity-components-container-scroll-animation` frame. */
@@ -62,18 +79,22 @@ function TrpPromo({ live }: SectionProps) {
               <div className="lg:border-l lg:border-white/15 lg:pl-14">
                 <p className="text-[0.98rem] leading-relaxed text-white/80">{live.promo.text}</p>
                 {badges.length ? (
-                  <ul className="mt-6 flex flex-wrap items-center gap-3" aria-label="Approvals and accreditations">
-                    {badges.map((r) => (
-                      <li key={r.body} className="flex items-center gap-2.5 rounded-full bg-white/10 py-1.5 pl-1.5 pr-4 ring-1 ring-white/15">
-                        <span className="relative h-9 w-9 overflow-hidden rounded-full bg-white p-1">
-                          <span className="relative block h-full w-full">
-                            <Pic img={r.badge} sizes="36px" contain />
-                          </span>
-                        </span>
-                        <span className="text-sm font-semibold text-white">{r.body}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  <>
+                    {/* desktop: wrapped row */}
+                    <ul className="mt-6 hidden flex-wrap items-center gap-3 lg:flex" aria-label="Approvals and accreditations">
+                      {badges.map((r) => (
+                        <BadgePill key={r.body} r={r} />
+                      ))}
+                    </ul>
+                    {/* mobile/tablet: auto-looping row (pauses on touch/hover; static wrap for reduced motion) */}
+                    <div className="marquee relative mt-6 overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)] motion-reduce:[mask-image:none] lg:hidden">
+                      <ul aria-label="Approvals and accreditations" className="marquee-track flex w-max items-center gap-3 py-1 pr-3 motion-reduce:w-auto motion-reduce:flex-wrap motion-reduce:pr-0" style={{ "--marquee-duration": "16s" } as CSSProperties}>
+                        {[0, 1].map((copy) =>
+                          badges.map((r) => <BadgePill key={`${copy}-${r.body}`} r={r} hidden={!!copy} />),
+                        )}
+                      </ul>
+                    </div>
+                  </>
                 ) : null}
               </div>
             </div>
@@ -208,27 +229,6 @@ function TrpRecruiters({ live }: SectionProps) {
   );
 }
 
-/* Rankings — `reactbits-r-flipcard-js-css-json` (see TrpFlipCard). */
-function TrpRankings({ live }: SectionProps) {
-  if (!live.rankings) return null;
-  return (
-    <section id="rankings" className="relative scroll-mt-10 overflow-hidden bg-white py-12 lg:py-16">
-      <div className="container-x">
-        <Heading eyebrow="Recognition" Icon={Award}>
-          {live.rankings.heading}
-        </Heading>
-        <ul className={`mx-auto grid gap-4 sm:grid-cols-2 lg:gap-6 ${live.rankings.items.length === 4 ? "max-w-6xl lg:grid-cols-4" : "max-w-5xl lg:grid-cols-3"}`}>
-          {live.rankings.items.map((r, i) => (
-            <Reveal as="li" key={i} delay={0.06 * i}>
-              <TrpFlipCard badge={r.badge} body={r.body} text={r.text} index={i} />
-            </Reveal>
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
-
 /* Highlights (facts) — bento: one large brand tile + four smaller tiles, count-up numbers. */
 const FACT_ICONS: Record<string, LucideIcon> = { Award, BookOpen, Briefcase, Building2, GraduationCap, Globe2, Handshake, Lightbulb };
 
@@ -340,6 +340,25 @@ function TrpFactBento({ facts }: { facts: Fact[] }) {
 }
 
 /* Testimonials — Apple-cards-style snap carousel (`motion-primitives-carousel`, see TrpQuoteCarousel). */
+/* Alumni testimonials — one quote at a time with the alumnus's photo, thumbnails to switch (shared QuoteSlider). */
+function TrpAlumniVoices({ live }: SectionProps) {
+  const a = live.alumniVoices;
+  if (!a?.items.length) return null;
+  return (
+    <section id="alumni-voices" className="relative scroll-mt-10 overflow-hidden bg-surface-alt py-12 lg:py-16">
+      <div aria-hidden="true" className="absolute -right-24 top-10 h-72 w-72 rounded-full bg-[radial-gradient(circle,color-mix(in_srgb,var(--hl)_25%,transparent),transparent_65%)]" />
+      <div className="container-x relative">
+        <Heading eyebrow="Alumni voices" Icon={GraduationCap} intro={a.intro}>
+          {a.heading}
+        </Heading>
+        <Reveal>
+          <QuoteSlider items={a.items.map((t) => ({ ...t, line3: t.line3 ?? "" }))} />
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
 function TrpTestimonials({ live }: SectionProps) {
   if (!live.testimonials) return null;
   return (
@@ -454,15 +473,52 @@ function TrpCta({ live }: SectionProps) {
 }
 
 /** trp section designs (overrides of the default design). */
+/** Research & Innovation: stat tiles with a yellow top rule (same structure as the Easwari page). */
+function TrpResearch({ live }: SectionProps) {
+  const r = live.research;
+  if (!r?.stats.length) return null;
+  return (
+    <section id="research" aria-label={r.heading} className="scroll-mt-10 bg-white py-12 lg:py-16">
+      <div className="container-x">
+        <Heading eyebrow={r.eyebrow} Icon={BookOpen} intro={r.intro}>
+          {r.heading}
+        </Heading>
+        <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">
+          {r.stats.map((f, i) => {
+            const Icon = RESEARCH_ICONS[f.icon ?? ""] ?? Award;
+            return (
+              <Reveal
+                as="li"
+                key={f.label}
+                delay={0.06 * i}
+                className="flex flex-col rounded-2xl border border-line border-t-4 border-t-[var(--hl)] bg-surface-alt p-5 first:col-span-2 lg:p-6 lg:first:col-span-1"
+              >
+                <Icon aria-hidden="true" className="h-5 w-5 text-brand" strokeWidth={1.75} />
+                <span className="mt-4 font-display text-3xl font-semibold leading-none tracking-tight text-brand lg:text-[2.5rem]">
+                  <Value v={f.value} label={f.label} />
+                </span>
+                <span className="mt-2 text-sm font-medium text-muted">{f.label}</span>
+              </Reveal>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 export const trpSections: SectionSet = {
   promo: TrpPromo,
   why: TrpWhy,
   stats1: TrpStats1,
   placements: TrpPlacements,
   recruiters: TrpRecruiters,
-  rankings: TrpRankings,
+  rankings: EasRankings,
   highlights: TrpHighlights,
+  research: TrpResearch,
+  achievements: EasAchievements,
   testimonials: TrpTestimonials,
+  alumniVoices: TrpAlumniVoices,
   campus: TrpCampus,
   contact: TrpContact,
   cta: TrpCta,

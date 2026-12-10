@@ -138,7 +138,7 @@ export const trpSite: LiveSiteConfig = {
     ink: "#14142b",
     muted: "#50506a",
   },
-  heroBg: { pattern: "rings", image: "/assets/trp/campus/state-of-the-art-infrastructure.jpg", position: "center 60%", opacity: 0.16 },
+  heroBg: { pattern: "rings", image: "/assets/trp/hero/hero-bg-main-block.webp", position: "center 55%", opacity: 0.16 },
   heroImage: {
     src: "/assets/trp/hero/ai-hero-mech-cutout.webp",
     alt: "Engineering student holding a rolled blueprint, with wind turbine, electric car, gears and jet engine imagery",

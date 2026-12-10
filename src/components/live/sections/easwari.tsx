@@ -38,7 +38,7 @@ import type { SectionProps, SectionSet } from "./types";
  * Maroon + Easwari yellow highlight; references from Motion Studio noted per section.
  */
 
-const FACT_ICONS: Record<string, LucideIcon> = { Hourglass, Users, GraduationCap, Building2, Trophy, Award, BookOpen };
+export const FACT_ICONS: Record<string, LucideIcon> = { Hourglass, Users, GraduationCap, Building2, Trophy, Award, BookOpen };
 const STEP_ICONS: LucideIcon[] = [UserPlus, Smartphone, ClipboardList, Upload, Send];
 
 /** Promo: video left, text right (PromoVideo kept). */
@@ -223,7 +223,7 @@ function EasCollaborations({ live }: SectionProps) {
 }
 
 /** Rankings: aceternity-components-card-spotlight cards (badge, or a lucide fallback icon). */
-function EasRankings({ live }: SectionProps) {
+export function EasRankings({ live }: SectionProps) {
   if (!live.rankings) return null;
   return (
     <section id="rankings" className="relative scroll-mt-10 bg-surface-alt py-12 lg:py-16">
@@ -231,7 +231,7 @@ function EasRankings({ live }: SectionProps) {
         <Heading eyebrow="Recognition" Icon={Award}>
           {live.rankings.heading}
         </Heading>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className={`grid gap-4 sm:grid-cols-2 ${live.rankings.items.length === 5 ? "lg:grid-cols-6 lg:[&>li]:col-span-2 lg:[&>li:nth-child(4)]:col-start-2" : "lg:grid-cols-4"}`}>
           {live.rankings.items.map((r, i) => (
             <Reveal as="li" key={i} delay={0.06 * i}>
               <SpotlightCard className="h-full rounded-2xl border border-line bg-white p-6 transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-brand/30">
@@ -299,7 +299,7 @@ function EasHighlights({ live }: SectionProps) {
 }
 
 /** Achievements: maroon band – headline figures, then highlight cards (student wins + institutional honours). */
-function EasAchievements({ live }: SectionProps) {
+export function EasAchievements({ live }: SectionProps) {
   const a = live.achievements;
   if (!a?.items.length) return null;
   return (
@@ -320,13 +320,16 @@ function EasAchievements({ live }: SectionProps) {
             ))}
           </dl>
         ) : null}
+        {a.itemsHeading && <h3 className="mb-5 font-display text-xl font-semibold text-white sm:text-2xl">{a.itemsHeading}</h3>}
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {a.items.map((it, i) => (
             <Reveal as="li" key={it.title} delay={0.05 * (i % 3)} className="flex h-full flex-col rounded-2xl border border-white/15 bg-white/[0.07] p-5 backdrop-blur-sm transition-[background-color,border-color] duration-300 hover:border-[var(--hl)]/60 hover:bg-white/[0.11] lg:p-6">
-              <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-[var(--hl)] px-2.5 py-0.5 text-xs font-bold text-brand-ink">
-                <Trophy aria-hidden="true" className="h-3 w-3" /> {it.tag}
-              </span>
-              <h3 className="mt-3 font-display text-lg font-semibold leading-snug text-white">{it.title}</h3>
+              {it.tag ? (
+                <span className="mb-3 inline-flex w-fit items-center gap-1.5 rounded-full bg-[var(--hl)] px-2.5 py-0.5 text-xs font-bold text-brand-ink">
+                  <Trophy aria-hidden="true" className="h-3 w-3" /> {it.tag}
+                </span>
+              ) : null}
+              <h3 className="font-display text-lg font-semibold leading-snug text-white">{it.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-white/80">{it.text}</p>
             </Reveal>
           ))}

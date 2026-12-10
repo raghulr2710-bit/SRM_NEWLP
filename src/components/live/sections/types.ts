@@ -21,6 +21,8 @@ export type SectionKey =
   | "highlights"
   | "achievements"
   | "testimonials"
+  | "alumniVoices"
+  | "research"
   | "campus"
   | "admission"
   | "faqs"

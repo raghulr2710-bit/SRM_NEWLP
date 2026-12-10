@@ -12,7 +12,31 @@
     ],
     "button": "Join the premier institute that will upskill your talent",
     "formHeading": "Admissions Open 2027",
-    "text": "SRM TRP is a place for learning, discovery, innovation and expression. Join the premier institute that will upskill your talent"
+    "text": "SRM TRP is a place for learning, discovery, innovation and expression. Join the premier institute that will upskill your talent",
+    "scholarships": {
+      "heading": "Scholarships for deserving international students",
+      "items": [
+        {
+          "value": "40%",
+          "title": "Chairman – Merit Scholarship",
+          "text": "For NRI/OCI/PIO students, based on Grade 12th marks. Eligibility: Score 70% and above in PCM."
+        },
+        {
+          "value": "75%",
+          "title": "Economic Scholarship",
+          "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
+        },
+        {
+          "title": "Special Scholarship",
+          "text": "For students from Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE)."
+        },
+        {
+          "value": "1500+",
+          "title": "Students every year",
+          "text": "avail themselves of various scholarships."
+        }
+      ]
+    }
   },
   "logo": {
     "src": "/assets/trp/logo/srm-trp-logo.jpg",
@@ -21,51 +45,56 @@
     "height": 203
   },
   "rankings": {
-    "heading": "Approvals & Accreditations",
+    "heading": "Accreditation & Ranking 2025-2026",
     "items": [
       {
-        "title": "AICTE",
-        "text": "Approved by All India Council for Technical Education (AICTE), New Delhi",
-        "badge": {
-          "src": "/assets/trp/accreditation/aicte.png",
-          "alt": "All India Council for Technical Education (AICTE) logo",
-          "width": 84,
-          "height": 84
-        },
-        "body": "AICTE"
-      },
-      {
-        "title": "Anna University",
-        "text": "Affiliated to Anna University, Chennai",
-        "badge": {
-          "src": "/assets/trp/accreditation/anna-university.png",
-          "alt": "Anna University logo",
-          "width": 84,
-          "height": 84
-        },
-        "body": "Anna University"
-      },
-      {
-        "title": "NBA",
-        "text": "Accredited by National Board of Accreditation",
+        "body": "NBA",
+        "title": "Accredited Programmes",
+        "text": "Programmes offered are accredited by the National Board of Accreditation.",
         "badge": {
           "src": "/assets/trp/accreditation/nba.png",
           "alt": "National Board of Accreditation (NBA) logo",
           "width": 84,
           "height": 84
-        },
-        "body": "NBA"
+        }
       },
       {
-        "title": "NAAC",
-        "text": "Accredited by NAAC with A+ Grade",
+        "body": "NAAC",
+        "title": "‘A+’ Grade",
+        "text": "Accredited with an ‘A+’ Grade by the National Assessment and Accreditation Council.",
         "badge": {
           "src": "/assets/trp/accreditation/naac-a-plus.png",
           "alt": "NAAC A+ accreditation logo",
           "width": 214,
           "height": 156
-        },
-        "body": "NAAC A+"
+        }
+      },
+      {
+        "body": "AICTE",
+        "title": "",
+        "text": "Approved by All India Council for Technical Education.",
+        "badge": {
+          "src": "/assets/trp/accreditation/aicte.png",
+          "alt": "All India Council for Technical Education (AICTE) logo",
+          "width": 84,
+          "height": 84
+        }
+      },
+      {
+        "body": "IIC – Ministry of Education",
+        "title": "3.5-Star Rating",
+        "text": "Institution’s Innovation Council, recognised by the Ministry of Education’s Innovation Cell, Government of India."
+      },
+      {
+        "body": "Anna University",
+        "title": "Autonomous since 2019",
+        "text": "Granted autonomous status by the University Grants Commission (UGC) in 2025; affiliated to Anna University.",
+        "badge": {
+          "src": "/assets/trp/accreditation/anna-university.png",
+          "alt": "Anna University logo",
+          "width": 84,
+          "height": 84
+        }
       }
     ]
   },
@@ -316,10 +345,10 @@
       {
         "title": "Vibrant Campus Life",
         "image": {
-          "src": "/assets/trp/campus/students-campus-steps.webp",
-          "alt": "Students sitting on campus steps looking at a tablet together",
-          "width": 622,
-          "height": 473
+          "src": "/assets/trp/events/campus-concert-night-hd.webp",
+          "alt": "Live band performing under stage lights and smoke at an SRM TRP Engineering College concert night",
+          "width": 1600,
+          "height": 900
         }
       },
       {
@@ -334,10 +363,37 @@
       {
         "title": "Fully Equipped Research labs",
         "image": {
-          "src": "/assets/trp/infrastructure/electronics-lab-students.webp",
-          "alt": "Students working with an oscilloscope and test equipment in an electronics lab",
-          "width": 1120,
-          "height": 837
+          "src": "/assets/trp/infrastructure/research-lab-bioreactor.webp",
+          "alt": "Two students in lab coats taking notes beside a bioreactor and freeze dryer in a research lab",
+          "width": 1113,
+          "height": 827
+        }
+      },
+      {
+        "title": "Student Clubs",
+        "image": {
+          "src": "/assets/trp/campus/students-campus-steps.webp",
+          "alt": "Students sitting on campus steps looking at a tablet together",
+          "width": 622,
+          "height": 473
+        }
+      },
+      {
+        "title": "Support for Innovation & Start-Ups",
+        "image": {
+          "src": "/assets/trp/events/tn-impact-hackathon-special-prize.webp",
+          "alt": "SRM TRP students receiving the Special Prize at the TN-IMPACT 2026 industrial hackathon",
+          "width": 1599,
+          "height": 1066
+        }
+      },
+      {
+        "title": "International Internship",
+        "image": {
+          "src": "/assets/trp/events/international-internship-malaysia.webp",
+          "alt": "Students holding the India–Malaysia International Internship Program banner in Putrajaya",
+          "width": 1600,
+          "height": 1200
         }
       }
     ]
@@ -626,10 +682,10 @@
         "tag": "Campus"
       },
       {
-        "src": "/assets/trp/campus/students-campus-steps.webp",
-        "alt": "Students sitting on campus steps looking at a tablet together",
-        "width": 622,
-        "height": 473,
+        "src": "/assets/trp/events/campus-concert-night-hd.webp",
+        "alt": "Live band performing under stage lights and smoke at an SRM TRP Engineering College concert night",
+        "width": 1600,
+        "height": 900,
         "title": "Vibrant Campus Life",
         "tag": "Events"
       },
@@ -650,12 +706,54 @@
         "tag": "Campus"
       },
       {
-        "src": "/assets/trp/infrastructure/electronics-lab-students.webp",
-        "alt": "Students working with an oscilloscope and test equipment in an electronics lab",
-        "width": 1120,
-        "height": 837,
+        "src": "/assets/trp/infrastructure/research-lab-bioreactor.webp",
+        "alt": "Two students in lab coats taking notes beside a bioreactor and freeze dryer in a research lab",
+        "width": 1113,
+        "height": 827,
         "title": "Fully Equipped Research labs",
         "tag": "Labs"
+      },
+      {
+        "src": "/assets/trp/campus/students-campus-steps.webp",
+        "alt": "Students sitting on campus steps looking at a tablet together",
+        "width": 622,
+        "height": 473,
+        "title": "Student Clubs"
+      },
+      {
+        "src": "/assets/trp/events/tn-impact-hackathon-special-prize.webp",
+        "alt": "SRM TRP students receiving the Special Prize at the TN-IMPACT 2026 industrial hackathon",
+        "width": 1599,
+        "height": 1066,
+        "title": "Support for Innovation & Start-Ups"
+      },
+      {
+        "src": "/assets/trp/events/international-internship-malaysia.webp",
+        "alt": "Students holding the India–Malaysia International Internship Program banner in Putrajaya",
+        "width": 1600,
+        "height": 1200,
+        "title": "International Internship"
+      },
+      {
+        "src": "/assets/trp/events/international-internship-parliament-malaysia.webp",
+        "alt": "International internship students in formal wear at Parliament of Malaysia",
+        "width": 1024,
+        "height": 768,
+        "title": "International Internship – Malaysia"
+      },
+      {
+        "src": "/assets/trp/infrastructure/research-lab-robotics-hd.webp",
+        "alt": "Students working with robotics equipment in a research lab",
+        "width": 1600,
+        "height": 1200,
+        "title": "Robotics Research Lab"
+      },
+      {
+        "src": "/assets/trp/events/vibrant-campus-life-cultural-night.jpg",
+        "alt": "Students performing at a cultural night on campus",
+        "width": 1024,
+        "height": 683,
+        "title": "Cultural Night"
       }
     ]
   },
@@ -684,18 +782,6 @@
           "width": 236,
           "height": 240,
           "alt": "Rizwanul Hassan J"
-        }
-      },
-      {
-        "name": "Varsha P",
-        "line2": "MDM Developer, Majix Solutions Inc., United States",
-        "line3": "ECE · Batch 2018-2022",
-        "package": "$300,000 per annum",
-        "photo": {
-          "src": "/assets/trp/alumni/varsha-p.webp",
-          "width": 243,
-          "height": 234,
-          "alt": "Varsha P"
         }
       },
       {
@@ -786,7 +872,7 @@
         "name": "Ravivarma Ramadas",
         "line2": "Lead Data Engineer, Relevantz Technologies Services India Pvt. Ltd.",
         "line3": "ECE · Batch 2013-2017",
-        "package": "35 LPA per annum",
+        "package": "₹35 LPA per annum",
         "photo": {
           "src": "/assets/trp/alumni/ravivarma-ramadas.webp",
           "width": 245,
@@ -801,8 +887,8 @@
         "package": "20 LPA per annum",
         "photo": {
           "src": "/assets/trp/alumni/mohamed-hanief-tajudeen.webp",
-          "width": 229,
-          "height": 229,
+          "width": 400,
+          "height": 400,
           "alt": "Mohamed Hanief Tajudeen"
         }
       },
@@ -1029,6 +1115,235 @@
           "width": 480,
           "height": 233
         }
+      }
+    ]
+  },
+  "alumniVoices": {
+    "heading": "Alumni Testimonials",
+    "items": [
+      {
+        "name": "Karen Rajathi",
+        "line2": "Software Engineer, TD Bank, Canada",
+        "line3": "CSE · Batch 2011-2015",
+        "quote": "My journey from SRM TRP Engineering College to the international banking and technology sector has been rewarding, and the strong academic foundation I gained here continues to inspire my professional growth.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/karen-rajathi.jpg",
+          "alt": "Karen Rajathi",
+          "width": 260,
+          "height": 222
+        }
+      },
+      {
+        "name": "Rizwanul Hassan J",
+        "line2": "Project Lead, SRM Technologies, Chennai",
+        "line3": "ECE · Batch 2011-2015",
+        "quote": "SRM TRP Engineering College provided me with the technical knowledge and confidence to grow professionally and take on leadership responsibilities as a Project Lead.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/rizwanul-hassan-j.jpg",
+          "alt": "Rizwanul Hassan J",
+          "width": 400,
+          "height": 400
+        }
+      },
+      {
+        "name": "Gokul Gandhi",
+        "line2": "Assistant Consultant, TCS, Chennai",
+        "line3": "ECE · Batch 2011-2015",
+        "quote": "SRM TRP Engineering College laid the foundation for my professional journey, and the knowledge and guidance I gained continue to inspire my growth as an Assistant Consultant at TCS.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/gokul-gandhi.jpg",
+          "alt": "Gokul Gandhi",
+          "width": 400,
+          "height": 400
+        }
+      },
+      {
+        "name": "Mohamed Ibrahim",
+        "line2": "Project Engineer, Exact Technical Solutions, Saudi Arabia",
+        "line3": "Mechanical · Batch 2018-2022",
+        "quote": "My education at SRM TRP Engineering College equipped me with the technical knowledge and practical foundation that helped me build my career as a Project Engineer in the international engineering industry.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/mohamed-ibrahim.jpg",
+          "alt": "Mohamed Ibrahim",
+          "width": 400,
+          "height": 400
+        }
+      },
+      {
+        "name": "Hemanth Kumar",
+        "line2": "Senior Costing Engineer, Caterpillar",
+        "line3": "Mechanical · Batch 2013-2017",
+        "quote": "The strong engineering foundation and learning experience at SRM TRP played an important role in shaping my career and helping me grow as a Senior Costing Engineer at Caterpillar.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/hemanth-kumar.jpg",
+          "alt": "Hemanth Kumar",
+          "width": 400,
+          "height": 400
+        }
+      },
+      {
+        "name": "Karthikeyan K",
+        "line2": "Senior Welding Engineer, ESAB, Chennai",
+        "line3": "Mechanical · Batch 2014-2018",
+        "quote": "My journey at SRM TRP Engineering College gave me the technical foundation and confidence to pursue my passion for welding engineering and establish myself as a Senior Welding Engineer at ESAB.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/karthikeyan-k.jpg",
+          "alt": "Karthikeyan K",
+          "width": 400,
+          "height": 400
+        }
+      },
+      {
+        "name": "Ajith",
+        "line2": "QA/QC Inspector, Interface Technical Inspection, Dubai",
+        "line3": "Mechanical · Batch 2018-2022",
+        "quote": "SRM TRP Engineering College provided the strong technical foundation that shaped my career in welding inspection and quality assurance, motivating me to pursue international certifications and professional excellence.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/ajith.jpg",
+          "alt": "Ajith",
+          "width": 400,
+          "height": 400
+        }
+      },
+      {
+        "name": "Haripriya Gunasekar",
+        "line2": "Senior Associate, Cognizant, Chennai",
+        "line3": "EEE · Batch 2012-2016",
+        "quote": "The knowledge, skills, and confidence I gained at SRM TRP Engineering College have been instrumental in my professional journey and continue to motivate me to achieve new milestones in my career.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/haripriya-gunasekar.jpg",
+          "alt": "Haripriya Gunasekar",
+          "width": 283,
+          "height": 283
+        }
+      },
+      {
+        "name": "Parmesh Raja Udayar",
+        "line2": "Technical Sales Manager, CorrosionRADAR Ltd., UAE",
+        "line3": "Mechanical · Batch 2011-2015",
+        "quote": "SRM TRP Engineering College laid a strong foundation for my professional journey, helping me combine my engineering knowledge with business skills to build an international career in technical sales and management.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/parmesh-raja-udayar.jpg",
+          "alt": "Parmesh Raja Udayar",
+          "width": 313,
+          "height": 314
+        }
+      },
+      {
+        "name": "Ravivarma Ramadas",
+        "line2": "Lead Data Engineer, Relevantz Technologies",
+        "line3": "ECE · Batch 2013-2017",
+        "quote": "My academic journey at SRM TRP Engineering College provided the foundation and problem-solving skills that helped me transition into the technology industry and grow into a Lead Data Engineer.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/ravivarma-ramadas.jpg",
+          "alt": "Ravivarma Ramadas",
+          "width": 400,
+          "height": 400
+        }
+      },
+      {
+        "name": "Mohamed Hanief Tajudeen",
+        "line2": "Lead Project Engineer, Saudi Arabia",
+        "line3": "EEE · Batch 2015-2019",
+        "quote": "The technical knowledge and practical learning experience at SRM TRP Engineering College played a significant role in shaping my engineering career and helping me take on leadership responsibilities in international projects.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/mohamed-hanief-tajudeen.jpg",
+          "alt": "Mohamed Hanief Tajudeen",
+          "width": 400,
+          "height": 400
+        }
+      },
+      {
+        "name": "Hariharan Thirugnanasambandam",
+        "line2": "Senior Software Engineer, TikTok, USA",
+        "line3": "Mechanical · Batch 2013-2017",
+        "quote": "My journey from SRM TRP Engineering College to the global technology industry has been an incredible experience, and the strong foundation I received continues to motivate me to achieve greater professional milestones.",
+        "photo": {
+          "src": "/assets/trp/alumni/voices/hariharan-thirugnanasambandam.jpg",
+          "alt": "Hariharan Thirugnanasambandam",
+          "width": 258,
+          "height": 345
+        }
+      }
+    ]
+  },
+  "research": {
+    "eyebrow": "Research",
+    "heading": "Research & Innovation",
+    "stats": [
+      {
+        "value": "354",
+        "label": "Research publications",
+        "icon": "BookOpen"
+      },
+      {
+        "value": "265",
+        "label": "Q1 & Q2 publications",
+        "icon": "Award"
+      },
+      {
+        "value": "2,595",
+        "label": "Citations",
+        "icon": "GraduationCap"
+      },
+      {
+        "value": "43",
+        "label": "Institutional h-index",
+        "icon": "Trophy"
+      },
+      {
+        "value": "2",
+        "label": "Faculty among the World’s Top 2% Scientists (Stanford–Elsevier)",
+        "icon": "Users"
+      }
+    ]
+  },
+  "achievements": {
+    "heading": "Student & Institutional Achievements",
+    "intro": "Excellence in Academics. Innovation in Action. Recognition Beyond Boundaries.",
+    "stats": [
+      {
+        "value": "129+",
+        "label": "Patents Filed"
+      },
+      {
+        "value": "40+",
+        "label": "Industry Partnerships"
+      },
+      {
+        "value": "50+",
+        "label": "HORIZON-XT Teams"
+      },
+      {
+        "value": "2025",
+        "label": "Green Gown Award"
+      }
+    ],
+    "itemsHeading": "Milestones that make us proud",
+    "items": [
+      {
+        "title": "CDIO Council",
+        "text": "Global Engineering Education Recognition"
+      },
+      {
+        "title": "Green Gown 2025",
+        "text": "International Sustainability Recognition"
+      },
+      {
+        "title": "International Recognition – Taiwan InnoTech Expo 2026",
+        "text": "Student innovation earned Second Prize at the Taiwan InnoTech Expo 2026"
+      },
+      {
+        "title": "NAAC A+",
+        "text": "Institutional quality recognition"
+      },
+      {
+        "title": "HORIZON-XT 2026 – Innovation & Hackathon",
+        "text": "Innovation and entrepreneurship"
+      },
+      {
+        "title": "Industry Connect",
+        "text": "Industry-Integrated Internship & Placement Opportunities"
       }
     ]
   }
