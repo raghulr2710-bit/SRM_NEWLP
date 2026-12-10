@@ -20,6 +20,7 @@ import {
 } from "motion/react";
 import { ArrowLeft, ArrowRight, Pause, Play, Quote } from "lucide-react";
 import { Pic, type Img } from "../parts";
+import { AutoScrollRow } from "../AutoScrollRow";
 import type { LiveImg } from "../types";
 
 const focusRing = "focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[var(--hl)]";
@@ -457,39 +458,31 @@ function CampusTile({ p, aspect, sizes }: { p: CampusImg; aspect: string; sizes:
 }
 
 /**
- * Campus – Motion Studio: aceternity layout-grid (static bento). Desktop: one large feature photo
- * + four equal tiles in a fixed 4 × 2 grid (captions always visible, photos shown at a sharp size).
+ * Campus – bento panels in an auto-scrolling row (AutoScrollRow): one large feature photo,
+ * then columns of two stacked tiles; pauses on hover/touch, arrows move one panel.
  */
 export function TrpParallaxCampus({ items }: { items: CampusImg[] }) {
   const [feature, ...rest] = items;
+  // bento panels that glide sideways: the large feature photo, then columns of two stacked tiles
+  const columns: CampusImg[][] = [];
+  for (let i = 0; i < rest.length; i += 2) columns.push(rest.slice(i, i + 2));
+  const H = "h-[22rem] sm:h-[26rem] lg:h-[min(64vh,34rem)] lg:min-h-[26rem]";
   return (
-    <>
+    <AutoScrollRow label="Campus photos" speed={36}>
       {feature && (
-        <div className="hidden h-[min(64vh,34rem)] min-h-[26rem] grid-cols-4 grid-rows-2 gap-4 lg:grid xl:gap-5">
-          <div className="col-span-2 row-span-2">
-            <CampusTile p={feature} aspect="h-full" sizes="(min-width:1320px) 640px, 50vw" />
-          </div>
-          {rest.slice(0, 4).map((p) => (
-            <div key={p.src + p.title} className="min-h-0">
-              <CampusTile p={p} aspect="h-full" sizes="(min-width:1320px) 320px, 25vw" />
+        <div className={`${H} w-[85vw] sm:w-[34rem] lg:w-[44rem]`}>
+          <CampusTile p={feature} aspect="h-full" sizes="(min-width:1024px) 704px, 85vw" />
+        </div>
+      )}
+      {columns.map((col) => (
+        <div key={col[0].src + col[0].title} className={`${H} flex w-[72vw] flex-col gap-4 sm:w-[22rem] lg:w-[25rem] xl:gap-5`}>
+          {col.map((p) => (
+            <div key={p.src + p.title} className="min-h-0 flex-1">
+              <CampusTile p={p} aspect="h-full" sizes="(min-width:1024px) 400px, 72vw" />
             </div>
           ))}
         </div>
-      )}
-      {rest.length > 4 && (
-        <div className="mt-4 hidden grid-cols-3 gap-4 lg:grid xl:mt-5 xl:gap-5">
-          {rest.slice(4).map((p) => (
-            <CampusTile key={p.src + p.title} p={p} aspect="aspect-[4/3]" sizes="(min-width:1320px) 420px, 33vw" />
-          ))}
-        </div>
-      )}
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:hidden">
-        {items.map((p, i) => (
-          <div key={p.src + p.title} className={i === 0 ? "sm:col-span-2" : ""}>
-            <CampusTile p={p} aspect={i === 0 ? "aspect-[16/10]" : "aspect-[16/10] sm:aspect-square"} sizes={i === 0 ? "100vw" : "(min-width:640px) 50vw, 100vw"} />
-          </div>
-        ))}
-      </div>
-    </>
+      ))}
+    </AutoScrollRow>
   );
 }
