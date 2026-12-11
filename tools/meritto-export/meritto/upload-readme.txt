@@ -14,9 +14,12 @@ When assets change, upload the relevant image ZIP, font ZIP or favicon.
 After changes, save the assets step, save Body, reopen Landing Page Preview
 and hard-refresh (Ctrl+Shift+R).
 
-Keep exactly one template CSS entry: meritto.css.
-Keep exactly one template JS entry: main-meritto.js.
-Remove old standalone Bootstrap, jQuery, style.css and main.js entries.
+CRM file placement (client rule):
+- Do not change the placement or order of files already in the CRM.
+  Replace a file in its existing slot; do not move, reorder or delete
+  other entries.
+- Common.js must always stay the LAST JS file. If main-meritto.js is
+  added, place it above Common.js.
 main-meritto.js already includes jQuery -> Bootstrap -> page runtime.
 Preserve required tracking and Meritto platform integration code.
 
