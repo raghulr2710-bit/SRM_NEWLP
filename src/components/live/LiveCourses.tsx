@@ -425,7 +425,7 @@ export function LiveCourses({
                                 </span>
                               )}
                             </div>
-                            <p title={c.title} className={`mt-2 font-display font-medium leading-[1.45] text-ink sm:mt-3 ${compactCards || name.length > 70 ? "text-[0.78125rem] tracking-tight" : name.length > 56 ? "text-[0.8125rem]" : "text-[0.9375rem]"} ${isOpen ? "" : `${name.length > 56 ? "line-clamp-3" : "line-clamp-2"} sm:min-h-[2.75rem]`}`}>
+                            <p title={c.title} className={`mt-2 font-display font-medium leading-[1.45] text-ink sm:mt-3 ${compactCards ? "text-[0.78125rem] tracking-tight lg:text-[0.90625rem] lg:font-semibold" : name.length > 70 ? "text-[0.78125rem] tracking-tight" : name.length > 56 ? "text-[0.8125rem]" : "text-[0.9375rem]"} ${isOpen ? "" : `${name.length > 56 ? "line-clamp-3" : "line-clamp-2"} sm:min-h-[2.75rem]`}`}>
                               {name}
                             </p>
                             <AnimatePresence initial={false}>
