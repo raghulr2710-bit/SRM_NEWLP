@@ -412,7 +412,7 @@ export function LiveCourses({
                                   </span>
                                 )}
                                 {c.lateralEntry && tab !== LATERAL && (
-                                  <span className="rounded-full bg-[var(--hl)]/25 px-2 py-0.5 text-xs font-semibold text-[var(--hl-ink)]">Lateral entry</span>
+                                  <span className="rounded-full bg-[var(--hl)]/25 px-2 py-0.5 text-xs font-semibold text-[var(--hl-ink)]">Regular + Lateral entry</span>
                                 )}
                                 {c.partTime && <span className="rounded-full bg-surface-alt px-2 py-0.5 text-xs font-semibold text-muted">Part time</span>}
                                 {c.isNew && <span className="rounded-full bg-[var(--hl)] px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-brand-ink">New</span>}
