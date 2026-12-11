@@ -722,7 +722,7 @@ export const tiruchirappalli: Institution = {
     },
     {
       q: "Where is the campus and how do I contact the admission office?",
-      a: "SRM Nagar Trichy – Chennai Highways, near Samayapuram, Trichy-621105 Tamil Nadu, India. Call toll-free 18002024565 or email helpdesk@ist.srmtrichy.edu.in.",
+      a: "SRM Nagar Trichy – Chennai Highways, near Samayapuram, Trichy-621105 Tamil Nadu, India. Call toll-free 18002024565 or email helpdesk@srmtrichy.edu.in.",
     },
   ],
 
@@ -730,7 +730,7 @@ export const tiruchirappalli: Institution = {
     address: "SRM Nagar Trichy – Chennai Highways, near Samayapuram, Trichy-621105 Tamil Nadu, India.",
     addressVerified: true,
     phones: [{ label: "Toll Free", display: "1800 202 4565", tel: "18002024565" }],
-    emails: ["helpdesk@ist.srmtrichy.edu.in"],
+    emails: ["helpdesk@srmtrichy.edu.in"],
     whatsapp: null,
     mapQuery: "SRM Institute of Science and Technology Tiruchirappalli Samayapuram",
   },

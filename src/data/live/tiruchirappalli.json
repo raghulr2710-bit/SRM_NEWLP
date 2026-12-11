@@ -342,6 +342,291 @@
     },
     "items": [
       {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Artificial Intelligence",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO).",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Artificial Intelligence and Future Technologies",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO).",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Biomedical Engineering",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PCB)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹1,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Biotechnology",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Biology (PCM/PCB)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,00,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Biotechnology with specialization in Food Technology",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths/Biology (PCM/PCB)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,00,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Food Technology",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths/Biology (PCM/PCB)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,00,000",
+        "isNew": true
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Civil Engineering",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹1,50,000",
+        "isNew": true
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Engineering",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹3,00,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Engineering with specialization in Big Data Analytics",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Engineering with specialization in Block Chain Technology",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Business Systems (TCS)",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Engineering with specialization in Cyber Security",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Engineering (Data Science)",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Engineering with specialization in Medical Engineering",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Computer Science and Engineering with specialization in Internet of Things",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,75,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Electronics and Communication Engineering",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,00,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Electronics and Communication Engineering with specialization in Data Science",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,00,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Electronics Engineering (VLSI Design and Technology)",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,00,000",
+        "isNew": true
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Electrical and Electronics Engineering",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹1,60,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Information Technology",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,25,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Mechanical Engineering",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹1,60,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Mechanical Engineering with specialization in Artificial Intelligence and Machine Learning",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹1,60,000",
+        "isNew": true
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
+        "title": "B.Tech - Software Product Engineering",
+        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "UG",
+        "fees": "₹2,25,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "POSTGRADUATE COURSES",
+        "title": "M.Tech - Computer Science and Engineering",
+        "eligibility": "Eligibility Criteria - Four year Bachelor’s Degree in Engineering/ Mathematics or Statistics (except B.Tech -Biotechnology, Food Technology and its specialisations), (or) MCA (or) M.Sc (CSE / IT) (or) its equivalent with a minimum aggregate of 50%",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "PG",
+        "fees": "₹1,10,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "POSTGRADUATE COURSES",
+        "title": "M.Tech - Artificial Intelligence and Machine Learning",
+        "eligibility": "Eligibility Criteria - Four year Bachelor’s Degree in Engineering/ Mathematics or Statistics (except B.Tech -Biotechnology, Food Technology and its specialisations), (or) MCA (or) M.Sc (CSE / IT) (or) its equivalent with a minimum aggregate of 50%",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "PG",
+        "fees": "₹1,35,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "POSTGRADUATE COURSES",
+        "title": "M.Tech - Embedded Systems and VLSI Design",
+        "eligibility": "Eligibility Criteria - B.E / B.Tech. in EEE / ECE / CSE / IT / ICE / EIE (or) M.Sc. (Electronics / Applied Electronics) (or) M.Sc. (Physics – Specialisation in Electronics) (or) its equivalent degree in the above Disciplines with a minimum aggregate of 50%",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "PG",
+        "fees": "₹1,00,000"
+      },
+      {
+        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+        "section": "POSTGRADUATE COURSES",
+        "title": "M.Tech - Biotechnology",
+        "eligibility": "Eligibility Criteria - B.E./B.Tech. in Chemical Engineering, Biotechnology, Bio-Chemical Engineering, Genetic Engineering, Bioinformatics, Bioprocess Engineering, Food Process Engineering, or B. Pharm. /B.Sc. Agri /M.Sc. in any branch of Life Sciences/Biotechnology (or) any equivalent degree in the above disciplines with a minimum aggregate of 50%.",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "PG",
+        "fees": "₹1,00,000",
+        "isNew": true
+      },
+      {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Commerce (General)",
@@ -762,291 +1047,6 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹50,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Artificial Intelligence",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO).",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Artificial Intelligence and Future Technologies",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO).",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Biomedical Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PCB)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹1,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Biotechnology",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Biology (PCM/PCB)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,00,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Biotechnology with specialization in Food Technology",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths/Biology (PCM/PCB)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,00,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Food Technology",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths/Biology (PCM/PCB)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,00,000",
-        "isNew": true
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Civil Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹1,50,000",
-        "isNew": true
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹3,00,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Engineering with specialization in Big Data Analytics",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Engineering with specialization in Block Chain Technology",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Business Systems (TCS)",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Engineering with specialization in Cyber Security",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Engineering (Data Science)",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Engineering with specialization in Medical Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Computer Science and Engineering with specialization in Internet of Things",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,75,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Electronics and Communication Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,00,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Electronics and Communication Engineering with specialization in Data Science",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,00,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Electronics Engineering (VLSI Design and Technology)",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,00,000",
-        "isNew": true
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Electrical and Electronics Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹1,60,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Information Technology",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,25,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Mechanical Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹1,60,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Mechanical Engineering with specialization in Artificial Intelligence and Machine Learning",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹1,60,000",
-        "isNew": true
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech - Software Product Engineering",
-        "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "UG",
-        "fees": "₹2,25,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "POSTGRADUATE COURSES",
-        "title": "M.Tech - Computer Science and Engineering",
-        "eligibility": "Eligibility Criteria - Four year Bachelor’s Degree in Engineering/ Mathematics or Statistics (except B.Tech -Biotechnology, Food Technology and its specialisations), (or) MCA (or) M.Sc (CSE / IT) (or) its equivalent with a minimum aggregate of 50%",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "PG",
-        "fees": "₹1,10,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "POSTGRADUATE COURSES",
-        "title": "M.Tech - Artificial Intelligence and Machine Learning",
-        "eligibility": "Eligibility Criteria - Four year Bachelor’s Degree in Engineering/ Mathematics or Statistics (except B.Tech -Biotechnology, Food Technology and its specialisations), (or) MCA (or) M.Sc (CSE / IT) (or) its equivalent with a minimum aggregate of 50%",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "PG",
-        "fees": "₹1,35,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "POSTGRADUATE COURSES",
-        "title": "M.Tech - Embedded Systems and VLSI Design",
-        "eligibility": "Eligibility Criteria - B.E / B.Tech. in EEE / ECE / CSE / IT / ICE / EIE (or) M.Sc. (Electronics / Applied Electronics) (or) M.Sc. (Physics – Specialisation in Electronics) (or) its equivalent degree in the above Disciplines with a minimum aggregate of 50%",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "PG",
-        "fees": "₹1,00,000"
-      },
-      {
-        "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-        "section": "POSTGRADUATE COURSES",
-        "title": "M.Tech - Biotechnology",
-        "eligibility": "Eligibility Criteria - B.E./B.Tech. in Chemical Engineering, Biotechnology, Bio-Chemical Engineering, Genetic Engineering, Bioinformatics, Bioprocess Engineering, Food Process Engineering, or B. Pharm. /B.Sc. Agri /M.Sc. in any branch of Life Sciences/Biotechnology (or) any equivalent degree in the above disciplines with a minimum aggregate of 50%.",
-        "lateralEntry": false,
-        "partTime": false,
-        "level": "PG",
-        "fees": "₹1,00,000",
-        "isNew": true
       },
       {
         "faculty": "DIPLOMA COURSES",
@@ -2204,7 +2204,7 @@
       },
       {
         "q": "Where is the campus and how do I contact the admission office?",
-        "a": "SRM Nagar Trichy – Chennai Highways, near Samayapuram, Trichy-621105 Tamil Nadu, India. Call toll-free 18002024565 or email helpdesk@ist.srmtrichy.edu.in."
+        "a": "SRM Nagar Trichy – Chennai Highways, near Samayapuram, Trichy-621105 Tamil Nadu, India. Call toll-free 18002024565 or email helpdesk@srmtrichy.edu.in."
       }
     ]
   },
@@ -2217,7 +2217,7 @@
       }
     ],
     "emails": [
-      "helpdesk@ist.srmtrichy.edu.in"
+      "helpdesk@srmtrichy.edu.in"
     ],
     "footer": "© 2026 SRM Institute of Science and Technology."
   },

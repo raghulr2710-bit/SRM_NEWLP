@@ -87,7 +87,7 @@
       },
       {
         "body": "Anna University",
-        "title": "Autonomous since 2019",
+        "title": "",
         "text": "Granted autonomous status by the University Grants Commission (UGC) in 2025; affiliated to Anna University.",
         "badge": {
           "src": "/assets/trp/accreditation/anna-university.png",
@@ -115,48 +115,6 @@
     {
       "value": "35LPA",
       "label": "MAXIMUM PACKAGE"
-    }
-  ],
-  "facts": [
-    {
-      "value": "129",
-      "label": "Patents Filed",
-      "icon": "Lightbulb"
-    },
-    {
-      "value": "128",
-      "label": "Patents Published",
-      "icon": "Lightbulb"
-    },
-    {
-      "value": "5",
-      "label": "Designs Filed",
-      "icon": "Lightbulb"
-    },
-    {
-      "value": "2",
-      "label": "Designs Registered",
-      "icon": "Award"
-    },
-    {
-      "value": "40+",
-      "label": "Industry Partnerships",
-      "icon": "Handshake"
-    },
-    {
-      "value": "10+",
-      "label": "Global Academic Collaborations",
-      "icon": "Globe2"
-    },
-    {
-      "value": "150+",
-      "label": "Major Recruiters",
-      "icon": "Building2"
-    },
-    {
-      "value": "Autonomous",
-      "label": "Institution Affiliated to Anna University",
-      "icon": "Award"
     }
   ],
   "programmes": {
@@ -372,10 +330,10 @@
       {
         "title": "Student Clubs",
         "image": {
-          "src": "/assets/trp/campus/students-campus-steps.webp",
-          "alt": "Students sitting on campus steps looking at a tablet together",
-          "width": 622,
-          "height": 473
+          "src": "/assets/trp/events/student-club-cife-racing-air2.webp",
+          "alt": "CIFE Racing student club AIR-2 electric go-kart with a helmeted driver, SRM TRP Engineering College",
+          "width": 1200,
+          "height": 1501
         }
       },
       {
@@ -706,19 +664,26 @@
         "tag": "Campus"
       },
       {
+        "src": "/assets/trp/events/international-internship-parliament-malaysia.webp",
+        "alt": "International internship students in formal wear at Parliament of Malaysia",
+        "width": 1024,
+        "height": 768,
+        "title": "International Internship – Malaysia"
+      },
+      {
+        "src": "/assets/trp/events/student-club-cife-racing-air2.webp",
+        "alt": "CIFE Racing student club AIR-2 electric go-kart with a helmeted driver, SRM TRP Engineering College",
+        "width": 1200,
+        "height": 1501,
+        "title": "Student Clubs"
+      },
+      {
         "src": "/assets/trp/infrastructure/research-lab-bioreactor.webp",
         "alt": "Two students in lab coats taking notes beside a bioreactor and freeze dryer in a research lab",
         "width": 1113,
         "height": 827,
         "title": "Fully Equipped Research labs",
         "tag": "Labs"
-      },
-      {
-        "src": "/assets/trp/campus/students-campus-steps.webp",
-        "alt": "Students sitting on campus steps looking at a tablet together",
-        "width": 622,
-        "height": 473,
-        "title": "Student Clubs"
       },
       {
         "src": "/assets/trp/events/tn-impact-hackathon-special-prize.webp",
@@ -728,25 +693,18 @@
         "title": "Support for Innovation & Start-Ups"
       },
       {
-        "src": "/assets/trp/events/international-internship-malaysia.webp",
-        "alt": "Students holding the India–Malaysia International Internship Program banner in Putrajaya",
-        "width": 1600,
-        "height": 1200,
-        "title": "International Internship"
-      },
-      {
-        "src": "/assets/trp/events/international-internship-parliament-malaysia.webp",
-        "alt": "International internship students in formal wear at Parliament of Malaysia",
-        "width": 1024,
-        "height": 768,
-        "title": "International Internship – Malaysia"
-      },
-      {
         "src": "/assets/trp/infrastructure/research-lab-robotics-hd.webp",
         "alt": "Students working with robotics equipment in a research lab",
         "width": 1600,
         "height": 1200,
         "title": "Robotics Research Lab"
+      },
+      {
+        "src": "/assets/trp/events/international-internship-malaysia.webp",
+        "alt": "Students holding the India–Malaysia International Internship Program banner in Putrajaya",
+        "width": 1600,
+        "height": 1200,
+        "title": "International Internship"
       },
       {
         "src": "/assets/trp/events/vibrant-campus-life-cultural-night.jpg",
@@ -1272,22 +1230,22 @@
     "heading": "Research & Innovation",
     "stats": [
       {
-        "value": "354",
+        "value": "354+",
         "label": "Research publications",
         "icon": "BookOpen"
       },
       {
-        "value": "265",
+        "value": "265+",
         "label": "Q1 & Q2 publications",
         "icon": "Award"
       },
       {
-        "value": "2,595",
+        "value": "2,595+",
         "label": "Citations",
         "icon": "GraduationCap"
       },
       {
-        "value": "43",
+        "value": "43+",
         "label": "Institutional h-index",
         "icon": "Trophy"
       },
@@ -1315,8 +1273,8 @@
         "label": "HORIZON-XT Teams"
       },
       {
-        "value": "2025",
-        "label": "Green Gown Award"
+        "value": "10+",
+        "label": "Global Academic Collaboration"
       }
     ],
     "itemsHeading": "Milestones that make us proud",
