@@ -438,7 +438,7 @@ export function LiveCourses({
                               {isOpen && (
                                 <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
                                   {(c.duration || c.fees) && (
-                                    <dl className={`mt-3 grid gap-2.5 ${c.feesForeign ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-3"}`}>
+                                    <dl className={`mt-3 grid gap-2.5 ${c.feesForeign ? (c.duration ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-3") : "sm:grid-cols-3"}`}>
                                       {[
                                         { t: "Degree Level", v: c.levelLabel ?? LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
                                         { t: "Duration", v: c.duration, Icon: Clock },

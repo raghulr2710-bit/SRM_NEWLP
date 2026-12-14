@@ -349,7 +349,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Engineer",
+            "Data Analyst",
+            "Computer Vision Engineer"
+          ],
+          "careers": [
+            "IT and software companies",
+            "AI product and analytics firms",
+            "Automation, finance and healthcare technology"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Artificial Intelligence",
+            "Data Science",
+            "Machine Learning",
+            "Computer Science"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -359,7 +380,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 3,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "AI Engineer",
+            "Robotics and Automation Engineer",
+            "Applied AI Researcher",
+            "Emerging Technology Consultant"
+          ],
+          "careers": [
+            "AI and deep-tech companies",
+            "Robotics, automation and smart manufacturing",
+            "Research labs and technology start-ups"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Artificial Intelligence",
+            "Robotics",
+            "Quantum Computing",
+            "MBA in Technology Management"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -369,7 +411,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,75,000"
+        "fees": "₹1,75,000",
+        "feesForeign": "USD 2,375",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Biomedical Engineer",
+            "Clinical Engineer",
+            "Medical Device Design Engineer",
+            "Service and Application Engineer"
+          ],
+          "careers": [
+            "Hospitals and medical device industries",
+            "Diagnostic and imaging centres",
+            "Healthcare technology and research organisations"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Biomedical Engineering",
+            "Medical Electronics",
+            "Medical Imaging",
+            "Bioinformatics"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -379,7 +442,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,00,000"
+        "fees": "₹2,00,000",
+        "feesForeign": "USD 2,500",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Biotechnologist",
+            "Research Associate",
+            "Bioprocess Engineer",
+            "Quality Control Analyst"
+          ],
+          "careers": [
+            "Biotechnology and pharmaceutical companies",
+            "Food, agriculture and environmental industries",
+            "Research laboratories and healthcare"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Biotechnology",
+            "M.Sc. in Biotechnology or related fields",
+            "Bioinformatics",
+            "Ph.D. and research programmes"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -389,7 +473,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,00,000"
+        "fees": "₹2,00,000",
+        "feesForeign": "USD 2,500",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Food Biotechnologist",
+            "Quality Assurance Executive",
+            "Food Process Engineer",
+            "Research Associate"
+          ],
+          "careers": [
+            "Food and beverage processing",
+            "Nutraceutical and dairy industries",
+            "Food safety and quality testing labs"
+          ],
+          "higherStudies": [
+            "M.Tech in Food Technology",
+            "M.Tech in Biotechnology",
+            "Food Safety and Quality Management",
+            "Ph.D in Food Biotechnology"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -400,7 +505,28 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹2,00,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 2,500",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Food Technologist",
+            "Food Process Engineer",
+            "Quality Control Officer",
+            "Product Development Executive"
+          ],
+          "careers": [
+            "Food processing and packaging industries",
+            "Food safety and regulatory bodies",
+            "Beverage, dairy and bakery companies"
+          ],
+          "higherStudies": [
+            "M.Tech in Food Technology",
+            "Food Process Engineering",
+            "Food Safety and Quality Management",
+            "MBA in Agri-Business"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -411,7 +537,28 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹1,50,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 2,250",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Civil Engineer",
+            "Site Engineer",
+            "Structural Design Engineer",
+            "Project Engineer"
+          ],
+          "careers": [
+            "Construction and infrastructure firms",
+            "Consultancy and project management",
+            "Government and urban development sectors"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Structural Engineering",
+            "Construction Engineering and Management",
+            "Geotechnical Engineering",
+            "Transportation Engineering"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -421,7 +568,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Software Developer",
+            "Systems Engineer",
+            "Application Developer",
+            "IT Consultant"
+          ],
+          "careers": [
+            "Software and IT services",
+            "Product development and technology companies",
+            "Fintech, startups and digital enterprises"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science and Engineering",
+            "Data Science",
+            "Cyber Security",
+            "AI and Machine Learning"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -431,7 +599,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹3,00,000"
+        "fees": "₹3,00,000",
+        "feesForeign": "USD 3,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Engineer",
+            "Data Scientist",
+            "Software Developer"
+          ],
+          "careers": [
+            "AI and software product companies",
+            "Analytics and automation",
+            "Healthcare, finance and technology sectors"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in AI and Machine Learning",
+            "Data Science",
+            "Computer Science",
+            "Robotics"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -441,7 +630,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Big Data Engineer",
+            "Data Analyst",
+            "Data Engineer",
+            "Business Intelligence Developer"
+          ],
+          "careers": [
+            "IT and analytics companies",
+            "Banking, retail and telecom",
+            "Data-driven product and consulting firms"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Data Science",
+            "Big Data Analytics",
+            "Computer Science",
+            "Business Analytics"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -451,7 +661,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Blockchain Developer",
+            "Smart Contract Engineer",
+            "Cryptography Analyst",
+            "Distributed Systems Engineer"
+          ],
+          "careers": [
+            "Fintech and banking technology",
+            "IT services and product companies",
+            "Supply chain and digital identity platforms"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science",
+            "Blockchain Technology",
+            "Cyber Security",
+            "Distributed Computing"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -461,7 +692,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Business Systems Analyst",
+            "Software Developer",
+            "IT Consultant",
+            "Digital Transformation Associate"
+          ],
+          "careers": [
+            "IT and consulting companies",
+            "Enterprise technology and business systems",
+            "Digital services and product organisations"
+          ],
+          "higherStudies": [
+            "MBA in Business Analytics",
+            "M.Tech / MS in Computer Science",
+            "Information Systems",
+            "Technology Management"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -471,7 +723,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Cybersecurity Analyst",
+            "Security Engineer",
+            "SOC Analyst",
+            "Penetration Testing Associate"
+          ],
+          "careers": [
+            "IT security and consulting companies",
+            "Banks and financial institutions",
+            "Government, telecom and enterprise security"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Cyber Security",
+            "Information Security",
+            "Computer Science",
+            "Digital Forensics"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -481,7 +754,29 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Data Scientist",
+            "Data Analyst",
+            "Data Engineer",
+            "Big Data Engineer",
+            "AI Engineer"
+          ],
+          "careers": [
+            "Software and IT services",
+            "Product development and technology companies",
+            "Fintech, startups and digital enterprises"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science and Engineering",
+            "Data Science",
+            "Cyber Security",
+            "AI and Machine Learning"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -491,7 +786,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Medical Software Engineer",
+            "Health Informatics Engineer",
+            "Medical Imaging Analyst",
+            "Healthcare AI Developer"
+          ],
+          "careers": [
+            "Healthcare technology and medical device companies",
+            "Hospital IT and health informatics",
+            "Health-tech start-ups"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Biomedical Engineering",
+            "Health Informatics",
+            "Medical Imaging",
+            "Artificial Intelligence in Healthcare"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -501,7 +817,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,75,000"
+        "fees": "₹2,75,000",
+        "feesForeign": "USD 2,875",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "IoT Developer",
+            "Embedded Systems Engineer",
+            "IoT Solutions Engineer",
+            "Automation Engineer"
+          ],
+          "careers": [
+            "Smart manufacturing and automation",
+            "IoT product companies",
+            "Smart infrastructure and connected healthcare"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in IoT",
+            "Embedded Systems",
+            "Computer Science",
+            "Robotics and Automation"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -511,7 +848,31 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,00,000"
+        "fees": "₹2,00,000",
+        "feesForeign": "USD 2,500",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Electronics Engineer",
+            "Communication Engineer",
+            "Embedded Systems Engineer",
+            "Design Engineer",
+            "VLSI Engineer"
+          ],
+          "careers": [
+            "Electronics and semiconductor industries",
+            "Telecom and networking",
+            "Embedded and hardware product companies"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in ECE",
+            "VLSI Design",
+            "Communication Systems",
+            "Embedded Systems",
+            "Electronics",
+            "Signal processing"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -521,7 +882,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,00,000"
+        "fees": "₹2,00,000",
+        "feesForeign": "USD 2,500",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Data Analyst",
+            "Data Scientist",
+            "Signal Processing Engineer",
+            "Data-driven Systems Engineer"
+          ],
+          "careers": [
+            "Electronics and telecom industries",
+            "Analytics and technology companies",
+            "IoT, signal processing and smart systems"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Data Science",
+            "Signal Processing",
+            "AI and Machine Learning",
+            "ECE"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -532,7 +914,28 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹2,00,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 2,500",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "VLSI Design Engineer",
+            "Physical Design Engineer",
+            "Verification Engineer",
+            "Embedded Systems Engineer"
+          ],
+          "careers": [
+            "Semiconductor and chip design companies",
+            "Electronics manufacturing",
+            "Embedded and consumer electronics"
+          ],
+          "higherStudies": [
+            "M.Tech in VLSI Design",
+            "Embedded Systems",
+            "Microelectronics",
+            "MS in Electrical and Computer Engineering"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -542,7 +945,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,60,000"
+        "fees": "₹1,60,000",
+        "feesForeign": "USD 2,300",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Electrical Engineer",
+            "Power Systems Engineer",
+            "Control Systems Engineer",
+            "Electrical Design Engineer"
+          ],
+          "careers": [
+            "Power and energy industries",
+            "Electrical equipment and manufacturing",
+            "Renewable energy and infrastructure"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Electrical Engineering",
+            "Power Systems",
+            "Power Electronics",
+            "Renewable Energy"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -552,7 +976,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,25,000"
+        "fees": "₹2,25,000",
+        "feesForeign": "USD 2,625",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "IT Engineer",
+            "Software Developer",
+            "Systems Analyst",
+            "Network Engineer"
+          ],
+          "careers": [
+            "IT and software services",
+            "Enterprise technology",
+            "Digital solutions and infrastructure"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Information Technology",
+            "Computer Science",
+            "Cyber Security",
+            "Data Science"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -562,7 +1007,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,60,000"
+        "fees": "₹1,60,000",
+        "feesForeign": "USD 2,300",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Mechanical Design Engineer",
+            "Production Engineer",
+            "Quality Engineer",
+            "Maintenance Engineer"
+          ],
+          "careers": [
+            "Automotive and manufacturing industries",
+            "Energy and industrial equipment",
+            "Product design and engineering services"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Mechanical Engineering",
+            "Manufacturing Engineering",
+            "Thermal Engineering",
+            "Robotics and Automation"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -573,7 +1039,28 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹1,60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 2,300",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Smart Manufacturing Engineer",
+            "Automation Engineer",
+            "AI Applications Engineer",
+            "Predictive Maintenance Engineer"
+          ],
+          "careers": [
+            "Manufacturing and automotive industries",
+            "Robotics and industrial automation",
+            "Product design and smart factories"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Mechanical Engineering",
+            "Robotics and Automation",
+            "AI and Machine Learning",
+            "Industrial Engineering"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -583,7 +1070,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,25,000"
+        "fees": "₹2,25,000",
+        "feesForeign": "USD 2,625",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Software Product Engineer",
+            "Full Stack Developer",
+            "Product Manager",
+            "DevOps Engineer"
+          ],
+          "careers": [
+            "Software product companies",
+            "SaaS and cloud platforms",
+            "Technology start-ups"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Software Engineering",
+            "Computer Science",
+            "Cloud Computing",
+            "MBA in Product Management"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -593,7 +1101,26 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,800",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Software Architect",
+            "Research Engineer",
+            "Systems Developer",
+            "Technical Specialist"
+          ],
+          "careers": [
+            "Software and technology companies",
+            "Research and innovation centres",
+            "Enterprise systems and product development"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Specialised research in computing and technology"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -603,7 +1130,26 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 1,925",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "AI Research Engineer",
+            "Machine Learning Specialist",
+            "AI Solutions Architect",
+            "Data Scientist"
+          ],
+          "careers": [
+            "AI product companies",
+            "Research labs and technology firms",
+            "Automation and analytics sectors"
+          ],
+          "higherStudies": [
+            "Ph.D. in AI or Machine Learning",
+            "Research in intelligent systems and computational applications"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -613,7 +1159,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 1,750",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Embedded Systems Engineer",
+            "VLSI Design Engineer",
+            "Firmware Engineer",
+            "Hardware Verification Engineer"
+          ],
+          "careers": [
+            "Semiconductor and chip design companies",
+            "Automotive and consumer electronics",
+            "IoT and embedded product companies"
+          ],
+          "higherStudies": [
+            "Ph.D in VLSI / Embedded Systems",
+            "Research in Microelectronics",
+            "Advanced certifications in chip design"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -624,7 +1190,27 @@
         "partTime": false,
         "level": "PG",
         "fees": "₹1,00,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,800",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Biotechnologist",
+            "Research Scientist",
+            "Bioprocess Engineer",
+            "Quality Control Analyst"
+          ],
+          "careers": [
+            "Biopharmaceutical and vaccine industries",
+            "Research and development labs",
+            "Food, agriculture and environmental biotech"
+          ],
+          "higherStudies": [
+            "Ph.D in Biotechnology",
+            "Post-doctoral research",
+            "Regulatory Affairs and Clinical Research"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -634,7 +1220,25 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Accountancy",
+            "Finance",
+            "Marketing",
+            "Business Management",
+            "Entrepreneurship",
+            "Banking and Finance"
+          ],
+          "higherStudies": [
+            "Master's in Commerce (M.Com.)",
+            "Master's in Business Administration (MBA)",
+            "Professional Certifications"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -644,7 +1248,25 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "IT Manager",
+            "Systems Analyst",
+            "Project Manager",
+            "Business Intelligence Analyst",
+            "Database Administrator",
+            "E-Commerce Specialist"
+          ],
+          "higherStudies": [
+            "Master's in Information Systems Management",
+            "Master's in Business Administration (MBA) with IT focus",
+            "Professional Certifications"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -654,7 +1276,25 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Accounting",
+            "Financial Analysis",
+            "Taxation",
+            "Auditing",
+            "Banking and Finance",
+            "Investment Management"
+          ],
+          "higherStudies": [
+            "Master's in Commerce (M.Com.) with a focus on Accounting and Finance",
+            "Master's in Business Administration (MBA) with Finance specialization",
+            "Professional Certifications"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -664,7 +1304,26 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Logistics Executive",
+            "Supply Chain Analyst",
+            "Warehouse Operations Executive",
+            "Transportation Coordinator",
+            "Inventory Control Executive",
+            "Shipping and Freight Forwarding Executive"
+          ],
+          "higherStudies": [
+            "Master's in Logistics and Supply Chain Management",
+            "MBA in Logistics and Supply Chain Management",
+            "Master's in International Business",
+            "Master's in Shipping and Port Management"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -675,7 +1334,30 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Business Analyst",
+            "Operations Analyst",
+            "E-commerce or Customer Insights Analyst",
+            "Data Analyst",
+            "Market Research Analyst"
+          ],
+          "higherStudies": [
+            "MBA (Master of Business Administration)",
+            "M.Com (Master of Commerce)",
+            "M.Sc. (Finance / Accounting / Business Analytics)",
+            "CA (Chartered Accountant)",
+            "CMA (Cost and Management Accountant)",
+            "CFA (Chartered Financial Analyst)",
+            "ACCA (Association of Chartered Certified Accountants)",
+            "CPA (Certified Public Accountant)",
+            "PGDM (Post Graduate Diploma in Management)"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -686,7 +1368,28 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Financial Analyst",
+            "Corporate Financial Manager",
+            "International Auditor",
+            "Investment Analyst",
+            "Global Tax Consultant",
+            "Treasury Analyst",
+            "Financial Controller (International)",
+            "Risk Management Specialist"
+          ],
+          "higherStudies": [
+            "Master's in International Finance",
+            "Master's in Global Accounting",
+            "MBA in Finance",
+            "Chartered Financial Analyst (CFA) Certification"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -697,7 +1400,26 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Banking and Financial Services",
+            "Insurance",
+            "Investment Banking",
+            "Risk Management",
+            "Wealth Management",
+            "Financial Analysis"
+          ],
+          "higherStudies": [
+            "Master's in Banking and Finance",
+            "Master's in Financial Services",
+            "Chartered Financial Analyst (CFA) Program",
+            "Insurance and Risk Management Courses"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -708,7 +1430,25 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Development",
+            "Web Development",
+            "Database Administration",
+            "IT Consulting",
+            "Systems Analysis",
+            "E-Commerce Management"
+          ],
+          "higherStudies": [
+            "Master's in Computer Applications (M.C.A.)",
+            "Master's in Information Technology",
+            "Professional Certifications (e.g., Oracle Certified Professional, Microsoft Certified Professional)"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -719,7 +1459,32 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Journalism",
+            "Content Writing and Blogging",
+            "Creative Writing",
+            "Teaching and Academia",
+            "Copywriting",
+            "Technical Writing",
+            "Digital Marketing",
+            "Publishing"
+          ],
+          "higherStudies": [
+            "Master's in Journalism or Mass Communication",
+            "Master's in Digital Marketing or Technical Writing",
+            "Master's in English Literature or Creative Writing",
+            "Master's in Business Administration (MBA) with a Focus on Marketing or Communication",
+            "Master's in Education (M.Ed.)",
+            "Master's in Digital Humanities",
+            "Master's in Public Relations",
+            "Master's in Library and Information Science"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -730,7 +1495,27 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "News Reporting and Writing Broadcast Journalism",
+            "Digital Media and Online Journalism",
+            "Editorial Roles",
+            "Public Relations (PR)",
+            "Multimedia Production",
+            "Photojournalism",
+            "Social Media Management"
+          ],
+          "higherStudies": [
+            "Master's in Journalism or Mass Communication",
+            "Master's in Public Relations",
+            "Master's in Digital Media",
+            "Master's in Communication Studies"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -740,7 +1525,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "feesForeign": "USD 1,650",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "Big Data Engineer",
+            "Business Intelligence Analyst",
+            "Data Scientist",
+            "Database Administrator",
+            "Data Engineer",
+            "IoT Data Analyst"
+          ],
+          "higherStudies": [
+            "Master's in Data Science",
+            "Master's in Machine Learning",
+            "Master's in Big Data Analytics"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -751,7 +1556,29 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Developer",
+            "Web Developer",
+            "System Analyst",
+            "Database Administrator",
+            "Network Administrator",
+            "IT Consultant",
+            "Mobile App Developer",
+            "Quality Assurance Analyst"
+          ],
+          "higherStudies": [
+            "Master's in Computer Applications (M.C.A.)",
+            "Master's in Information Technology (M.I.T.)",
+            "Master's in Business Administration (M.B.A.) in Information Systems",
+            "Master's in Data Science",
+            "Master's in Computer Science"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -761,7 +1588,25 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Developer",
+            "Systems Analyst",
+            "Database Administrator",
+            "Network Engineer",
+            "Cybersecurity Analyst",
+            "Data Scientist"
+          ],
+          "higherStudies": [
+            "Master's in Computer Science",
+            "Master's in Information Technology",
+            "Master's in Artificial Intelligence"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -772,7 +1617,26 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Cybersecurity Analyst",
+            "Network Security Engineer",
+            "Incident Responder",
+            "Security Consultant",
+            "Ethical Hacker",
+            "Security Software Developer"
+          ],
+          "higherStudies": [
+            "Master's in Cybersecurity",
+            "Master's in Information Security",
+            "Certified Information Systems Security Professional (CISSP) Certification",
+            "Certified Ethical Hacker (CEH) Certification"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -783,7 +1647,30 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "AI/ML Engineer",
+            "Research Scientist in AI",
+            "Computer Vision Engineer",
+            "NLP Specialist",
+            "AI Consultant",
+            "Data Scientist with AI Focus"
+          ],
+          "higherStudies": [
+            "M.Sc. Artificial Intelligence",
+            "M.Sc Data Science and Analytics",
+            "M.Sc Robotics and Automation",
+            "M.Sc Natural Language Processing (NLP)",
+            "M.Sc. Computational Finance",
+            "M.Sc. Bioinformatics",
+            "M.Sc. Game Design/Virtual Reality",
+            "M.Sc. Cybersecurity with AI"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -794,7 +1681,29 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹1,00,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,800",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Agentic AI Developer",
+            "Artificial Intelligence Engineer",
+            "Machine Learning Engineer",
+            "Generative AI Developer",
+            "AI Application Developer",
+            "Python Developer",
+            "Data Analyst",
+            "Data Scientist"
+          ],
+          "higherStudies": [
+            "Master's in Artificial Intelligence",
+            "Master's in Agentic AI and Autonomous Systems",
+            "Master's in Machine Learning",
+            "Master's in Data Science",
+            "Master's in Computer Science"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -805,7 +1714,26 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Graphic Designer",
+            "Visual Communication Specialist",
+            "Multimedia Artist",
+            "Art Director",
+            "Web Designer",
+            "Branding and Advertising Specialist"
+          ],
+          "higherStudies": [
+            "Master's in Visual Communication",
+            "Master's in Graphic Design",
+            "Master's in Multimedia Arts",
+            "Postgraduate Diploma in Advertising"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -816,7 +1744,32 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "AI Content Creator",
+            "Graphic Designer",
+            "UI/UX Designer",
+            "Generative AI Media Specialist",
+            "Multimedia Designer",
+            "Animation and VFX Artist",
+            "Motion Graphics Designer",
+            "Film and Video Editor",
+            "Digital Media Strategist"
+          ],
+          "higherStudies": [
+            "Master's in Visual Communication",
+            "Master's in Artificial Intelligence",
+            "Master's in Multimedia and Animation",
+            "Master's in Digital Media and Communication",
+            "Master's in Film and Television Production",
+            "Master's in Graphic and Communication Design",
+            "Master's in User Experience (UX) and Interaction Design"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -827,7 +1780,25 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Psychologist",
+            "Counseling Psychologist",
+            "Human Resources Specialist",
+            "Clinical Research Assistant",
+            "Mental Health Advocate",
+            "School Counselor"
+          ],
+          "higherStudies": [
+            "Master's in Psychology",
+            "Master's in Clinical Psychology",
+            "Postgraduate Diploma in Counseling"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -838,7 +1809,31 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹60,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "AI Animation Specialist",
+            "2D Animation Artist",
+            "3D Animation Artist",
+            "Character Designer",
+            "3D Modelling Artist",
+            "Visual Effects (VFX) Artist",
+            "Motion Graphics Designer",
+            "Game Designer"
+          ],
+          "higherStudies": [
+            "Master's in Animation and Visual Effects",
+            "Master's in Artificial Intelligence",
+            "Master's in 3D Animation and Computer Graphics",
+            "Master's in Game Design and Development",
+            "Master's in Multimedia Technology",
+            "Master's in Digital Media Production",
+            "Master's in Visual Communication"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -848,7 +1843,26 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹65,000"
+        "fees": "₹65,000",
+        "feesForeign": "USD 1,475",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Hotel Manager",
+            "Front Office Executive",
+            "Food and Beverage (F&B) Manager",
+            "Event Coordinator",
+            "Catering Manager"
+          ],
+          "higherStudies": [
+            "Master's in Hotel Management (MHM)",
+            "MBA in Hospitality Management",
+            "Master's in Tourism and Travel Management (MTTM)",
+            "Postgraduate Diploma in Culinary Arts",
+            "Postgraduate Diploma in Accommodation Operations"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -859,7 +1873,29 @@
         "partTime": false,
         "level": "UG",
         "fees": "₹1,00,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,800",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "FinTech Analyst",
+            "Financial Analyst",
+            "Digital Banking Executive",
+            "Investment Analyst",
+            "Banking Operations Executive",
+            "Financial Data Analyst",
+            "Payment Operations Executive"
+          ],
+          "higherStudies": [
+            "Master's in Financial Technology (FinTech)",
+            "MBA in Finance",
+            "MBA in Financial Technology",
+            "Master's in Financial Analytics",
+            "Master's in Banking and Financial Services",
+            "Master's in Business Analytics"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -870,7 +1906,25 @@
         "partTime": false,
         "level": "PG",
         "fees": "₹70,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Developer",
+            "Data Analyst",
+            "System Administrator",
+            "Cloud Engineer",
+            "Network Engineer",
+            "Cyber Security Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Professional Certifications",
+            "Master of Business Administration (MBA)"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -881,7 +1935,25 @@
         "partTime": false,
         "level": "PG",
         "fees": "₹70,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Developer",
+            "Data Analyst",
+            "System Administrator",
+            "Cloud Engineer",
+            "Network Engineer",
+            "Cyber Security Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Professional Certifications",
+            "Master of Business Administration (MBA)"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -892,7 +1964,25 @@
         "partTime": false,
         "level": "PG",
         "fees": "₹70,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Full Stack Developer",
+            "Web and Mobile Application Developer",
+            "Software Engineer",
+            "Cloud and DevOps Engineer",
+            "UI / API Developer",
+            "IT services and product companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Computer Science",
+            "Cloud Computing and DevOps certifications",
+            "Research in Software Engineering"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -903,7 +1993,25 @@
         "partTime": false,
         "level": "PG",
         "fees": "₹70,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Engineer/Developer",
+            "Systems Analyst",
+            "Data Scientist",
+            "IT Consultant",
+            "Network Architect",
+            "Research Scientist in Computer Science"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Specialized Master's Programs",
+            "MBA in Information Technology Management"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -913,7 +2021,25 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹70,000"
+        "fees": "₹70,000",
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Data Scientist",
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "Business Intelligence Analyst",
+            "Data Engineer",
+            "Statistician"
+          ],
+          "higherStudies": [
+            "Ph.D. in Data Science or Related Field",
+            "Specialized Master's Programs",
+            "Research Internships"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -924,7 +2050,25 @@
         "partTime": false,
         "level": "PG",
         "fees": "₹70,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Financial Analyst",
+            "Chartered Accountant",
+            "Financial Manager",
+            "Tax Consultant",
+            "Auditor",
+            "Investment Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Commerce",
+            "Professional Certifications",
+            "Master of Business Administration (MBA)"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -935,7 +2079,27 @@
         "partTime": false,
         "level": "PG",
         "fees": "₹70,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Financial Analyst",
+            "Chartered Accountant",
+            "Financial Manager",
+            "Tax Consultant",
+            "Auditor",
+            "Investment Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Accounting or Finance",
+            "Chartered Financial Analyst (CFA) Certification",
+            "Master of Business Administration (MBA) in Finance",
+            "Certification in Risk Management Assurance (CRMA)",
+            "Diploma in International Financial Reporting (DipIFR)"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -945,7 +2109,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 2,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Developer/Engineer",
+            "Systems Analyst",
+            "Database Administrator",
+            "IT Consultant",
+            "Network Administrator",
+            "Project Manager"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science or Related Field",
+            "Specialized Master's Programs",
+            "Professional Certifications",
+            "MBA in Information Technology Management",
+            "Postgraduate Diploma Programs",
+            "Networking and Conferences"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -955,7 +2140,24 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 2,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "AI/ML Engineer",
+            "Research Scientist in AI",
+            "Computer Vision Engineer",
+            "NLP Specialist",
+            "AI Consultant",
+            "Data Scientist with AI Focus"
+          ],
+          "higherStudies": [
+            "Master's in Artificial Intelligence",
+            "Ph.D. in Artificial Intelligence or Generative Systems"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -965,7 +2167,24 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹50,000"
+        "fees": "₹50,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Accounting",
+            "Financial Analysis",
+            "Taxation",
+            "Auditing",
+            "Banking and Finance",
+            "Investment Management"
+          ],
+          "higherStudies": [
+            "Master's in Commerce (M.Com.) with a focus on Accounting and Finance",
+            "Master's in Business Administration (MBA) with Finance specialization",
+            "Professional Certifications"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -975,7 +2194,24 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹50,000"
+        "fees": "₹50,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Developer",
+            "Systems Analyst",
+            "Database Administrator",
+            "Network Engineer",
+            "Cybersecurity Analyst",
+            "Data Scientist"
+          ],
+          "higherStudies": [
+            "Master's in Computer Science",
+            "Master's in Information Technology",
+            "Master's in Artificial Intelligence"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -985,7 +2221,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹80,000"
+        "fees": "₹80,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Agentic AI Developer",
+            "Artificial Intelligence Engineer",
+            "Machine Learning Engineer",
+            "Generative AI Developer",
+            "AI Application Developer",
+            "Python Developer",
+            "Data Analyst",
+            "Data Scientist"
+          ],
+          "higherStudies": [
+            "Master's in Artificial Intelligence",
+            "Master's in Agentic AI and Autonomous Systems",
+            "Master's in Machine Learning",
+            "Master's in Data Science",
+            "Master's in Computer Science"
+          ]
+        }
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -995,7 +2252,24 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹70,000"
+        "fees": "₹70,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Software Developer",
+            "Data Analyst",
+            "System Administrator",
+            "Cloud Engineer",
+            "Network Engineer",
+            "Cyber Security Analyst"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Professional Certifications",
+            "Master of Business Administration (MBA)"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -1005,7 +2279,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "feesForeign": "USD 1,600",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Data Scientist.",
+            "Digital Marketer.",
+            "Product Manager.",
+            "Business Administration Researcher.",
+            "Human Resource Manager.",
+            "Business Development Manager.",
+            "Business Consultant"
+          ],
+          "higherStudies": [
+            "Master of Business Administration (MBA) with Specialization Options (e.g., Finance, Marketing, Human Resource Management)",
+            "Master of Science (M.Sc.) in Business Analytics",
+            "Master of Philosophy (M.Phil.) in Business Administration",
+            "Doctor of Philosophy (Ph.D.) in Business Management"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -1015,7 +2309,22 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 2,175",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "General management roles, consulting, strategy roles, leadership positions in finance, operations, HR, and marketing in top companies, including multinational corporations (MNCs) and consulting firms."
+          ],
+          "higherStudies": [
+            "Ph.D. in Business Administration.",
+            "Doctorate in Management (DBA)",
+            "specialized certifications like CFA",
+            "Six Sigma",
+            "Project Management Professional (PMP)."
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -1025,7 +2334,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 2,175",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Hospital Administrator",
+            "Healthcare Operations Manager",
+            "Health Insurance Manager",
+            "Quality and Accreditation Manager"
+          ],
+          "careers": [
+            "Hospitals and healthcare networks",
+            "Health insurance and TPA companies",
+            "Pharma and health-tech companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Healthcare Management",
+            "Public Health",
+            "Health Economics and Policy"
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -1036,7 +2365,19 @@
         "partTime": false,
         "level": "PG",
         "fees": "₹1,35,000",
-        "isNew": true
+        "isNew": true,
+        "feesForeign": "USD 2,175",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Business analyst, data analyst, data scientist, roles in consulting, e-commerce, finance, healthcare, marketing firms, and IT companies."
+          ],
+          "higherStudies": [
+            "Ph.D. in Business Analytics",
+            "Data Science, specialized certifications (e.g., SAS, Tableau, SQL, Google Analytics)."
+          ]
+        }
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -1046,7 +2387,26 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹50,000"
+        "fees": "₹50,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [],
+          "careers": [
+            "Data Scientist.",
+            "Digital Marketer.",
+            "Product Manager.",
+            "Business Administration Researcher.",
+            "Human Resource Manager.",
+            "Business Development Manager.",
+            "Business Consultant"
+          ],
+          "higherStudies": [
+            "Master of Business Administration (MBA) with Specialization Options (e.g., Finance, Marketing, Human Resource Management)",
+            "Master of Science (M.Sc.) in Business Analytics",
+            "Master of Philosophy (M.Phil.) in Business Administration",
+            "Doctor of Philosophy (Ph.D.) in Business Management"
+          ]
+        }
       },
       {
         "faculty": "DIPLOMA COURSES",
@@ -1056,7 +2416,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "Diploma",
-        "fees": "₹55,000"
+        "fees": "₹55,000",
+        "feesForeign": "USD 1,425",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Chef / Kitchen Supervisor",
+            "Front Office Executive",
+            "Food and Beverage Executive",
+            "Housekeeping Supervisor"
+          ],
+          "careers": [
+            "Hotels and resorts",
+            "Restaurants, catering and cruise lines",
+            "Airlines and institutional catering"
+          ],
+          "higherStudies": [
+            "B.Sc in Hotel and Hospitality Administration",
+            "Culinary Arts",
+            "Hotel Management"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1066,7 +2446,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,10,000"
+        "fees": "₹2,10,000",
+        "feesForeign": "USD 2,250",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Cardiac Care Technologist",
+            "Cath Lab Technologist",
+            "ECG / Echo Technician",
+            "Cardiac Monitoring Technician"
+          ],
+          "careers": [
+            "Multi-speciality and cardiac hospitals",
+            "Cardiac diagnostic centres",
+            "Cardiac device companies"
+          ],
+          "higherStudies": [
+            "M.Sc Cardiovascular Sciences (Echocardiography)",
+            "M.Sc Cardiac Care Technology",
+            "Hospital Administration"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1076,7 +2476,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,80,000"
+        "fees": "₹1,80,000",
+        "feesForeign": "USD 2,100",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Perfusion Technologist",
+            "Cardiopulmonary Bypass Technician",
+            "ECMO Specialist",
+            "Cardiac Surgery Theatre Technologist"
+          ],
+          "careers": [
+            "Cardiac and cardiothoracic surgery hospitals",
+            "Critical care and ECMO units",
+            "Medical device companies"
+          ],
+          "higherStudies": [
+            "M.Sc Perfusion Technology",
+            "M.Sc Cardiovascular Sciences",
+            "Hospital Administration"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1086,7 +2506,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,30,000"
+        "fees": "₹1,30,000",
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Radiographer",
+            "CT / MRI Technologist",
+            "Ultrasound Technician",
+            "Radiation Safety Officer"
+          ],
+          "careers": [
+            "Hospitals and diagnostic imaging centres",
+            "Cancer and radiotherapy centres",
+            "Imaging equipment companies"
+          ],
+          "higherStudies": [
+            "Master of Medical Radiography and Imaging Technology",
+            "Medical Imaging",
+            "Hospital Administration"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1096,7 +2536,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 1,700",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Medical Laboratory Technologist",
+            "Clinical Lab Analyst",
+            "Pathology Lab Technician",
+            "Blood Bank Technologist"
+          ],
+          "careers": [
+            "Hospitals and diagnostic laboratories",
+            "Blood banks and research labs",
+            "Pharma and clinical research organisations"
+          ],
+          "higherStudies": [
+            "Master of Medical Laboratory Sciences",
+            "Clinical Research",
+            "Microbiology / Biochemistry",
+            "Hospital Administration"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1106,7 +2567,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹2,10,000"
+        "fees": "₹2,10,000",
+        "feesForeign": "USD 2,250",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Anaesthesia Technologist",
+            "Operation Theatre Technologist",
+            "OT Coordinator",
+            "Critical Care Technician"
+          ],
+          "careers": [
+            "Hospitals and surgical centres",
+            "Day-care and trauma centres",
+            "Medical equipment companies"
+          ],
+          "higherStudies": [
+            "Master of Anaesthesia and Operation Theatre Technology",
+            "Critical Care Technology",
+            "Hospital Administration"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1116,7 +2597,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,30,000"
+        "fees": "₹1,30,000",
+        "feesForeign": "USD 1,850",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Physician Associate",
+            "Clinical Assistant",
+            "Patient Care Coordinator",
+            "Clinical Research Associate"
+          ],
+          "careers": [
+            "Hospitals and clinics",
+            "Speciality and surgical departments",
+            "Clinical research organisations"
+          ],
+          "higherStudies": [
+            "Master in Physician Associate studies",
+            "Public Health",
+            "Hospital Administration",
+            "Clinical Research"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1126,7 +2628,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,750",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Dialysis Technologist",
+            "Renal Care Technician",
+            "Dialysis Unit Coordinator",
+            "Clinical Support Specialist"
+          ],
+          "careers": [
+            "Hospitals and nephrology centres",
+            "Stand-alone dialysis centres",
+            "Dialysis equipment companies"
+          ],
+          "higherStudies": [
+            "Master of Dialysis Therapy",
+            "Hospital Administration",
+            "Public Health"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1136,7 +2658,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 1,700",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Critical Care Technologist",
+            "ICU Technician",
+            "Ventilator Technician",
+            "Emergency Care Technician"
+          ],
+          "careers": [
+            "Hospital ICUs and critical care units",
+            "Trauma and emergency centres",
+            "Medical equipment companies"
+          ],
+          "higherStudies": [
+            "M.Sc Critical Care Technology",
+            "Respiratory Technology",
+            "Hospital Administration"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1146,7 +2688,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 1,700",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Optometrist",
+            "Contact Lens Specialist",
+            "Vision Therapist",
+            "Optical Store Manager"
+          ],
+          "careers": [
+            "Eye hospitals and clinics",
+            "Optical retail chains",
+            "Ophthalmic product companies"
+          ],
+          "higherStudies": [
+            "Master of Optometry",
+            "Public Health",
+            "Hospital Administration"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1156,7 +2718,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 1,700",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Emergency Medical Technician",
+            "Paramedic",
+            "Ambulance Services Coordinator",
+            "Trauma Care Technician"
+          ],
+          "careers": [
+            "Emergency and ambulance services",
+            "Hospitals and trauma centres",
+            "Disaster management and industrial safety"
+          ],
+          "higherStudies": [
+            "Master of Advance Care Paramedics",
+            "Critical Care Technology",
+            "Public Health"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1166,7 +2748,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 1,700",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Clinical Dietitian",
+            "Nutritionist",
+            "Sports Nutritionist",
+            "Food Service Manager"
+          ],
+          "careers": [
+            "Hospitals and wellness centres",
+            "Fitness and sports organisations",
+            "Food and nutraceutical companies"
+          ],
+          "higherStudies": [
+            "Master of Nutrition and Dietetics",
+            "Public Health Nutrition",
+            "Food Science"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1176,7 +2778,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,00,000"
+        "fees": "₹1,00,000",
+        "feesForeign": "USD 1,700",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Respiratory Therapist",
+            "Pulmonary Function Technologist",
+            "Ventilator Specialist",
+            "Sleep Lab Technician"
+          ],
+          "careers": [
+            "Hospital ICUs and pulmonology departments",
+            "Sleep and respiratory care centres",
+            "Home-care and equipment companies"
+          ],
+          "higherStudies": [
+            "Master of Respiratory Technology",
+            "Critical Care Technology",
+            "Hospital Administration"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1186,7 +2808,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,50,000"
+        "fees": "₹1,50,000",
+        "feesForeign": "USD 2,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Occupational Therapist",
+            "Paediatric Therapist",
+            "Rehabilitation Specialist",
+            "Ergonomics Consultant"
+          ],
+          "careers": [
+            "Hospitals and rehabilitation centres",
+            "Special schools and child development centres",
+            "Mental health and community services"
+          ],
+          "higherStudies": [
+            "M.O.T Paediatrics & Neonatology",
+            "M.O.T Mental Health",
+            "M.O.T Neurosciences",
+            "M.O.T Musculoskeletal Sciences"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1196,7 +2839,28 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
-        "fees": "₹1,60,000"
+        "fees": "₹1,60,000",
+        "feesForeign": "USD 2,050",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Physiotherapist",
+            "Sports Physiotherapist",
+            "Rehabilitation Specialist",
+            "Fitness and Wellness Consultant"
+          ],
+          "careers": [
+            "Hospitals and rehabilitation centres",
+            "Sports teams and fitness centres",
+            "Clinics and home-care services"
+          ],
+          "higherStudies": [
+            "M.P.T Sports Science",
+            "M.P.T Musculoskeletal Science",
+            "M.P.T Neuroscience",
+            "M.P.T Cardio Pulmonary Science"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1206,7 +2870,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 1,675",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Paediatric Physiotherapist",
+            "Neonatal Rehabilitation Specialist",
+            "Child Development Therapist",
+            "Clinical Consultant"
+          ],
+          "careers": [
+            "Children's hospitals and NICUs",
+            "Child development and early intervention centres",
+            "Special schools"
+          ],
+          "higherStudies": [
+            "Ph.D in Physiotherapy",
+            "Research in Paediatric Rehabilitation",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1216,7 +2900,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,60,000"
+        "fees": "₹1,60,000",
+        "feesForeign": "USD 1,800",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Women's Health Physiotherapist",
+            "Antenatal and Postnatal Care Specialist",
+            "Pelvic Health Therapist",
+            "Clinical Consultant"
+          ],
+          "careers": [
+            "Hospitals and maternity centres",
+            "Women's health and wellness clinics",
+            "Fitness and rehabilitation centres"
+          ],
+          "higherStudies": [
+            "Ph.D in Physiotherapy",
+            "Research in Women's Health",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1226,7 +2930,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 1,675",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Community Physiotherapist",
+            "Rehabilitation Coordinator",
+            "Public Health Therapist",
+            "NGO Programme Specialist"
+          ],
+          "careers": [
+            "Community health and rehabilitation programmes",
+            "NGOs and government health schemes",
+            "Hospitals and home-care services"
+          ],
+          "higherStudies": [
+            "Ph.D in Physiotherapy",
+            "Public Health",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1236,7 +2960,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,60,000"
+        "fees": "₹1,60,000",
+        "feesForeign": "USD 1,800",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Orthopaedic Physiotherapist",
+            "Sports Injury Specialist",
+            "Manual Therapist",
+            "Clinical Consultant"
+          ],
+          "careers": [
+            "Orthopaedic hospitals and clinics",
+            "Sports and fitness centres",
+            "Rehabilitation centres"
+          ],
+          "higherStudies": [
+            "Ph.D in Physiotherapy",
+            "Research in Musculoskeletal Rehabilitation",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1246,7 +2990,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,60,000"
+        "fees": "₹1,60,000",
+        "feesForeign": "USD 1,800",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Neuro Physiotherapist",
+            "Stroke Rehabilitation Specialist",
+            "Neuro-rehabilitation Consultant",
+            "Clinical Specialist"
+          ],
+          "careers": [
+            "Neurology and neurosurgery hospitals",
+            "Stroke and spinal-injury rehabilitation centres",
+            "Home-care services"
+          ],
+          "higherStudies": [
+            "Ph.D in Physiotherapy",
+            "Research in Neuro-rehabilitation",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1256,7 +3020,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 1,675",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Cardio-Pulmonary Physiotherapist",
+            "Cardiac Rehabilitation Specialist",
+            "ICU Physiotherapist",
+            "Clinical Consultant"
+          ],
+          "careers": [
+            "Cardiac and pulmonary hospitals",
+            "ICUs and critical care units",
+            "Cardiac rehabilitation centres"
+          ],
+          "higherStudies": [
+            "Ph.D in Physiotherapy",
+            "Research in Cardio-Pulmonary Rehabilitation",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1266,7 +3050,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,60,000"
+        "fees": "₹1,60,000",
+        "feesForeign": "USD 1,800",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Sports Physiotherapist",
+            "Team Physiotherapist",
+            "Strength and Conditioning Coach",
+            "Sports Injury Consultant"
+          ],
+          "careers": [
+            "Sports teams and academies",
+            "Fitness centres and sports clinics",
+            "Sports medicine hospitals"
+          ],
+          "higherStudies": [
+            "Ph.D in Physiotherapy",
+            "Sports Medicine",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1276,7 +3080,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 1,675",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Mental Health Occupational Therapist",
+            "Psychosocial Rehabilitation Specialist",
+            "De-addiction Therapist",
+            "Clinical Consultant"
+          ],
+          "careers": [
+            "Psychiatric hospitals and mental health centres",
+            "De-addiction and rehabilitation centres",
+            "Community mental health programmes"
+          ],
+          "higherStudies": [
+            "Ph.D in Occupational Therapy",
+            "Research in Mental Health",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1286,7 +3110,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 1,675",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Neuro Occupational Therapist",
+            "Stroke Rehabilitation Specialist",
+            "Cognitive Rehabilitation Therapist",
+            "Clinical Consultant"
+          ],
+          "careers": [
+            "Neurology hospitals and rehabilitation centres",
+            "Stroke and brain-injury units",
+            "Home-care services"
+          ],
+          "higherStudies": [
+            "Ph.D in Occupational Therapy",
+            "Research in Neuro-rehabilitation",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1296,7 +3140,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 1,675",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Hand Therapist",
+            "Orthopaedic Occupational Therapist",
+            "Ergonomics Specialist",
+            "Clinical Consultant"
+          ],
+          "careers": [
+            "Orthopaedic hospitals and hand clinics",
+            "Rehabilitation centres",
+            "Industrial ergonomics and workplace health"
+          ],
+          "higherStudies": [
+            "Ph.D in Occupational Therapy",
+            "Research in Musculoskeletal Rehabilitation",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1306,7 +3170,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,35,000"
+        "fees": "₹1,35,000",
+        "feesForeign": "USD 1,675",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Paediatric Occupational Therapist",
+            "Sensory Integration Therapist",
+            "Early Intervention Specialist",
+            "Clinical Consultant"
+          ],
+          "careers": [
+            "Children's hospitals and NICUs",
+            "Child development and autism centres",
+            "Special and inclusive schools"
+          ],
+          "higherStudies": [
+            "Ph.D in Occupational Therapy",
+            "Research in Paediatric Rehabilitation",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1316,7 +3200,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,550",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Clinical Optometrist",
+            "Low Vision Specialist",
+            "Paediatric Optometrist",
+            "Optometry Educator"
+          ],
+          "careers": [
+            "Eye hospitals and speciality clinics",
+            "Optical and ophthalmic companies",
+            "Academics and research"
+          ],
+          "higherStudies": [
+            "Ph.D in Optometry",
+            "Research in Vision Science",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1326,7 +3230,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹2,50,000"
+        "fees": "₹2,50,000",
+        "feesForeign": "USD 2,250",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Senior Anaesthesia Technologist",
+            "OT Manager",
+            "Critical Care Specialist",
+            "Clinical Educator"
+          ],
+          "careers": [
+            "Multi-speciality and surgical hospitals",
+            "Trauma and critical care centres",
+            "Medical equipment companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Allied Health Sciences",
+            "Hospital Administration",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1336,7 +3260,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,50,000"
+        "fees": "₹1,50,000",
+        "feesForeign": "USD 1,750",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Senior Dialysis Technologist",
+            "Dialysis Unit Manager",
+            "Renal Care Specialist",
+            "Clinical Educator"
+          ],
+          "careers": [
+            "Hospitals and nephrology centres",
+            "Dialysis chains",
+            "Dialysis equipment companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Allied Health Sciences",
+            "Hospital Administration",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1346,7 +3290,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,25,000"
+        "fees": "₹1,25,000",
+        "feesForeign": "USD 1,625",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Senior Radiographer",
+            "CT / MRI Specialist",
+            "Imaging Department Manager",
+            "Clinical Applications Specialist"
+          ],
+          "careers": [
+            "Hospitals and diagnostic imaging centres",
+            "Radiotherapy and cancer centres",
+            "Imaging equipment companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Medical Imaging",
+            "Hospital Administration",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1356,7 +3320,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,550",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Clinical Dietitian",
+            "Nutrition Consultant",
+            "Public Health Nutritionist",
+            "Food and Nutrition Researcher"
+          ],
+          "careers": [
+            "Hospitals and wellness centres",
+            "Food, nutraceutical and FMCG companies",
+            "Public health programmes and NGOs"
+          ],
+          "higherStudies": [
+            "Ph.D in Nutrition and Dietetics",
+            "Public Health",
+            "Teaching and research"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1366,7 +3350,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,550",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Senior Laboratory Scientist",
+            "Lab Quality Manager",
+            "Clinical Research Associate",
+            "Laboratory Manager"
+          ],
+          "careers": [
+            "Hospitals and diagnostic laboratories",
+            "Clinical research and pharma companies",
+            "Research institutions"
+          ],
+          "higherStudies": [
+            "Ph.D in Medical Laboratory Sciences",
+            "Clinical Research",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1376,7 +3380,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,550",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Senior Respiratory Therapist",
+            "Pulmonary Rehabilitation Specialist",
+            "ICU Respiratory Specialist",
+            "Clinical Educator"
+          ],
+          "careers": [
+            "Hospital ICUs and pulmonology departments",
+            "Sleep and respiratory care centres",
+            "Respiratory equipment companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Allied Health Sciences",
+            "Hospital Administration",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1386,7 +3410,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,550",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Advanced Care Paramedic",
+            "Emergency Services Manager",
+            "Critical Care Transport Specialist",
+            "EMS Trainer"
+          ],
+          "careers": [
+            "Emergency medical and ambulance services",
+            "Hospitals and trauma centres",
+            "Disaster management agencies"
+          ],
+          "higherStudies": [
+            "Ph.D in Allied Health Sciences",
+            "Public Health",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1396,7 +3440,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,50,000"
+        "fees": "₹1,50,000",
+        "feesForeign": "USD 1,750",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Echocardiographer",
+            "Cardiac Sonographer",
+            "Non-invasive Cardiology Technologist",
+            "Clinical Specialist"
+          ],
+          "careers": [
+            "Cardiac hospitals and diagnostic centres",
+            "Cardiology clinics",
+            "Cardiac imaging equipment companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Cardiovascular Sciences",
+            "Research in Cardiac Imaging",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1406,7 +3470,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,550",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Clinical Perfusionist",
+            "ECMO Specialist",
+            "Chief Perfusion Technologist",
+            "Clinical Educator"
+          ],
+          "careers": [
+            "Cardiothoracic surgery hospitals",
+            "ECMO and critical care units",
+            "Medical device companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Perfusion Technology",
+            "Research in Cardiothoracic Care",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -1416,7 +3500,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "fees": "₹1,10,000"
+        "fees": "₹1,10,000",
+        "feesForeign": "USD 1,550",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Senior Critical Care Technologist",
+            "ICU Coordinator",
+            "Ventilator Specialist",
+            "Clinical Educator"
+          ],
+          "careers": [
+            "Hospital ICUs and critical care units",
+            "Trauma and emergency centres",
+            "Medical equipment companies"
+          ],
+          "higherStudies": [
+            "Ph.D in Allied Health Sciences",
+            "Hospital Administration",
+            "Teaching and academics"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL PROGRAM",
@@ -1426,7 +3530,27 @@
         "lateralEntry": false,
         "partTime": true,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Electrical Engineer",
+            "Power Systems Specialist",
+            "Electrical Design Engineer",
+            "Maintenance Engineer"
+          ],
+          "careers": [
+            "Power and energy industries",
+            "Electrical manufacturing and infrastructure",
+            "Industrial maintenance and automation"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Electrical Engineering",
+            "Power Systems",
+            "Power Electronics",
+            "Energy Technologies"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL PROGRAM",
@@ -1436,7 +3560,27 @@
         "lateralEntry": false,
         "partTime": true,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Mechanical Engineer",
+            "Design Engineer",
+            "Production Engineer",
+            "Quality Engineer"
+          ],
+          "careers": [
+            "Manufacturing and automotive sectors",
+            "Engineering services",
+            "Industrial operations and product development"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Mechanical Engineering",
+            "Manufacturing",
+            "Thermal Engineering",
+            "Design Engineering"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL PROGRAM",
@@ -1446,7 +3590,27 @@
         "lateralEntry": false,
         "partTime": true,
         "level": "UG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Software Developer",
+            "Systems Engineer",
+            "Application Developer",
+            "IT Consultant"
+          ],
+          "careers": [
+            "Software and IT services",
+            "Product development and technology companies",
+            "Fintech, startups and digital enterprises"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science and Engineering",
+            "Data Science",
+            "Cyber Security",
+            "AI and Machine Learning"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL PROGRAM",
@@ -1456,7 +3620,25 @@
         "lateralEntry": false,
         "partTime": true,
         "level": "PG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Senior Software Developer",
+            "Systems Specialist",
+            "Technical Lead",
+            "Research and Development Engineer"
+          ],
+          "careers": [
+            "Software and IT industries",
+            "Enterprise technology",
+            "Research and product development"
+          ],
+          "higherStudies": [
+            "Ph.D. in Computer Science",
+            "Specialised research and advanced computing studies"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL PROGRAM",
@@ -1466,7 +3648,25 @@
         "lateralEntry": false,
         "partTime": true,
         "level": "PG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Specialist",
+            "Data Scientist",
+            "AI Technical Lead"
+          ],
+          "careers": [
+            "AI and technology companies",
+            "Analytics, automation and digital services",
+            "Research and innovation"
+          ],
+          "higherStudies": [
+            "Ph.D. in AI or Machine Learning",
+            "Advanced research in intelligent systems"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL PROGRAM",
@@ -1476,7 +3676,25 @@
         "lateralEntry": false,
         "partTime": true,
         "level": "PG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Cybersecurity Specialist",
+            "Security Architect",
+            "Security Researcher",
+            "Digital Forensics Specialist"
+          ],
+          "careers": [
+            "Cybersecurity firms",
+            "IT, banking and government sectors",
+            "Security operations and consulting"
+          ],
+          "higherStudies": [
+            "Ph.D. in Cyber Security or Information Security",
+            "Research in privacy, cryptography and secure systems"
+          ]
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL PROGRAM",
@@ -1486,7 +3704,32 @@
         "lateralEntry": false,
         "partTime": true,
         "level": "PG",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "profile": {
+          "overview": "",
+          "careerPath": [
+            "Business Analyst",
+            "Marketing Manager",
+            "Financial Analyst",
+            "Human Resource Manager",
+            "Operations Manager",
+            "Business Development Manager",
+            "Entrepreneur"
+          ],
+          "careers": [
+            "Banking and financial institutions",
+            "IT and consulting companies",
+            "Manufacturing and service industries",
+            "Retail and e-commerce companies",
+            "Startups and multinational organisations"
+          ],
+          "higherStudies": [
+            "Ph.D. in Management",
+            "Doctor of Business Administration (DBA)",
+            "Research in Finance, Marketing or Human Resources",
+            "Specialised management and leadership programmes"
+          ]
+        }
       }
     ]
   },
@@ -2244,7 +4487,9 @@
     "Client corrections (SRM IST Trichy Corrections doc, Nov 2026): Lateral-entry badge removed from all B.Tech cards; M.Tech Biotechnology, B.Sc Cyber Security / AI & ML / Visual Communication / Visual Communication & AI / Psychology and MBA eligibility replaced with the client's text; B.Sc Biotechnology removed and B.Sc Artificial Intelligence and Animation added (no eligibility supplied – card shows the 'ask a counsellor' fallback); Medicine & Allied Health UG course names changed to the client's names (duration text kept).",
     "Client update (Nov 2026): header logo replaced with the client-supplied SRMIST Tiruchirappalli logo (light-grey background made transparent; resized to 640px).",
     "Client update (Nov 2026, \"SRMIST_Trichy_Rankings_Accreditations_2026-27\" and \"nirf- srmist\" docs): Rankings & Accreditations cards rewritten from the briefing – NAAC A++ (CGPA 3.58, second consecutive cycle, valid to June 2031); UGC/MoE Deemed to be University (12 B status kept from the live site); NIRF 2025 University 11 / Engineering 14 / Overall 22; THE WUR 2027 1001–1200 (from 1201–1500 in 2023–24) and THE Impact 2026 301–400; QS WUR 2027 1001–1200 (from 1201–1400); ARWU 2026 901–1000. Old unverifiable lines removed (\"World ranking 1 among 46 Indian universities\", \"SHANGAI Ranking – 2023 World ranking 1 among 15 Indian Universities\", \"regularly gets ranked…\"). Card titles and wording are ours; the briefing marks some items † (re-confirm on the agency site) – none of those († items: NBA, ABET, IET, QS Asia 230, GreenMetric) are used. Highlights tile \"#1 SRM IST Ranked India's No.1 University\" replaced by \"11th – NIRF 2025, University category\"; ARIIA tile now \"2nd in ARIIA 2020\" (briefing: 2nd in 2020, 4th in 2021, the latest edition).",
-    "Client feedback (Nov 2026, \"A4 poster.pdf\"): NAAC card logo replaced with the \"NAAC A++ ACCREDITED\" logo cropped from the client poster (low-resolution source; a vector/original file would be sharper)."
+    "Client feedback (Nov 2026, \"A4 poster.pdf\"): NAAC card logo replaced with the \"NAAC A++ ACCREDITED\" logo cropped from the client poster (low-resolution source; a vector/original file would be sharper).",
+    "feesForeign (USD, all-inclusive) from client sheet SRM IST TRC INT FEES Final.xlsx (2027-28), Dec 2026. Second-shift and working-professional courses are not in the sheet, so no USD fee.",
+    "profile careerPath/careers/higherStudies added Dec 2026: reused from matching Ramapuram courses, new content for Trichy-only courses (Allied Health, Physio/OT, Food Tech, VLSI etc.). Overview left empty."
   ],
   "steps": {
     "items": [
