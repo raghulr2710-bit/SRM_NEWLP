@@ -127,7 +127,8 @@
         "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "feesForeign": "USD 2,200"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -136,7 +137,8 @@
         "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "feesForeign": "USD 2,475"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -145,7 +147,8 @@
         "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "feesForeign": "USD 2,475"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -154,7 +157,8 @@
         "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "feesForeign": "USD 2,200"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -163,7 +167,8 @@
         "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "feesForeign": "USD 2,475"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -172,7 +177,8 @@
         "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "feesForeign": "USD 2,200"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -181,7 +187,8 @@
         "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "feesForeign": "USD 2,475"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -190,7 +197,8 @@
         "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "feesForeign": "USD 2,475"
       },
       {
         "faculty": "POSTGRADUATE",
@@ -199,7 +207,8 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "feesForeign": "USD 1,700"
       },
       {
         "faculty": "POSTGRADUATE",
@@ -208,7 +217,8 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "feesForeign": "USD 1,750"
       },
       {
         "faculty": "POSTGRADUATE",
@@ -217,7 +227,8 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "feesForeign": "USD 1,750"
       },
       {
         "faculty": "Ph.D. Programmes",
@@ -913,7 +924,8 @@
     "Client update (Nov 2026): Vibrant Campus Life image (Why TRP? and Life at SRM TRP) replaced with the client photo of students on the campus steps.",
     "Client update (Nov 2026): Fully Equipped Research labs image (Why TRP? and Life at SRM TRP) replaced with the client photo of students in an electronics lab.",
     "Client update (Nov 2026): Green & Eco Friendly Campus image (Why TRP? and Life at SRM TRP) replaced with the client aerial campus photo (same shot as srm-trp-campus-aerial.webp, which is the higher-resolution copy).",
-    "Client update (Nov 2026): HiTech Library image (Why TRP? and Life at SRM TRP) now the client library photo (students with a laptop among bookshelves), replacing the interim computer-lab photo."
+    "Client update (Nov 2026): HiTech Library image (Why TRP? and Life at SRM TRP) now the client library photo (students with a laptop among bookshelves), replacing the interim computer-lab photo.",
+    "feesForeign (USD) from client sheet SRM IST TRC INT FEES Final.xlsx, tab SRM TRP (2027), Dec 2026. Ph.D programmes are not in the sheet."
   ],
   "steps": {
     "heading": "Your admission, step by step",

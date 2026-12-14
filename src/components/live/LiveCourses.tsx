@@ -437,8 +437,8 @@ export function LiveCourses({
                             <AnimatePresence initial={false}>
                               {isOpen && (
                                 <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
-                                  {(c.duration || c.fees) && (
-                                    <dl className={`mt-3 grid gap-2.5 ${c.feesForeign ? (c.duration ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-3") : "sm:grid-cols-3"}`}>
+                                  {(c.duration || c.fees || c.feesForeign) && (
+                                    <dl className={`mt-3 grid gap-2.5 ${[c.duration, c.fees, c.feesForeign].filter(Boolean).length >= 3 ? "sm:grid-cols-2 lg:grid-cols-4" : [c.duration, c.fees, c.feesForeign].filter(Boolean).length === 1 ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
                                       {[
                                         { t: "Degree Level", v: c.levelLabel ?? LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
                                         { t: "Duration", v: c.duration, Icon: Clock },
@@ -495,6 +495,14 @@ export function LiveCourses({
                               )}
                             </AnimatePresence>
                           </div>
+                          {/* common-eligibility campuses (TRP) have no details toggle, so the USD fee sits on the card */}
+                          {common && c.feesForeign && (
+                            <p className="mx-4 mt-1 inline-flex w-fit items-center gap-1.5 rounded-lg bg-brand-soft px-2.5 py-1 text-xs text-ink">
+                              <Globe2 aria-hidden="true" className="h-3.5 w-3.5 shrink-0 text-brand" />
+                              <span>International fee:</span>
+                              <span className="font-semibold">{c.feesForeign}</span>
+                            </p>
+                          )}
                           {!c.hideActions && (
                           <div className={`flex items-center gap-2 px-4 ${compactCards ? "pb-4 pt-1" : "bg-surface-alt/70 py-2"} ${compactCards ? "justify-start" : common ? "justify-end" : "justify-between"}`}>
                             {!common && (
