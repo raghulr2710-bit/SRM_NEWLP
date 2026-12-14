@@ -357,7 +357,473 @@
         "B.Tech - Mechanical Engineering",
         "B.Tech - Artificial intelligence and future technologies",
         "B.Tech - Software product engineering"
-      ]
+      ],
+      "profiles": {
+        "B.Tech - Artificial Intelligence": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "B.Tech. in Artificial Intelligence, or Bachelor of Technology in Artificial Intelligence, is a four-year engineering undergraduate degree programme. Artificial Intelligence’s major purpose is to develop an inference engine and knowledge-based systems to solve problems as an expert. Students are taught various computer science languages through which they can communicate with computer machines for the above purposes. The B.Tech. in Artificial Intelligence is aimed at helping students get a strong foundation in Computer Science and artificial intelligence in the first two years of courses. The development of intelligent machines as AI products, intelligent software as computer software, or applications using a combination of machine learning and artificial intelligence techniques will be covered in the next two years of courses.",
+            "careerPath": [
+              "AI Engineer",
+              "Machine Learning Engineer",
+              "Data Analyst",
+              "Computer Vision Engineer"
+            ],
+            "careers": [
+              "IT and software companies",
+              "AI product and analytics firms",
+              "Automation, finance and healthcare technology"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Artificial Intelligence",
+              "Data Science",
+              "Machine Learning",
+              "Computer Science"
+            ]
+          }
+        },
+        "B.Tech - Biomedical Engineering": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech in Biomedical Engineering program integrates engineering principles with medical and biological sciences to develop technologies that improve healthcare and patient outcomes. It covers areas such as medical instrumentation, biomedical devices, biomaterials, medical imaging, biomechanics and healthcare technologies. The program focuses on designing, developing and maintaining medical equipment and systems for diagnosis, treatment and patient monitoring. Students gain technical, analytical and practical skills, preparing them for careers in healthcare technology, medical device industries, hospitals, research and innovation.",
+            "careerPath": [
+              "Biomedical Engineer",
+              "Clinical Engineer",
+              "Medical Device Design Engineer",
+              "Service and Application Engineer"
+            ],
+            "careers": [
+              "Hospitals and medical device industries",
+              "Diagnostic and imaging centres",
+              "Healthcare technology and research organisations"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Biomedical Engineering",
+              "Medical Electronics",
+              "Medical Imaging",
+              "Bioinformatics"
+            ]
+          }
+        },
+        "B.Tech - Biotechnology": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech in Biotechnology program combines biological sciences with engineering and technology to develop innovative solutions in healthcare, agriculture, food processing and environmental sustainability. It covers key areas such as molecular biology, genetics, microbiology, biochemistry, bioprocess engineering and bioinformatics. The program emphasizes laboratory techniques, research, biomanufacturing and biotechnology applications in real-world challenges.",
+            "careerPath": [
+              "Biotechnologist",
+              "Research Associate",
+              "Bioprocess Engineer",
+              "Quality Control Analyst"
+            ],
+            "careers": [
+              "Biotechnology and pharmaceutical companies",
+              "Food, agriculture and environmental industries",
+              "Research laboratories and healthcare"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Biotechnology",
+              "M.Sc. in Biotechnology or related fields",
+              "Bioinformatics",
+              "Ph.D. and research programmes"
+            ]
+          }
+        },
+        "B.Tech - Biotechnology w/s in Food Technology": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech in Biotechnology with specialization in Food Technology combines core biotechnology with the science of food processing, preservation, quality and safety. Students learn microbiology, biochemistry, bioprocess engineering, food chemistry, food packaging and quality control, with hands-on laboratory training. The programme prepares graduates for careers in food and beverage industries, biotech companies, quality assurance and research.",
+            "careerPath": [
+              "Food Biotechnologist",
+              "Quality Assurance Executive",
+              "Food Process Engineer",
+              "Research Associate"
+            ],
+            "careers": [
+              "Food and beverage processing",
+              "Nutraceutical and dairy industries",
+              "Food safety and quality testing labs"
+            ],
+            "higherStudies": [
+              "M.Tech in Food Technology",
+              "M.Tech in Biotechnology",
+              "Food Safety and Quality Management",
+              "Ph.D in Food Biotechnology"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Engineering": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "Computer Science and Engineering is the study of theoretical and practical applications of computers in which the principles of mathematics, engineering, software, hardware etc. are applied. This field of engineering has revolutionized the growth of society for the last few decades and will continue to impact the world in the coming decades due to its technological advancements. It is a highly developing and evolving field and has brought along a lot of job opportunities leading to a surge in demand for computer science professionals. It plays a significant role in many fields such as banking, ecommerce, finance, healthcare, security, logistics and every field that one can think of. Pursuing computer science at the graduation level strengthens any students’ career options and makes a student highly sought after by the IT industry and helps him/her to land into the role of System Engineer, System Analyst, Data Scientist, Data Analyst, Software Programmer, Software Tester, Enterprise Architect or Research Analyst by inculcating the skills to build the future technology.",
+            "careerPath": [
+              "Software Developer",
+              "Systems Engineer",
+              "Application Developer",
+              "IT Consultant"
+            ],
+            "careers": [
+              "Software and IT services",
+              "Product development and technology companies",
+              "Fintech, startups and digital enterprises"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Computer Science and Engineering",
+              "Data Science",
+              "Cyber Security",
+              "AI and Machine Learning"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Engineering w/s in Artificial Intelligence and Machine Learning": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "Artificial intelligence (AI) is the simulation of human intelligence in robots that have been trained to think and act like humans. The phrase can also refer to any machine that demonstrates human-like characteristics like learning and problem-solving. Artificial intelligence’s finest feature is its ability to reason and take actions that have the best possibility of reaching a certain goal. Machine learning is a subset of artificial intelligence that relates to the concept of computer programs learning from and adapting to new data without the assistance of humans. Deep learning algorithms allow for this autonomous learning by absorbing large volumes of unstructured data, including text, photos, and video. After two decades of Google, social media, and widespread smartphone use, Artificial Intelligence (AI) will be the next Big Thing in technology transformation. Artificial intelligence has found a particular place in people’s homes and daily lives as Smart Home Assistants and smart cities. Artificial intelligence and machine learning are becoming increasingly important in fields such as health care, agriculture, manufacturing, and defense. Amazon Echo and Google Home are popular smart home devices that allow you to perform a range of tasks simply by speaking to them.",
+            "careerPath": [
+              "AI Engineer",
+              "Machine Learning Engineer",
+              "Data Scientist",
+              "Software Developer"
+            ],
+            "careers": [
+              "AI and software product companies",
+              "Analytics and automation",
+              "Healthcare, finance and technology sectors"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in AI and Machine Learning",
+              "Data Science",
+              "Computer Science",
+              "Robotics"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Engineering w/s in Big Data Analytics": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "Big Data Analytics is a lucrative and endless cradle of business and informational insight that is eventually directed towards operational excellence in almost all industries and organizations. Harnessing big data technology would allow enterprises to exercise great profits and acquire a competitive edge by excavating voluminous data through modern architectures and technologies. The department offers a B.Tech. in CSE with a specialization in Big Data Analytics to equip students with knowledge and skills in cutting-edge technologies that are embraced by industries. The students are trained in data management, data mining, storage technologies, predictive analytics, machine learning, and deep learning to hone their skillset in big data.",
+            "careerPath": [
+              "Big Data Engineer",
+              "Data Analyst",
+              "Data Engineer",
+              "Business Intelligence Developer"
+            ],
+            "careers": [
+              "IT and analytics companies",
+              "Banking, retail and telecom",
+              "Data-driven product and consulting firms"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Data Science",
+              "Big Data Analytics",
+              "Computer Science",
+              "Business Analytics"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Engineering w/s in Block Chain Technology": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech in Computer Science and Engineering with specialization in Block Chain Technology combines core computer science with distributed ledger technology. Students learn programming, data structures, networks and security along with cryptography, consensus mechanisms, smart contracts, decentralised applications and blockchain platforms. The programme prepares graduates to build secure, transparent systems for finance, supply chain, healthcare and governance.",
+            "careerPath": [
+              "Blockchain Developer",
+              "Smart Contract Engineer",
+              "Cryptography Analyst",
+              "Distributed Systems Engineer"
+            ],
+            "careers": [
+              "Fintech and banking technology",
+              "IT services and product companies",
+              "Supply chain and digital identity platforms"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Computer Science",
+              "Blockchain Technology",
+              "Cyber Security",
+              "Distributed Computing"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Business system (TCS)": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "Computer Science and Business Systems (CSBS) attracts many aspirants as the course emphasizes computation, design, and deployment of programming languages, program design, hardware, software, and problem solving skills, with special mention of managerial skills. This course teaches the students to leverage the services and software to transform the raw data into tangible business decisions. The department offers a B.Tech. in Computer Science and Business Systems to develop professionally competent engineers with good business insights. This is an overwhelming career option for today’s technologists.",
+            "careerPath": [
+              "Business Systems Analyst",
+              "Software Developer",
+              "IT Consultant",
+              "Digital Transformation Associate"
+            ],
+            "careers": [
+              "IT and consulting companies",
+              "Enterprise technology and business systems",
+              "Digital services and product organisations"
+            ],
+            "higherStudies": [
+              "MBA in Business Analytics",
+              "M.Tech / MS in Computer Science",
+              "Information Systems",
+              "Technology Management"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Engineering w/s in Cyber Security": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "In today’s digital age, where technology is transforming every aspect of our lives, the need for skilled professionals who can protect our online systems and networks from cyber threats has become paramount. Our program is designed to equip students with the knowledge and skills required to tackle the ever-evolving challenges of cybersecurity. The B.Tech. program in Computer Science and Engineering with Specialization in Cybersecurity is a four-year undergraduate program aimed at providing students with a strong foundation in computer science principles while focusing on the specialized field of cybersecurity. The curriculum has been carefully crafted to blend theoretical knowledge with practical skills, ensuring that students gain a deep understanding of the underlying concepts and are capable of applying them in real-world scenarios.",
+            "careerPath": [
+              "Cybersecurity Analyst",
+              "Security Engineer",
+              "SOC Analyst",
+              "Penetration Testing Associate"
+            ],
+            "careers": [
+              "IT security and consulting companies",
+              "Banks and financial institutions",
+              "Government, telecom and enterprise security"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Cyber Security",
+              "Information Security",
+              "Computer Science",
+              "Digital Forensics"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Engineering (Data Science)": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "Data science has evolved as one of the most pioneering and in-demand career avenues. This interdisciplinary field amalgamates the deployment of scientific methodologies to transform the knowledge extracted from the data into tangible business insights. The field of Data science covers a very broad spectrum of technologies to facilitate the understanding of technical results from enormous data. The department offers a B.Tech CSE with a specialization in Data Science to facilitate the students development into skilled professionals capable of mining business values from data by leveraging statistical and analytical techniques.",
+            "careerPath": [
+              "Data Scientist",
+              "Data Analyst",
+              "Data Engineer",
+              "Big Data Engineer",
+              "AI Engineer"
+            ],
+            "careers": [
+              "Software and IT services",
+              "Product development and technology companies",
+              "Fintech, startups and digital enterprises"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Computer Science and Engineering",
+              "Data Science",
+              "Cyber Security",
+              "AI and Machine Learning"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Engineering w/s in Medical Engineering": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech in Computer Science and Engineering with specialization in Medical Engineering brings together computing and healthcare technology. Along with core computer science, students learn medical imaging, biomedical signal processing, health informatics, AI in healthcare and medical device software. The programme prepares graduates to develop digital solutions for hospitals, diagnostics and the health-tech industry.",
+            "careerPath": [
+              "Medical Software Engineer",
+              "Health Informatics Engineer",
+              "Medical Imaging Analyst",
+              "Healthcare AI Developer"
+            ],
+            "careers": [
+              "Healthcare technology and medical device companies",
+              "Hospital IT and health informatics",
+              "Health-tech start-ups"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Biomedical Engineering",
+              "Health Informatics",
+              "Medical Imaging",
+              "Artificial Intelligence in Healthcare"
+            ]
+          }
+        },
+        "B.Tech - Computer Science and Engineering w/s in Internet of Things": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "Smart City and Automation is the latest buzz world in every part of Universe. It all started with Industrial environment towards monitoring and control action like SCADA. Now with the development of Wireless Sensors, it has become easy to monitor the environment and communicate the data for quick action. The future of IoT has the potential to be limitless. Advances to the industrial internet will be accelerated through increased network agility, integrated artificial intelligence (AI) and the capacity to deploy, automate, orchestrate and secure diverse use cases at hyperscale. We in Department of Networking and Communications have started offering B. Tech in Computer Science and Engineering with specialization in IoT, from the year 2018. This Programme been offered with idea of educating the students with basic knowledge on IoT architecture, IoT Protocols, Wireless Networking, Edge/Fog Computing, Machine Learning with theoretical and practical experience.",
+            "careerPath": [
+              "IoT Developer",
+              "Embedded Systems Engineer",
+              "IoT Solutions Engineer",
+              "Automation Engineer"
+            ],
+            "careers": [
+              "Smart manufacturing and automation",
+              "IoT product companies",
+              "Smart infrastructure and connected healthcare"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in IoT",
+              "Embedded Systems",
+              "Computer Science",
+              "Robotics and Automation"
+            ]
+          }
+        },
+        "B.Tech - Electronics and Communication Engineering": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "Electronics & Communication Engineering (ECE) is one of the most dynamic and impactful branches of engineering, driving innovation across industries and shaping the future of global technology. At SRM Institute of Science and Technology, the B.Tech ECE program equips students with a strong foundation in electronics, communication systems, embedded technologies, signal processing, and modern communication networks. This discipline plays a vital role in sectors such as telecommunications, healthcare, aerospace, consumer electronics, automation, defence, and smart infrastructure making ECE graduates highly versatile and industry-ready. The curriculum is designed to blend theoretical concepts with hands-on learning, enabling students to solve real-world engineering challenges. Students are trained to address national and global issues related to technology, sustainability, safety, and societal well-being. The program nurtures the ability to create economically viable, socially relevant, and technologically innovative solutions that cater to emerging needs.",
+            "careerPath": [
+              "Electronics Engineer",
+              "Communication Engineer",
+              "Embedded Systems Engineer",
+              "Design Engineer",
+              "VLSI Engineer"
+            ],
+            "careers": [
+              "Electronics and semiconductor industries",
+              "Telecom and networking",
+              "Embedded and hardware product companies"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in ECE",
+              "VLSI Design",
+              "Communication Systems",
+              "Embedded Systems",
+              "Electronics",
+              "Signal processing"
+            ]
+          }
+        },
+        "B.Tech - Electronics and Communication Engineering w/s in Data Science": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "There is an increasing demand of capturing, analyzing, and synthesizing large amount of data sets in a number of application domains such as new scientific discoveries, business applications, policy making, and healthcare etc. As a result, the study of Electronics and Communication Engineering with Specialization in Data science has become essential to cater to the growing need for professionals and researchers to deal with the future challenges. The curriculum of the program focuses on exposing the students to the essentials of applied statistics, applied mathematics, essential electronics and computer science required in the context of data science and its applications with strong emphasis on having hands-on experience with real-world problems.",
+            "careerPath": [
+              "Data Analyst",
+              "Data Scientist",
+              "Signal Processing Engineer",
+              "Data-driven Systems Engineer"
+            ],
+            "careers": [
+              "Electronics and telecom industries",
+              "Analytics and technology companies",
+              "IoT, signal processing and smart systems"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Data Science",
+              "Signal Processing",
+              "AI and Machine Learning",
+              "ECE"
+            ]
+          }
+        },
+        "B.Tech - Electrical and Electronics Engineering": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech in Electrical and Electronics Engineering (EEE) program focuses on the generation, transmission, distribution and utilization of electrical energy. It covers key areas such as electrical machines, power systems, power electronics, control systems, circuit design and renewable energy technologies. The program emphasizes practical applications in electrical infrastructure, industrial automation, electric vehicles and smart energy systems. Students develop technical, analytical and problem-solving skills, preparing them for careers in power generation, electrical industries, renewable energy, automation, research and higher education.",
+            "careerPath": [
+              "Electrical Engineer",
+              "Power Systems Engineer",
+              "Control Systems Engineer",
+              "Electrical Design Engineer"
+            ],
+            "careers": [
+              "Power and energy industries",
+              "Electrical equipment and manufacturing",
+              "Renewable energy and infrastructure"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Electrical Engineering",
+              "Power Systems",
+              "Power Electronics",
+              "Renewable Energy"
+            ]
+          }
+        },
+        "B.Tech - Information Technology": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "Technological advancements on human life are not complete without the role of Information Technology, along all axes. All-pervading nature of Information Technology is culminated with huge demand for education in the said field. The steady rise in the number of students opting to specialize in Information Technology is a testimony for that. Education in Information Technology imparts the knowledge through which the needs of users within an organizational and societal context can be met. Develops skills in software, information systems, networking, databases, cybersecurity and IT infrastructure for digital organisations.",
+            "careerPath": [
+              "IT Engineer",
+              "Software Developer",
+              "Systems Analyst",
+              "Network Engineer"
+            ],
+            "careers": [
+              "IT and software services",
+              "Enterprise technology",
+              "Digital solutions and infrastructure"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Information Technology",
+              "Computer Science",
+              "Cyber Security",
+              "Data Science"
+            ]
+          }
+        },
+        "B.Tech - Mechanical Engineering": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech. in Mechanical Engineering is a comprehensive degree program. The goal of the mechanical engineering curriculum is to create a flexible undergraduate educational experience in design, mathematics, modeling, computing, management, engineering science, humanities, social sciences and fine arts. Principal study topics include fluid mechanics, thermodynamics & heat transfer, solid mechanics, materials engineering, manufacturing, energy systems, dynamics & control Computer Aided Design (CAD), Computer Integrated Manufacturing (CIM) and others. This broad and flexible program allows students to customize their programs to meet their objectives and particular career goals. Traditional students can prepare for technological careers in industry, graduate school or management.",
+            "careerPath": [
+              "Mechanical Design Engineer",
+              "Production Engineer",
+              "Quality Engineer",
+              "Maintenance Engineer"
+            ],
+            "careers": [
+              "Automotive and manufacturing industries",
+              "Energy and industrial equipment",
+              "Product design and engineering services"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Mechanical Engineering",
+              "Manufacturing Engineering",
+              "Thermal Engineering",
+              "Robotics and Automation"
+            ]
+          }
+        },
+        "B.Tech - Artificial intelligence and future technologies": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech in Artificial Intelligence and Future Technologies programme prepares students for the next wave of technology. Along with a strong foundation in computer science, mathematics and programming, it covers machine learning, deep learning, generative AI, robotics, the Internet of Things, cloud computing and emerging areas such as quantum and immersive technologies. Project-based learning helps students build intelligent solutions for industry and society.",
+            "careerPath": [
+              "AI Engineer",
+              "Robotics and Automation Engineer",
+              "Applied AI Researcher",
+              "Emerging Technology Consultant"
+            ],
+            "careers": [
+              "AI and deep-tech companies",
+              "Robotics, automation and smart manufacturing",
+              "Research labs and technology start-ups"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Artificial Intelligence",
+              "Robotics",
+              "Quantum Computing",
+              "MBA in Technology Management"
+            ]
+          }
+        },
+        "B.Tech - Software product engineering": {
+          "duration": "3 years",
+          "profile": {
+            "overview": "The B.Tech in Software Product Engineering programme trains students to design, build and manage software products from idea to release. It covers programming, software architecture, full-stack and cloud development, DevOps, testing, user experience and product management, with industry projects and agile practices. Graduates are prepared for roles in product companies, startups and software services.",
+            "careerPath": [
+              "Software Product Engineer",
+              "Full Stack Developer",
+              "Product Manager",
+              "DevOps Engineer"
+            ],
+            "careers": [
+              "Software product companies",
+              "SaaS and cloud platforms",
+              "Technology start-ups"
+            ],
+            "higherStudies": [
+              "M.Tech / MS in Software Engineering",
+              "Computer Science",
+              "Cloud Computing",
+              "MBA in Product Management"
+            ]
+          }
+        }
+      }
     },
     "items": [
       {
@@ -371,7 +837,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "B.Tech. in Artificial Intelligence, or Bachelor of Technology in Artificial Intelligence, is a four-year engineering undergraduate degree programme. Artificial Intelligence’s major purpose is to develop an inference engine and knowledge-based systems to solve problems as an expert. Students are taught various computer science languages through which they can communicate with computer machines for the above purposes. The B.Tech. in Artificial Intelligence is aimed at helping students get a strong foundation in Computer Science and artificial intelligence in the first two years of courses. The development of intelligent machines as AI products, intelligent software as computer software, or applications using a combination of machine learning and artificial intelligence techniques will be covered in the next two years of courses.",
           "careerPath": [
             "AI Engineer",
             "Machine Learning Engineer",
@@ -389,7 +855,8 @@
             "Machine Learning",
             "Computer Science"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -402,7 +869,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 3,000",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Artificial Intelligence and Future Technologies programme prepares students for the next wave of technology. Along with a strong foundation in computer science, mathematics and programming, it covers machine learning, deep learning, generative AI, robotics, the Internet of Things, cloud computing and emerging areas such as quantum and immersive technologies. Project-based learning helps students build intelligent solutions for industry and society.",
           "careerPath": [
             "AI Engineer",
             "Robotics and Automation Engineer",
@@ -420,7 +887,8 @@
             "Quantum Computing",
             "MBA in Technology Management"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -433,7 +901,7 @@
         "fees": "₹1,75,000",
         "feesForeign": "USD 2,375",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Biomedical Engineering program integrates engineering principles with medical and biological sciences to develop technologies that improve healthcare and patient outcomes. It covers areas such as medical instrumentation, biomedical devices, biomaterials, medical imaging, biomechanics and healthcare technologies. The program focuses on designing, developing and maintaining medical equipment and systems for diagnosis, treatment and patient monitoring. Students gain technical, analytical and practical skills, preparing them for careers in healthcare technology, medical device industries, hospitals, research and innovation.",
           "careerPath": [
             "Biomedical Engineer",
             "Clinical Engineer",
@@ -451,7 +919,8 @@
             "Medical Imaging",
             "Bioinformatics"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -464,7 +933,7 @@
         "fees": "₹2,00,000",
         "feesForeign": "USD 2,500",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Biotechnology program combines biological sciences with engineering and technology to develop innovative solutions in healthcare, agriculture, food processing and environmental sustainability. It covers key areas such as molecular biology, genetics, microbiology, biochemistry, bioprocess engineering and bioinformatics. The program emphasizes laboratory techniques, research, biomanufacturing and biotechnology applications in real-world challenges.",
           "careerPath": [
             "Biotechnologist",
             "Research Associate",
@@ -482,7 +951,8 @@
             "Bioinformatics",
             "Ph.D. and research programmes"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -495,7 +965,7 @@
         "fees": "₹2,00,000",
         "feesForeign": "USD 2,500",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Biotechnology with specialization in Food Technology combines core biotechnology with the science of food processing, preservation, quality and safety. Students learn microbiology, biochemistry, bioprocess engineering, food chemistry, food packaging and quality control, with hands-on laboratory training. The programme prepares graduates for careers in food and beverage industries, biotech companies, quality assurance and research.",
           "careerPath": [
             "Food Biotechnologist",
             "Quality Assurance Executive",
@@ -513,7 +983,8 @@
             "Food Safety and Quality Management",
             "Ph.D in Food Biotechnology"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -527,7 +998,7 @@
         "isNew": true,
         "feesForeign": "USD 2,500",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Food Technology programme applies engineering and science to the processing, preservation, packaging and safety of food. It covers food chemistry, food microbiology, unit operations, food product development, nutrition and quality management, with practical training in pilot-plant and laboratory settings. Graduates are prepared for roles in food processing industries, quality control, product development and food safety regulation.",
           "careerPath": [
             "Food Technologist",
             "Food Process Engineer",
@@ -545,7 +1016,8 @@
             "Food Safety and Quality Management",
             "MBA in Agri-Business"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -559,7 +1031,7 @@
         "isNew": true,
         "feesForeign": "USD 2,250",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Civil Engineering program focuses on the planning, design, construction and maintenance of infrastructure such as buildings, roads, bridges, dams and transportation systems. It covers core areas including structural engineering, geotechnical engineering, surveying, construction materials, transportation and environmental engineering. The program integrates engineering principles, modern technologies and sustainable construction practices to address real-world infrastructure challenges.",
           "careerPath": [
             "Civil Engineer",
             "Site Engineer",
@@ -577,7 +1049,8 @@
             "Geotechnical Engineering",
             "Transportation Engineering"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -590,7 +1063,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "Computer Science and Engineering is the study of theoretical and practical applications of computers in which the principles of mathematics, engineering, software, hardware etc. are applied. This field of engineering has revolutionized the growth of society for the last few decades and will continue to impact the world in the coming decades due to its technological advancements. It is a highly developing and evolving field and has brought along a lot of job opportunities leading to a surge in demand for computer science professionals. It plays a significant role in many fields such as banking, ecommerce, finance, healthcare, security, logistics and every field that one can think of. Pursuing computer science at the graduation level strengthens any students’ career options and makes a student highly sought after by the IT industry and helps him/her to land into the role of System Engineer, System Analyst, Data Scientist, Data Analyst, Software Programmer, Software Tester, Enterprise Architect or Research Analyst by inculcating the skills to build the future technology.",
           "careerPath": [
             "Software Developer",
             "Systems Engineer",
@@ -608,7 +1081,8 @@
             "Cyber Security",
             "AI and Machine Learning"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -621,7 +1095,7 @@
         "fees": "₹3,00,000",
         "feesForeign": "USD 3,000",
         "profile": {
-          "overview": "",
+          "overview": "Artificial intelligence (AI) is the simulation of human intelligence in robots that have been trained to think and act like humans. The phrase can also refer to any machine that demonstrates human-like characteristics like learning and problem-solving. Artificial intelligence’s finest feature is its ability to reason and take actions that have the best possibility of reaching a certain goal. Machine learning is a subset of artificial intelligence that relates to the concept of computer programs learning from and adapting to new data without the assistance of humans. Deep learning algorithms allow for this autonomous learning by absorbing large volumes of unstructured data, including text, photos, and video. After two decades of Google, social media, and widespread smartphone use, Artificial Intelligence (AI) will be the next Big Thing in technology transformation. Artificial intelligence has found a particular place in people’s homes and daily lives as Smart Home Assistants and smart cities. Artificial intelligence and machine learning are becoming increasingly important in fields such as health care, agriculture, manufacturing, and defense. Amazon Echo and Google Home are popular smart home devices that allow you to perform a range of tasks simply by speaking to them.",
           "careerPath": [
             "AI Engineer",
             "Machine Learning Engineer",
@@ -639,7 +1113,8 @@
             "Computer Science",
             "Robotics"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -652,7 +1127,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "Big Data Analytics is a lucrative and endless cradle of business and informational insight that is eventually directed towards operational excellence in almost all industries and organizations. Harnessing big data technology would allow enterprises to exercise great profits and acquire a competitive edge by excavating voluminous data through modern architectures and technologies. The department offers a B.Tech. in CSE with a specialization in Big Data Analytics to equip students with knowledge and skills in cutting-edge technologies that are embraced by industries. The students are trained in data management, data mining, storage technologies, predictive analytics, machine learning, and deep learning to hone their skillset in big data.",
           "careerPath": [
             "Big Data Engineer",
             "Data Analyst",
@@ -670,7 +1145,8 @@
             "Computer Science",
             "Business Analytics"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -683,7 +1159,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Computer Science and Engineering with specialization in Block Chain Technology combines core computer science with distributed ledger technology. Students learn programming, data structures, networks and security along with cryptography, consensus mechanisms, smart contracts, decentralised applications and blockchain platforms. The programme prepares graduates to build secure, transparent systems for finance, supply chain, healthcare and governance.",
           "careerPath": [
             "Blockchain Developer",
             "Smart Contract Engineer",
@@ -701,7 +1177,8 @@
             "Cyber Security",
             "Distributed Computing"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -714,7 +1191,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "Computer Science and Business Systems (CSBS) attracts many aspirants as the course emphasizes computation, design, and deployment of programming languages, program design, hardware, software, and problem solving skills, with special mention of managerial skills. This course teaches the students to leverage the services and software to transform the raw data into tangible business decisions. The department offers a B.Tech. in Computer Science and Business Systems to develop professionally competent engineers with good business insights. This is an overwhelming career option for today’s technologists.",
           "careerPath": [
             "Business Systems Analyst",
             "Software Developer",
@@ -732,7 +1209,8 @@
             "Information Systems",
             "Technology Management"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -745,7 +1223,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "In today’s digital age, where technology is transforming every aspect of our lives, the need for skilled professionals who can protect our online systems and networks from cyber threats has become paramount. Our program is designed to equip students with the knowledge and skills required to tackle the ever-evolving challenges of cybersecurity. The B.Tech. program in Computer Science and Engineering with Specialization in Cybersecurity is a four-year undergraduate program aimed at providing students with a strong foundation in computer science principles while focusing on the specialized field of cybersecurity. The curriculum has been carefully crafted to blend theoretical knowledge with practical skills, ensuring that students gain a deep understanding of the underlying concepts and are capable of applying them in real-world scenarios.",
           "careerPath": [
             "Cybersecurity Analyst",
             "Security Engineer",
@@ -763,7 +1241,8 @@
             "Computer Science",
             "Digital Forensics"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -776,7 +1255,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "Data science has evolved as one of the most pioneering and in-demand career avenues. This interdisciplinary field amalgamates the deployment of scientific methodologies to transform the knowledge extracted from the data into tangible business insights. The field of Data science covers a very broad spectrum of technologies to facilitate the understanding of technical results from enormous data. The department offers a B.Tech CSE with a specialization in Data Science to facilitate the students development into skilled professionals capable of mining business values from data by leveraging statistical and analytical techniques.",
           "careerPath": [
             "Data Scientist",
             "Data Analyst",
@@ -795,7 +1274,8 @@
             "Cyber Security",
             "AI and Machine Learning"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -808,7 +1288,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Computer Science and Engineering with specialization in Medical Engineering brings together computing and healthcare technology. Along with core computer science, students learn medical imaging, biomedical signal processing, health informatics, AI in healthcare and medical device software. The programme prepares graduates to develop digital solutions for hospitals, diagnostics and the health-tech industry.",
           "careerPath": [
             "Medical Software Engineer",
             "Health Informatics Engineer",
@@ -826,7 +1306,8 @@
             "Medical Imaging",
             "Artificial Intelligence in Healthcare"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -839,7 +1320,7 @@
         "fees": "₹2,75,000",
         "feesForeign": "USD 2,875",
         "profile": {
-          "overview": "",
+          "overview": "Smart City and Automation is the latest buzz world in every part of Universe. It all started with Industrial environment towards monitoring and control action like SCADA. Now with the development of Wireless Sensors, it has become easy to monitor the environment and communicate the data for quick action. The future of IoT has the potential to be limitless. Advances to the industrial internet will be accelerated through increased network agility, integrated artificial intelligence (AI) and the capacity to deploy, automate, orchestrate and secure diverse use cases at hyperscale. We in Department of Networking and Communications have started offering B. Tech in Computer Science and Engineering with specialization in IoT, from the year 2018. This Programme been offered with idea of educating the students with basic knowledge on IoT architecture, IoT Protocols, Wireless Networking, Edge/Fog Computing, Machine Learning with theoretical and practical experience.",
           "careerPath": [
             "IoT Developer",
             "Embedded Systems Engineer",
@@ -857,7 +1338,8 @@
             "Computer Science",
             "Robotics and Automation"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -870,7 +1352,7 @@
         "fees": "₹2,00,000",
         "feesForeign": "USD 2,500",
         "profile": {
-          "overview": "",
+          "overview": "Electronics & Communication Engineering (ECE) is one of the most dynamic and impactful branches of engineering, driving innovation across industries and shaping the future of global technology. At SRM Institute of Science and Technology, the B.Tech ECE program equips students with a strong foundation in electronics, communication systems, embedded technologies, signal processing, and modern communication networks. This discipline plays a vital role in sectors such as telecommunications, healthcare, aerospace, consumer electronics, automation, defence, and smart infrastructure making ECE graduates highly versatile and industry-ready. The curriculum is designed to blend theoretical concepts with hands-on learning, enabling students to solve real-world engineering challenges. Students are trained to address national and global issues related to technology, sustainability, safety, and societal well-being. The program nurtures the ability to create economically viable, socially relevant, and technologically innovative solutions that cater to emerging needs.",
           "careerPath": [
             "Electronics Engineer",
             "Communication Engineer",
@@ -891,7 +1373,8 @@
             "Electronics",
             "Signal processing"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -904,7 +1387,7 @@
         "fees": "₹2,00,000",
         "feesForeign": "USD 2,500",
         "profile": {
-          "overview": "",
+          "overview": "There is an increasing demand of capturing, analyzing, and synthesizing large amount of data sets in a number of application domains such as new scientific discoveries, business applications, policy making, and healthcare etc. As a result, the study of Electronics and Communication Engineering with Specialization in Data science has become essential to cater to the growing need for professionals and researchers to deal with the future challenges. The curriculum of the program focuses on exposing the students to the essentials of applied statistics, applied mathematics, essential electronics and computer science required in the context of data science and its applications with strong emphasis on having hands-on experience with real-world problems.",
           "careerPath": [
             "Data Analyst",
             "Data Scientist",
@@ -922,7 +1405,8 @@
             "AI and Machine Learning",
             "ECE"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -936,7 +1420,7 @@
         "isNew": true,
         "feesForeign": "USD 2,500",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Electronics Engineering (VLSI Design and Technology) focuses on the design and fabrication of integrated circuits. It covers digital and analog electronics, semiconductor devices, CMOS design, HDL programming, FPGA prototyping, physical design and chip verification using industry-standard EDA tools. Graduates are prepared for careers in the semiconductor industry, chip design companies and embedded systems.",
           "careerPath": [
             "VLSI Design Engineer",
             "Physical Design Engineer",
@@ -954,7 +1438,8 @@
             "Microelectronics",
             "MS in Electrical and Computer Engineering"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -967,7 +1452,7 @@
         "fees": "₹1,60,000",
         "feesForeign": "USD 2,300",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Electrical and Electronics Engineering (EEE) program focuses on the generation, transmission, distribution and utilization of electrical energy. It covers key areas such as electrical machines, power systems, power electronics, control systems, circuit design and renewable energy technologies. The program emphasizes practical applications in electrical infrastructure, industrial automation, electric vehicles and smart energy systems. Students develop technical, analytical and problem-solving skills, preparing them for careers in power generation, electrical industries, renewable energy, automation, research and higher education.",
           "careerPath": [
             "Electrical Engineer",
             "Power Systems Engineer",
@@ -985,7 +1470,8 @@
             "Power Electronics",
             "Renewable Energy"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -998,7 +1484,7 @@
         "fees": "₹2,25,000",
         "feesForeign": "USD 2,625",
         "profile": {
-          "overview": "",
+          "overview": "Technological advancements on human life are not complete without the role of Information Technology, along all axes. All-pervading nature of Information Technology is culminated with huge demand for education in the said field. The steady rise in the number of students opting to specialize in Information Technology is a testimony for that. Education in Information Technology imparts the knowledge through which the needs of users within an organizational and societal context can be met. Develops skills in software, information systems, networking, databases, cybersecurity and IT infrastructure for digital organisations.",
           "careerPath": [
             "IT Engineer",
             "Software Developer",
@@ -1016,7 +1502,8 @@
             "Cyber Security",
             "Data Science"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -1029,7 +1516,7 @@
         "fees": "₹1,60,000",
         "feesForeign": "USD 2,300",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech. in Mechanical Engineering is a comprehensive degree program. The goal of the mechanical engineering curriculum is to create a flexible undergraduate educational experience in design, mathematics, modeling, computing, management, engineering science, humanities, social sciences and fine arts. Principal study topics include fluid mechanics, thermodynamics & heat transfer, solid mechanics, materials engineering, manufacturing, energy systems, dynamics & control Computer Aided Design (CAD), Computer Integrated Manufacturing (CIM) and others. This broad and flexible program allows students to customize their programs to meet their objectives and particular career goals. Traditional students can prepare for technological careers in industry, graduate school or management.",
           "careerPath": [
             "Mechanical Design Engineer",
             "Production Engineer",
@@ -1047,7 +1534,8 @@
             "Thermal Engineering",
             "Robotics and Automation"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -1061,7 +1549,7 @@
         "isNew": true,
         "feesForeign": "USD 2,300",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech. in Mechanical Engineering with specialization in Artificial Intelligence and Machine Learning is a comprehensive degree program. The aim of Artificial Intelligence in Mechanical Engineering is to create undergraduates with a broader perspective of analyzing complex data, make accurate decisions and forecast, based on that data. In addition to core mechanical engineering courses, AI, machine learning and deep learning related course were included to make the graduates more professionals in their field of study. Traditional students can be molded with technological careers like AI, ML and Automation skills required for industry. The more interdisciplinary students can utilize this program as a launching pad for professional careers in business or public service.",
           "careerPath": [
             "Smart Manufacturing Engineer",
             "Automation Engineer",
@@ -1079,7 +1567,8 @@
             "AI and Machine Learning",
             "Industrial Engineering"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -1092,7 +1581,7 @@
         "fees": "₹2,25,000",
         "feesForeign": "USD 2,625",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Software Product Engineering programme trains students to design, build and manage software products from idea to release. It covers programming, software architecture, full-stack and cloud development, DevOps, testing, user experience and product management, with industry projects and agile practices. Graduates are prepared for roles in product companies, startups and software services.",
           "careerPath": [
             "Software Product Engineer",
             "Full Stack Developer",
@@ -1110,7 +1599,8 @@
             "Cloud Computing",
             "MBA in Product Management"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -1123,7 +1613,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,800",
         "profile": {
-          "overview": "",
+          "overview": "M.Tech in Computer Science and Engineering is a two-year post-graduate program designed for engineers working in various fields to enhance their knowledge and skills with the latest technology developments in Computer Science and Information Technology and related fields. This course offers advanced knowledge of core fundaments in Data Structures and Algorithms, Computer networking, Database systems, Computer System Architecture, Software Engineering and a wide range of optional subjects involving the latest technologies and tools. One full semester is set aside for doing quality project work, with a research focus. This enhances students’ knowledge and also makes them job-focused.",
           "careerPath": [
             "Software Architect",
             "Research Engineer",
@@ -1139,7 +1629,8 @@
             "Ph.D. in Computer Science",
             "Specialised research in computing and technology"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -1152,7 +1643,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 1,925",
         "profile": {
-          "overview": "",
+          "overview": "The Department of Computer Science and Engineering offers the M. Tech. program in Artificial Intelligence and Machine Learning (AI & ML) to develop highly skilled professionals capable of designing intelligent systems and data-driven solutions for real-world problems. The program focuses on advanced concepts, research methodologies, and practical applications of AI and ML across diverse domains. The curriculum provides in-depth theoretical knowledge and hands-on experience in areas such as machine learning algorithms, deep learning, natural language processing, computer vision, data science, big data analytics, reinforcement learning, and intelligent decision-making systems. Students also gain exposure to ethical AI, responsible data usage, and model interpretability, ensuring socially responsible deployment of intelligent technologies.",
           "careerPath": [
             "AI Research Engineer",
             "Machine Learning Specialist",
@@ -1168,7 +1659,8 @@
             "Ph.D. in AI or Machine Learning",
             "Research in intelligent systems and computational applications"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -1181,7 +1673,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 1,750",
         "profile": {
-          "overview": "",
+          "overview": "The M.Tech in Embedded Systems and VLSI Design programme provides advanced knowledge of embedded hardware and software and integrated circuit design. It covers microcontrollers, real-time operating systems, embedded programming, digital and analog IC design, FPGA and ASIC design flows and verification. Graduates are prepared for careers in semiconductor, electronics and embedded product industries, research and teaching.",
           "careerPath": [
             "Embedded Systems Engineer",
             "VLSI Design Engineer",
@@ -1198,7 +1690,8 @@
             "Research in Microelectronics",
             "Advanced certifications in chip design"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
@@ -1212,7 +1705,7 @@
         "isNew": true,
         "feesForeign": "USD 1,800",
         "profile": {
-          "overview": "",
+          "overview": "The M.Tech in Biotechnology programme offers advanced study in molecular biology, genetic engineering, bioprocess technology, bioinformatics and industrial biotechnology. Students carry out laboratory research and project work using modern instrumentation, preparing them for careers in pharmaceutical and biotech industries, research organisations and academia.",
           "careerPath": [
             "Biotechnologist",
             "Research Scientist",
@@ -1229,7 +1722,8 @@
             "Post-doctoral research",
             "Regulatory Affairs and Clinical Research"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1242,8 +1736,14 @@
         "fees": "₹60,000",
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Commerce program is an undergraduate degree designed to impart analytical skills, financial literacy, business acumen, knowledge of business laws, and taxation. The curriculum aims to prepare students for diverse professional careers in banking, accounting, insurance, and financial management by combining core commerce principles with practical, industry-aligned knowledge.",
+          "careerPath": [
+            "Accountant",
+            "Financial Analyst",
+            "Junior Auditor",
+            "Tax Consultant",
+            "Business Analyst"
+          ],
           "careers": [
             "Accountancy",
             "Finance",
@@ -1253,11 +1753,14 @@
             "Banking and Finance"
           ],
           "higherStudies": [
-            "Master's in Commerce (M.Com.)",
-            "Master's in Business Administration (MBA)",
-            "Professional Certifications"
+            "Master of Commerce (M.Com)",
+            "Master of Business Administration (MBA)",
+            "Chartered Accountancy (CA)",
+            "Cost and Management Accountancy (CMA)",
+            "Company Secretaryship (CS)"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1270,22 +1773,24 @@
         "fees": "₹60,000",
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "The Bachelor of Commerce in Information System and Management is a dynamic undergraduate program designed to cultivate knowledge, technical skills, a positive attitude, and strong ethical values through interactive learning. The program equips students to adapt to rapidly changing business environments, ensuring proficiency in information systems and management.",
+          "careerPath": [
             "IT Manager",
             "Systems Analyst",
             "Project Manager",
             "Business Intelligence Analyst",
-            "Database Administrator",
-            "E-Commerce Specialist"
+            "Database Administrator"
           ],
+          "careers": [],
           "higherStudies": [
             "Master's in Information Systems Management",
             "Master's in Business Administration (MBA) with IT focus",
-            "Professional Certifications"
+            "Master's in Business Analytics",
+            "Master's in Computer Applications (M.C.A.)",
+            "Professional IT & Systems Certifications"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1298,8 +1803,14 @@
         "fees": "₹60,000",
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Commerce in Accounting and Finance is an undergraduate program designed to offer in-depth knowledge in Accounts, Cost Accounting, Financial Management, and Taxation. Beyond technical core subjects, the program fosters broader social awareness and a deeper understanding of accounting and finance within a societal context.",
+          "careerPath": [
+            "Chartered Accountant (CA)",
+            "Certified Public Accountant (CPA)",
+            "Management Accountant",
+            "Forensic Accountant",
+            "Financial Analyst"
+          ],
           "careers": [
             "Accounting",
             "Financial Analysis",
@@ -1309,11 +1820,14 @@
             "Investment Management"
           ],
           "higherStudies": [
-            "Master's in Commerce (M.Com.) with a focus on Accounting and Finance",
+            "Master's in Commerce (M.Com.) with focus on Accounting and Finance",
             "Master's in Business Administration (MBA) with Finance specialization",
-            "Professional Certifications"
+            "Master's in Professional Accounting",
+            "Master's in Finance and Accounting",
+            "Chartered Professional Accountant (CPA) Program"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1326,23 +1840,29 @@
         "fees": "₹60,000",
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
-            "Logistics Executive",
+          "overview": "The Bachelor of Commerce (Honours) in Logistics focuses on supply chain management, freight forwarding, inventory control, and international trade operations. Integrated with core commerce principles, it prepares graduates to streamline global supply chains and manage modern commercial logistics.",
+          "careerPath": [
             "Supply Chain Analyst",
+            "Logistics Executive",
+            "Inventory Control Manager",
+            "Freight Forwarding Specialist",
+            "Procurement Manager"
+          ],
+          "careers": [
             "Warehouse Operations Executive",
             "Transportation Coordinator",
             "Inventory Control Executive",
             "Shipping and Freight Forwarding Executive"
           ],
           "higherStudies": [
-            "Master's in Logistics and Supply Chain Management",
-            "MBA in Logistics and Supply Chain Management",
-            "Master's in International Business",
-            "Master's in Shipping and Port Management"
+            "MBA in Supply Chain & Logistics Management",
+            "M.Sc. in Supply Chain Management",
+            "Master of Commerce (M.Com.)",
+            "Post Graduate Diploma in Logistics & Shipping",
+            "Certified Supply Chain Professional (CSCP)"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1356,27 +1876,24 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "The B.Com. Business Analytics program is a multidisciplinary initiative integrating commerce fundamentals with data science, digital technology, strategic decision-making, and business intelligence. It prepares graduates to become analytically empowered professionals capable of navigating complex digital economies.",
+          "careerPath": [
             "Business Analyst",
             "Operations Analyst",
             "E-commerce or Customer Insights Analyst",
             "Data Analyst",
             "Market Research Analyst"
           ],
+          "careers": [],
           "higherStudies": [
-            "MBA (Master of Business Administration)",
-            "M.Com (Master of Commerce)",
-            "M.Sc. (Finance / Accounting / Business Analytics)",
-            "CA (Chartered Accountant)",
-            "CMA (Cost and Management Accountant)",
-            "CFA (Chartered Financial Analyst)",
-            "ACCA (Association of Chartered Certified Accountants)",
-            "CPA (Certified Public Accountant)",
-            "PGDM (Post Graduate Diploma in Management)"
+            "Master of Business Administration (MBA)",
+            "Master of Commerce (M.Com)",
+            "M.Sc. in Finance / Accounting / Business Analytics",
+            "Chartered Accountant (CA) / Cost and Management Accountant (CMA)",
+            "Chartered Financial Analyst (CFA) / ACCA / CPA"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1390,14 +1907,15 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "The Bachelor of Commerce in International Accounting and Finance provides a comprehensive foundation in accounting principles, global financial management, international taxation, and auditing. It equips students with the expertise needed to excel in international financial environments.",
+          "careerPath": [
             "Financial Analyst",
             "Corporate Financial Manager",
             "International Auditor",
             "Investment Analyst",
-            "Global Tax Consultant",
+            "Global Tax Consultant"
+          ],
+          "careers": [
             "Treasury Analyst",
             "Financial Controller (International)",
             "Risk Management Specialist"
@@ -1406,9 +1924,11 @@
             "Master's in International Finance",
             "Master's in Global Accounting",
             "MBA in Finance",
-            "Chartered Financial Analyst (CFA) Certification"
+            "Chartered Financial Analyst (CFA) Certification",
+            "Certified Public Accountant (CPA) Global Certification"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1422,8 +1942,14 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Commerce in Banking, Financial Services, and Insurance (BFSI) is structured to impart core principles of banking operations, retail banking, risk and recovery management, and FOREX & treasury. The course equips students with practical skills to be productive from day one in the financial sector.",
+          "careerPath": [
+            "Banking and Financial Services Executive",
+            "Insurance Underwriter",
+            "Investment Banking Associate",
+            "Risk Management Specialist",
+            "Wealth Manager"
+          ],
           "careers": [
             "Banking and Financial Services",
             "Insurance",
@@ -1436,9 +1962,11 @@
             "Master's in Banking and Finance",
             "Master's in Financial Services",
             "Chartered Financial Analyst (CFA) Program",
-            "Insurance and Risk Management Courses"
+            "Insurance and Risk Management Courses",
+            "MBA in Finance"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1452,8 +1980,14 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Commerce in Computer Applications merges commerce and IT. It equips students with practical skills in accounting, business principles, and computer programming, preparing graduates for roles in business analysis, software development, and IT consulting.",
+          "careerPath": [
+            "Software Developer",
+            "Web Developer",
+            "Database Administrator",
+            "IT Consultant",
+            "Systems Analyst"
+          ],
           "careers": [
             "Software Development",
             "Web Development",
@@ -1465,9 +1999,12 @@
           "higherStudies": [
             "Master's in Computer Applications (M.C.A.)",
             "Master's in Information Technology",
-            "Professional Certifications (e.g., Oracle Certified Professional, Microsoft Certified Professional)"
+            "MBA in Information Systems",
+            "Master's in Data Science",
+            "Professional IT Certifications (e.g., Oracle / Microsoft)"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1481,8 +2018,14 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Arts in English program focuses on English literature, linguistics, phonetics, creative writing, and literary history. It fosters critical thinking, analytical depth, and advanced communication skills.",
+          "careerPath": [
+            "Content Writer & Blogger",
+            "Copywriter",
+            "Technical Writer",
+            "Public Relations Officer",
+            "Editorial & Publishing Assistant"
+          ],
           "careers": [
             "Journalism",
             "Content Writing and Blogging",
@@ -1494,16 +2037,14 @@
             "Publishing"
           ],
           "higherStudies": [
+            "Master's in English Literature / Creative Writing",
             "Master's in Journalism or Mass Communication",
             "Master's in Digital Marketing or Technical Writing",
-            "Master's in English Literature or Creative Writing",
-            "Master's in Business Administration (MBA) with a Focus on Marketing or Communication",
-            "Master's in Education (M.Ed.)",
-            "Master's in Digital Humanities",
-            "Master's in Public Relations",
-            "Master's in Library and Information Science"
+            "Master of Education (M.Ed.)",
+            "MBA in Marketing or Communication"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1517,8 +2058,14 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Arts in Journalism and Mass Communication focuses on core media concepts, news reporting, broadcast media, public relations, digital journalism, and multimedia production to prepare students for dynamic media careers.",
+          "careerPath": [
+            "News Reporter & Writer",
+            "Digital Media & Online Journalist",
+            "Editorial Executive",
+            "Public Relations (PR) Specialist",
+            "Multimedia Producer"
+          ],
           "careers": [
             "News Reporting and Writing Broadcast Journalism",
             "Digital Media and Online Journalism",
@@ -1532,9 +2079,11 @@
             "Master's in Journalism or Mass Communication",
             "Master's in Public Relations",
             "Master's in Digital Media",
-            "Master's in Communication Studies"
+            "Master's in Communication Studies",
+            "Master's in Film & Media Studies"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1547,14 +2096,15 @@
         "fees": "₹60,000",
         "feesForeign": "USD 1,650",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "The Bachelor of Computer Applications in Data Science blends computer science fundamentals with data analysis, machine learning, and artificial intelligence. It equips students to meet industry demand for data professionals across tech, finance, and healthcare sectors.",
+          "careerPath": [
             "Data Analyst",
             "Machine Learning Engineer",
             "Big Data Engineer",
             "Business Intelligence Analyst",
-            "Data Scientist",
+            "Data Scientist"
+          ],
+          "careers": [
             "Database Administrator",
             "Data Engineer",
             "IoT Data Analyst"
@@ -1562,9 +2112,12 @@
           "higherStudies": [
             "Master's in Data Science",
             "Master's in Machine Learning",
-            "Master's in Big Data Analytics"
+            "Master's in Big Data Analytics",
+            "Master of Computer Applications (MCA)",
+            "M.Sc. in Artificial Intelligence"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1578,14 +2131,16 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "The Bachelor of Computer Applications program provides a solid foundation in software development, programming languages, database management, web development, computer networks, and information security.",
+          "careerPath": [
             "Software Developer",
             "Web Developer",
-            "System Analyst",
+            "Systems Analyst",
             "Database Administrator",
-            "Network Administrator",
+            "Network Administrator"
+          ],
+          "careers": [
+            "System Analyst",
             "IT Consultant",
             "Mobile App Developer",
             "Quality Assurance Analyst"
@@ -1593,11 +2148,12 @@
           "higherStudies": [
             "Master's in Computer Applications (M.C.A.)",
             "Master's in Information Technology (M.I.T.)",
-            "Master's in Business Administration (M.B.A.) in Information Systems",
+            "MBA in Information Systems",
             "Master's in Data Science",
             "Master's in Computer Science"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1610,22 +2166,24 @@
         "fees": "₹60,000",
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "The Bachelor of Science in Computer Science covers theoretical computing foundations and practical experience in hardware, software, and systems development. It prepares graduates to innovate technological solutions for complex computing problems.",
+          "careerPath": [
             "Software Developer",
             "Systems Analyst",
             "Database Administrator",
             "Network Engineer",
-            "Cybersecurity Analyst",
-            "Data Scientist"
+            "Cybersecurity Analyst"
           ],
+          "careers": [],
           "higherStudies": [
             "Master's in Computer Science",
             "Master's in Information Technology",
-            "Master's in Artificial Intelligence"
+            "Master's in Artificial Intelligence",
+            "Master of Computer Applications (MCA)",
+            "M.Sc. in Applied Data Science"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1639,23 +2197,24 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "This program blends core computer science concepts with a specialized focus on protecting digital systems, ethical hacking, network security, and cryptography to defend against cyber threats in connected environments.",
+          "careerPath": [
             "Cybersecurity Analyst",
             "Network Security Engineer",
             "Incident Responder",
             "Security Consultant",
-            "Ethical Hacker",
-            "Security Software Developer"
+            "Ethical Hacker"
           ],
+          "careers": [],
           "higherStudies": [
             "Master's in Cybersecurity",
             "Master's in Information Security",
-            "Certified Information Systems Security Professional (CISSP) Certification",
-            "Certified Ethical Hacker (CEH) Certification"
+            "CISSP Certification Program",
+            "Certified Ethical Hacker (CEH) Professional Certification",
+            "Master's in Computer Science"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1669,27 +2228,24 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "This specialization imparts computing skills alongside advanced training in neural networks, deep learning, natural language processing, and machine learning to design autonomous, intelligent systems.",
+          "careerPath": [
             "AI/ML Engineer",
             "Research Scientist in AI",
             "Computer Vision Engineer",
             "NLP Specialist",
-            "AI Consultant",
-            "Data Scientist with AI Focus"
+            "AI Consultant"
           ],
+          "careers": [],
           "higherStudies": [
             "M.Sc. Artificial Intelligence",
-            "M.Sc Data Science and Analytics",
-            "M.Sc Robotics and Automation",
-            "M.Sc Natural Language Processing (NLP)",
-            "M.Sc. Computational Finance",
-            "M.Sc. Bioinformatics",
-            "M.Sc. Game Design/Virtual Reality",
+            "M.Sc. Data Science and Analytics",
+            "M.Sc. Robotics and Automation",
+            "M.Sc. Natural Language Processing (NLP)",
             "M.Sc. Cybersecurity with AI"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1703,8 +2259,14 @@
         "isNew": true,
         "feesForeign": "USD 1,800",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "This honours program builds a strong computer science foundation, enriched with specialization in Agentic AI, autonomous intelligent agents, multi-agent systems, and cognitive architectures.",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Developer",
+            "Research Analyst",
+            "Intelligent Systems Specialist",
+            "Autonomous Systems / Robotics Specialist"
+          ],
           "careers": [
             "Agentic AI Developer",
             "Artificial Intelligence Engineer",
@@ -1716,13 +2278,14 @@
             "Data Scientist"
           ],
           "higherStudies": [
-            "Master's in Artificial Intelligence",
-            "Master's in Agentic AI and Autonomous Systems",
-            "Master's in Machine Learning",
-            "Master's in Data Science",
-            "Master's in Computer Science"
+            "M.S. in Artificial Intelligence",
+            "Ph.D. in Artificial Intelligence",
+            "M.S. / Ph.D. in Machine Learning",
+            "M.S. / Ph.D. in Robotics",
+            "M.S. / Ph.D. in Cognitive Computing"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1736,23 +2299,24 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "The Bachelor of Science in Visual Communication introduces digital expression techniques, photo/video editing software, animation tools, web design, and advertising strategies for the creative industry.",
+          "careerPath": [
             "Graphic Designer",
             "Visual Communication Specialist",
             "Multimedia Artist",
             "Art Director",
-            "Web Designer",
-            "Branding and Advertising Specialist"
+            "Web Designer"
           ],
+          "careers": [],
           "higherStudies": [
             "Master's in Visual Communication",
             "Master's in Graphic Design",
             "Master's in Multimedia Arts",
-            "Postgraduate Diploma in Advertising"
+            "Postgraduate Diploma in Advertising",
+            "M.Sc. in Film & Media Production"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1766,8 +2330,14 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "This modern interdisciplinary program connects visual communication and digital art with AI tools, generative design, automated digital presentation, and intelligent media content creation.",
+          "careerPath": [
+            "AI Visual Content Creator",
+            "Digital Media Strategist",
+            "Generative AI Designer",
+            "Multimedia Artist",
+            "Creative Technology Director"
+          ],
           "careers": [
             "AI Content Creator",
             "Graphic Designer",
@@ -1776,19 +2346,17 @@
             "Multimedia Designer",
             "Animation and VFX Artist",
             "Motion Graphics Designer",
-            "Film and Video Editor",
-            "Digital Media Strategist"
+            "Film and Video Editor"
           ],
           "higherStudies": [
             "Master's in Visual Communication",
-            "Master's in Artificial Intelligence",
-            "Master's in Multimedia and Animation",
-            "Master's in Digital Media and Communication",
-            "Master's in Film and Television Production",
-            "Master's in Graphic and Communication Design",
-            "Master's in User Experience (UX) and Interaction Design"
+            "Master's in Generative Design & AI",
+            "Master's in Multimedia Arts",
+            "Postgraduate Diploma in Digital Media & AI",
+            "M.Sc. in Creative Technologies"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1802,28 +2370,34 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Science in Psychology focuses on mental sciences, human nature, and behavioral dynamics. It prepares graduates for healthcare, counseling, childcare, and human resources careers.",
+          "careerPath": [
+            "Psychologist Assistant",
+            "Counseling Assistant",
+            "Human Resources Specialist",
+            "Clinical Research Assistant",
+            "Mental Health Advocate"
+          ],
           "careers": [
             "Psychologist",
             "Counseling Psychologist",
-            "Human Resources Specialist",
-            "Clinical Research Assistant",
-            "Mental Health Advocate",
             "School Counselor"
           ],
           "higherStudies": [
             "Master's in Psychology",
             "Master's in Clinical Psychology",
+            "Master's in Counseling Psychology",
+            "Master's in Organizational Psychology",
             "Postgraduate Diploma in Counseling"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Artificial Intelligence and Animation",
-        "eligibility": null,
+        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or Diploma in Engineering) with Computer Science / Mathematics / IT / Visual Arts.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1831,8 +2405,14 @@
         "isNew": true,
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "This specialized science program merges 3D animation, visual effects, and digital modeling with artificial intelligence algorithms to build high-end media, gaming, and interactive content.",
+          "careerPath": [
+            "3D Animator",
+            "AI Graphics Engineer",
+            "VFX Artist",
+            "Game Developer",
+            "Character Modeler"
+          ],
           "careers": [
             "AI Animation Specialist",
             "2D Animation Artist",
@@ -1844,15 +2424,14 @@
             "Game Designer"
           ],
           "higherStudies": [
-            "Master's in Animation and Visual Effects",
-            "Master's in Artificial Intelligence",
-            "Master's in 3D Animation and Computer Graphics",
-            "Master's in Game Design and Development",
-            "Master's in Multimedia Technology",
+            "Master's in Animation & VFX",
+            "Master's in Game Design / Virtual Reality",
+            "M.Sc. in Computer Graphics & AI",
             "Master's in Digital Media Production",
-            "Master's in Visual Communication"
+            "Advanced Diploma in 3D Technologies"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1865,15 +2444,15 @@
         "fees": "₹65,000",
         "feesForeign": "USD 1,475",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "This undergraduate program provides theoretical and practical expertise in hotel management, front office operations, food and beverage service, catering science, and hospitality administration.",
+          "careerPath": [
             "Hotel Manager",
             "Front Office Executive",
             "Food and Beverage (F&B) Manager",
             "Event Coordinator",
             "Catering Manager"
           ],
+          "careers": [],
           "higherStudies": [
             "Master's in Hotel Management (MHM)",
             "MBA in Hospitality Management",
@@ -1881,7 +2460,8 @@
             "Postgraduate Diploma in Culinary Arts",
             "Postgraduate Diploma in Accommodation Operations"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1895,26 +2475,31 @@
         "isNew": true,
         "feesForeign": "USD 1,800",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Science in Financial Technology is an interdisciplinary program integrating finance, economics, data analytics, blockchain, AI, cloud computing, and digital payment systems.",
+          "careerPath": [
+            "Financial Data Analyst",
+            "Digital Banking Officer",
+            "Blockchain Developer",
+            "Product Manager",
+            "Payment Solutions Analyst"
+          ],
           "careers": [
             "FinTech Analyst",
             "Financial Analyst",
             "Digital Banking Executive",
             "Investment Analyst",
             "Banking Operations Executive",
-            "Financial Data Analyst",
             "Payment Operations Executive"
           ],
           "higherStudies": [
-            "Master's in Financial Technology (FinTech)",
-            "MBA in Finance",
-            "MBA in Financial Technology",
-            "Master's in Financial Analytics",
-            "Master's in Banking and Financial Services",
-            "Master's in Business Analytics"
+            "M.S. Fintech",
+            "Masters in Finance (MFin) / Financial Economics",
+            "MS in Data Science / AI / Machine Learning",
+            "MSc in Financial Technology",
+            "Master of Business Administration (MBA)"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1928,7 +2513,7 @@
         "isNew": true,
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "Master of Science in Cyber Security is a two-year degree program designed to explore programming, advanced computer networks, cloud development, and information systems. Throughout the program, you will gain knowledge of key concepts, techniques, and technologies, preparing you to tackle real-world challenges and develop effective systems or solutions. By the end of the course, you will have a solid foundation in both theoretical principles and practical skills, ready to apply your expertise to real-world problems in computer science.",
           "careerPath": [],
           "careers": [
             "Software Developer",
@@ -1943,7 +2528,8 @@
             "Professional Certifications",
             "Master of Business Administration (MBA)"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1957,7 +2543,7 @@
         "isNew": true,
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "Master of Science in Artificial Intelligence and Machine Learning is a two-year degree program designed to explore programming, advanced computer networks, cloud development, and information systems. Throughout the program, you will gain knowledge of key concepts, techniques, and technologies, preparing you to tackle real-world challenges and develop effective systems or solutions. By the end of the course, you will have a solid foundation in both theoretical principles and practical skills, ready to apply your expertise to real-world problems in computer science.",
           "careerPath": [],
           "careers": [
             "Software Developer",
@@ -1972,7 +2558,8 @@
             "Professional Certifications",
             "Master of Business Administration (MBA)"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -1986,7 +2573,7 @@
         "isNew": true,
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "Master of Science in Computer Science with specialization in Full Stack Development is a two-year programme that builds advanced skills in front-end and back-end web development. Students learn modern JavaScript frameworks, server-side programming, databases, APIs, cloud deployment and DevOps practices, along with core computer science subjects. Graduates are prepared to build complete, scalable web applications for industry.",
           "careerPath": [],
           "careers": [
             "Full Stack Developer",
@@ -2001,7 +2588,8 @@
             "Cloud Computing and DevOps certifications",
             "Research in Software Engineering"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2015,7 +2603,7 @@
         "isNew": true,
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "Master of Science in Computer Science is a two-year degree program designed to explore programming, advanced computer networks, cloud development, and information systems. Throughout the program, you will gain knowledge of key concepts, techniques, and technologies, preparing you to tackle real-world challenges and develop effective systems or solutions. By the end of the course, you will have a solid foundation in both theoretical principles and practical skills, ready to apply your expertise to real-world problems in computer science.",
           "careerPath": [],
           "careers": [
             "Software Engineer/Developer",
@@ -2030,7 +2618,8 @@
             "Specialized Master's Programs",
             "MBA in Information Technology Management"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2043,7 +2632,7 @@
         "fees": "₹70,000",
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "Master of Science in Applied Data Science is a two-year degree program aimed at preparing professionals to manage and analyze complex datasets, interpret their content, and communicate the insights and implications effectively to managers and decision-makers. This program equips you with advanced knowledge, techniques, and processes necessary for implementing data science and artificial intelligence solutions.",
           "careerPath": [],
           "careers": [
             "Data Scientist",
@@ -2058,7 +2647,8 @@
             "Specialized Master's Programs",
             "Research Internships"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2072,7 +2662,7 @@
         "isNew": true,
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "Master of Commerce is a two-year degree program designed to provide students with specialized knowledge, along with creative and problem-solving skills, through innovative courses and activities. The program encourages a research-driven culture and supports students in closely examining the flow of capital, taxes, and revenues, while analyzing the interactions between resources, markets, and consumers.",
           "careerPath": [],
           "careers": [
             "Financial Analyst",
@@ -2087,7 +2677,8 @@
             "Professional Certifications",
             "Master of Business Administration (MBA)"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2101,7 +2692,7 @@
         "isNew": true,
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "Master of Commerce in Accounting and Finance is a two-year degree program that offers an advanced, systematic study of finance and accounting, preparing students for research and teaching roles. A key aspect of the course is socially responsible financial management, where students examine the impact of financial decisions on societal well-being, the environment, and company shareholders.",
           "careerPath": [],
           "careers": [
             "Financial Analyst",
@@ -2118,7 +2709,8 @@
             "Certification in Risk Management Assurance (CRMA)",
             "Diploma in International Financial Reporting (DipIFR)"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2131,7 +2723,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 2,000",
         "profile": {
-          "overview": "",
+          "overview": "Master of Computer Applications is a two-year program designed to provide a strong foundation in both theoretical and practical aspects of computer software development. The program emphasizes applying software technology to solve real-world problems in mathematics, computing, networking, and commerce. It offers a comprehensive curriculum that covers fundamental computing concepts and advanced topics.",
           "careerPath": [],
           "careers": [
             "Software Developer/Engineer",
@@ -2149,7 +2741,8 @@
             "Postgraduate Diploma Programs",
             "Networking and Conferences"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2162,7 +2755,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 2,000",
         "profile": {
-          "overview": "",
+          "overview": "Master of Computer Applications with specialization in Generative AI is a comprehensive two-year program designed to equip students with the knowledge and skills to excel in the rapidly evolving field of artificial intelligence. This program offers a deep dive into the theoretical foundations of computer science, combined with hands-on training in the latest advancements in Generative AI.",
           "careerPath": [],
           "careers": [
             "AI/ML Engineer",
@@ -2176,7 +2769,8 @@
             "Master's in Artificial Intelligence",
             "Ph.D. in Artificial Intelligence or Generative Systems"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2188,8 +2782,14 @@
         "level": "UG",
         "fees": "₹50,000",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Commerce in Accounting and Finance is an undergraduate program designed to offer in-depth knowledge in Accounts, Cost Accounting, Financial Management, and Taxation. Beyond technical core subjects, the program fosters broader social awareness and a deeper understanding of accounting and finance within a societal context.",
+          "careerPath": [
+            "Chartered Accountant (CA)",
+            "Certified Public Accountant (CPA)",
+            "Management Accountant",
+            "Forensic Accountant",
+            "Financial Analyst"
+          ],
           "careers": [
             "Accounting",
             "Financial Analysis",
@@ -2199,11 +2799,14 @@
             "Investment Management"
           ],
           "higherStudies": [
-            "Master's in Commerce (M.Com.) with a focus on Accounting and Finance",
+            "Master's in Commerce (M.Com.) with focus on Accounting and Finance",
             "Master's in Business Administration (MBA) with Finance specialization",
-            "Professional Certifications"
+            "Master's in Professional Accounting",
+            "Master's in Finance and Accounting",
+            "Chartered Professional Accountant (CPA) Program"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2215,22 +2818,24 @@
         "level": "UG",
         "fees": "₹50,000",
         "profile": {
-          "overview": "",
-          "careerPath": [],
-          "careers": [
+          "overview": "The Bachelor of Science in Computer Science covers theoretical computing foundations and practical experience in hardware, software, and systems development. It prepares graduates to innovate technological solutions for complex computing problems.",
+          "careerPath": [
             "Software Developer",
             "Systems Analyst",
             "Database Administrator",
             "Network Engineer",
-            "Cybersecurity Analyst",
-            "Data Scientist"
+            "Cybersecurity Analyst"
           ],
+          "careers": [],
           "higherStudies": [
             "Master's in Computer Science",
             "Master's in Information Technology",
-            "Master's in Artificial Intelligence"
+            "Master's in Artificial Intelligence",
+            "Master of Computer Applications (MCA)",
+            "M.Sc. in Applied Data Science"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2242,8 +2847,14 @@
         "level": "UG",
         "fees": "₹80,000",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "This honours program builds a strong computer science foundation, enriched with specialization in Agentic AI, autonomous intelligent agents, multi-agent systems, and cognitive architectures.",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Developer",
+            "Research Analyst",
+            "Intelligent Systems Specialist",
+            "Autonomous Systems / Robotics Specialist"
+          ],
           "careers": [
             "Agentic AI Developer",
             "Artificial Intelligence Engineer",
@@ -2255,13 +2866,14 @@
             "Data Scientist"
           ],
           "higherStudies": [
-            "Master's in Artificial Intelligence",
-            "Master's in Agentic AI and Autonomous Systems",
-            "Master's in Machine Learning",
-            "Master's in Data Science",
-            "Master's in Computer Science"
+            "M.S. in Artificial Intelligence",
+            "Ph.D. in Artificial Intelligence",
+            "M.S. / Ph.D. in Machine Learning",
+            "M.S. / Ph.D. in Robotics",
+            "M.S. / Ph.D. in Cognitive Computing"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
@@ -2273,7 +2885,7 @@
         "level": "PG",
         "fees": "₹70,000",
         "profile": {
-          "overview": "",
+          "overview": "Master of Science in Artificial Intelligence and Machine Learning is a two-year degree program designed to explore programming, advanced computer networks, cloud development, and information systems. Throughout the program, you will gain knowledge of key concepts, techniques, and technologies, preparing you to tackle real-world challenges and develop effective systems or solutions. By the end of the course, you will have a solid foundation in both theoretical principles and practical skills, ready to apply your expertise to real-world problems in computer science.",
           "careerPath": [],
           "careers": [
             "Software Developer",
@@ -2288,7 +2900,8 @@
             "Professional Certifications",
             "Master of Business Administration (MBA)"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -2301,8 +2914,14 @@
         "fees": "₹60,000",
         "feesForeign": "USD 1,600",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Business Administration program provides fundamental training in business management, organizational behavior, marketing, financial principles, human resources, and strategic decision-making to build modern corporate leadership skills.",
+          "careerPath": [
+            "Management Trainee",
+            "Business Development Executive",
+            "Marketing Specialist",
+            "Human Resources Generalist",
+            "Operations Associate"
+          ],
           "careers": [
             "Data Scientist.",
             "Digital Marketer.",
@@ -2313,12 +2932,14 @@
             "Business Consultant"
           ],
           "higherStudies": [
-            "Master of Business Administration (MBA) with Specialization Options (e.g., Finance, Marketing, Human Resource Management)",
-            "Master of Science (M.Sc.) in Business Analytics",
-            "Master of Philosophy (M.Phil.) in Business Administration",
-            "Doctor of Philosophy (Ph.D.) in Business Management"
+            "Master of Business Administration (MBA)",
+            "Post Graduate Diploma in Management (PGDM)",
+            "Master's in Human Resource Management",
+            "Master's in International Business",
+            "Certified Management Accountant (CMA)"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -2331,7 +2952,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 2,175",
         "profile": {
-          "overview": "",
+          "overview": "The MBA @ SRM is a unique experience of participative learning. You will apply the theories learned in the classroom to solve the workplace challenges; learn to collaborate and work effectively in teams across and within functional areas, enhance your communication skills, sharpen critical and analytical thinking, deepen your ethical decision-making in business contexts, and proactively anticipate rapidly changing business challenges in a global economy. You will have the opportunity to build a supportive network of fellow students from different professions, backgrounds, and nationalities. The program is designed to offer in-depth knowledge and hands-on experience through several carefully chiselled modules in each area of Business Administration.",
           "careerPath": [],
           "careers": [
             "General management roles, consulting, strategy roles, leadership positions in finance, operations, HR, and marketing in top companies, including multinational corporations (MNCs) and consulting firms."
@@ -2343,7 +2964,8 @@
             "Six Sigma",
             "Project Management Professional (PMP)."
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -2356,7 +2978,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 2,175",
         "profile": {
-          "overview": "",
+          "overview": "The MBA in Health Care and Hospital Management prepares students to manage hospitals and healthcare organisations. It combines core management subjects such as finance, marketing, human resources and operations with hospital administration, healthcare quality, health economics, medical records and healthcare policy. Graduates are prepared for administrative and leadership roles in hospitals, clinics, health insurance and pharmaceutical companies.",
           "careerPath": [
             "Hospital Administrator",
             "Healthcare Operations Manager",
@@ -2373,7 +2995,8 @@
             "Public Health",
             "Health Economics and Policy"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -2387,7 +3010,7 @@
         "isNew": true,
         "feesForeign": "USD 2,175",
         "profile": {
-          "overview": "",
+          "overview": "The MBA - Business Analytics @ SRM is a designed to handle the current challenges in the Business World. Information is the key to success. This programme starts with the identification of correct data sources, data collection, analysis and application to solve the day-to-day and strategic issues of organisation. For Converting raw data to insights, Real-time cases and data use cases are employed as a part of the pedagogy. Advanced techniques and tools like neural networking, prediction algorithm, and forecasting methods are used for simulating business strategies.",
           "careerPath": [],
           "careers": [
             "Business analyst, data analyst, data scientist, roles in consulting, e-commerce, finance, healthcare, marketing firms, and IT companies."
@@ -2396,7 +3019,8 @@
             "Ph.D. in Business Analytics",
             "Data Science, specialized certifications (e.g., SAS, Tableau, SQL, Google Analytics)."
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "COLLEGE OF MANAGEMENT",
@@ -2408,8 +3032,14 @@
         "level": "UG",
         "fees": "₹50,000",
         "profile": {
-          "overview": "",
-          "careerPath": [],
+          "overview": "The Bachelor of Business Administration program provides fundamental training in business management, organizational behavior, marketing, financial principles, human resources, and strategic decision-making to build modern corporate leadership skills.",
+          "careerPath": [
+            "Management Trainee",
+            "Business Development Executive",
+            "Marketing Specialist",
+            "Human Resources Generalist",
+            "Operations Associate"
+          ],
           "careers": [
             "Data Scientist.",
             "Digital Marketer.",
@@ -2420,12 +3050,14 @@
             "Business Consultant"
           ],
           "higherStudies": [
-            "Master of Business Administration (MBA) with Specialization Options (e.g., Finance, Marketing, Human Resource Management)",
-            "Master of Science (M.Sc.) in Business Analytics",
-            "Master of Philosophy (M.Phil.) in Business Administration",
-            "Doctor of Philosophy (Ph.D.) in Business Management"
+            "Master of Business Administration (MBA)",
+            "Post Graduate Diploma in Management (PGDM)",
+            "Master's in Human Resource Management",
+            "Master's in International Business",
+            "Certified Management Accountant (CMA)"
           ]
-        }
+        },
+        "duration": "3 Years"
       },
       {
         "faculty": "DIPLOMA COURSES",
@@ -2438,12 +3070,13 @@
         "fees": "₹55,000",
         "feesForeign": "USD 1,425",
         "profile": {
-          "overview": "",
+          "overview": "The Diploma program provides hands-on practical skills and fundamental operational knowledge in hotel management, food production, front desk routines, housekeeping, and catering operations.",
           "careerPath": [
-            "Chef / Kitchen Supervisor",
-            "Front Office Executive",
-            "Food and Beverage Executive",
-            "Housekeeping Supervisor"
+            "Assistant Front Office Executive",
+            "F&B Service Steward",
+            "Housekeeping Supervisor",
+            "Catering Assistant",
+            "Culinary Trainee"
           ],
           "careers": [
             "Hotels and resorts",
@@ -2451,9 +3084,11 @@
             "Airlines and institutional catering"
           ],
           "higherStudies": [
-            "B.Sc in Hotel and Hospitality Administration",
-            "Culinary Arts",
-            "Hotel Management"
+            "Bachelor of Hotel Management (BHM)",
+            "B.Sc. in Hotel and Catering Management",
+            "Advanced Diploma in Culinary Arts",
+            "Certificate in Food & Beverage Management",
+            "Certificate in Accommodation Operations"
           ]
         }
       },
@@ -2468,7 +3103,7 @@
         "fees": "₹2,10,000",
         "feesForeign": "USD 2,250",
         "profile": {
-          "overview": "",
+          "overview": "B.Sc. Cardiac Care Technology trains students to assist cardiologists in diagnosing and treating heart disease. Students learn cardiac anatomy and physiology, ECG, echocardiography, stress testing, Holter monitoring and cardiac catheterisation laboratory procedures. The one-year internship gives hands-on clinical experience in hospital cardiology departments.",
           "careerPath": [
             "Cardiac Care Technologist",
             "Cath Lab Technologist",
@@ -2485,7 +3120,8 @@
             "M.Sc Cardiac Care Technology",
             "Hospital Administration"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2498,7 +3134,7 @@
         "fees": "₹1,80,000",
         "feesForeign": "USD 2,100",
         "profile": {
-          "overview": "",
+          "overview": "B.Sc. Cardio Perfusion Technology prepares students to operate heart-lung machines and life-support equipment during open-heart surgery. The programme covers cardiovascular physiology, perfusion techniques, extracorporeal circulation, blood management and critical care support. The one-year internship provides practical training in cardiothoracic operation theatres.",
           "careerPath": [
             "Perfusion Technologist",
             "Cardiopulmonary Bypass Technician",
@@ -2515,7 +3151,8 @@
             "M.Sc Cardiovascular Sciences",
             "Hospital Administration"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2528,7 +3165,7 @@
         "fees": "₹1,30,000",
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Medical Radiology and Imaging Technology programme trains students to perform diagnostic imaging procedures. It covers radiographic anatomy, X-ray, CT, MRI, ultrasound, mammography, radiation physics and radiation safety. The one-year internship provides practical experience in hospital radiology and imaging departments.",
           "careerPath": [
             "Radiographer",
             "CT / MRI Technologist",
@@ -2545,7 +3182,8 @@
             "Medical Imaging",
             "Hospital Administration"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2558,7 +3196,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 1,700",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Medical Laboratory Science programme prepares students to perform laboratory tests that help doctors diagnose and treat disease. It covers clinical biochemistry, haematology, microbiology, pathology, immunology and blood banking, along with laboratory quality management. The one-year internship provides hands-on training in hospital and diagnostic laboratories.",
           "careerPath": [
             "Medical Laboratory Technologist",
             "Clinical Lab Analyst",
@@ -2576,7 +3214,8 @@
             "Microbiology / Biochemistry",
             "Hospital Administration"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2589,7 +3228,7 @@
         "fees": "₹2,10,000",
         "feesForeign": "USD 2,250",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Anaesthesia and Operation Theatre Technology programme trains students to support anaesthetists and surgeons in the operation theatre. It covers anaesthesia equipment and techniques, patient monitoring, sterilisation, surgical procedures and emergency care. The one-year internship provides practical experience in operation theatres and recovery units.",
           "careerPath": [
             "Anaesthesia Technologist",
             "Operation Theatre Technologist",
@@ -2606,7 +3245,8 @@
             "Critical Care Technology",
             "Hospital Administration"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2619,7 +3259,7 @@
         "fees": "₹1,30,000",
         "feesForeign": "USD 1,850",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Physician Associates programme prepares students to work alongside doctors in patient care. It covers clinical medicine, patient assessment, diagnostics, pharmacology, surgery and emergency care, with training in history taking, examination and treatment support. The one-year internship provides clinical experience across hospital departments.",
           "careerPath": [
             "Physician Associate",
             "Clinical Assistant",
@@ -2637,7 +3277,8 @@
             "Hospital Administration",
             "Clinical Research"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2650,7 +3291,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,750",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Dialysis Therapy Technology programme trains students to manage dialysis treatment for patients with kidney disease. It covers renal anatomy and physiology, haemodialysis, peritoneal dialysis, dialysis equipment, water treatment and patient care. The one-year internship provides hands-on training in hospital dialysis units.",
           "careerPath": [
             "Dialysis Technologist",
             "Renal Care Technician",
@@ -2667,7 +3308,8 @@
             "Hospital Administration",
             "Public Health"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2680,7 +3322,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 1,700",
         "profile": {
-          "overview": "",
+          "overview": "B.Sc. Critical Care Technology prepares students to support the care of critically ill patients in intensive care units. It covers critical care equipment, mechanical ventilation, patient monitoring, emergency procedures and infection control. The one-year internship provides practical experience in ICUs and emergency departments.",
           "careerPath": [
             "Critical Care Technologist",
             "ICU Technician",
@@ -2697,7 +3339,8 @@
             "Respiratory Technology",
             "Hospital Administration"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2710,7 +3353,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 1,700",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Optometry programme trains students to examine the eyes, test vision and prescribe corrective lenses. It covers ocular anatomy, optics, refraction, contact lenses, low vision care, binocular vision and eye diseases. The one-year internship provides clinical training in eye hospitals and optical practices.",
           "careerPath": [
             "Optometrist",
             "Contact Lens Specialist",
@@ -2727,7 +3370,8 @@
             "Public Health",
             "Hospital Administration"
           ]
-        }
+        },
+        "duration": "5 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2740,7 +3384,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 1,700",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Emergency Medical Technologist (Paramedics) programme trains students to provide pre-hospital and emergency medical care. It covers basic and advanced life support, trauma care, emergency pharmacology, patient transport and disaster management. The one-year internship provides practical experience in emergency departments and ambulance services.",
           "careerPath": [
             "Emergency Medical Technician",
             "Paramedic",
@@ -2757,7 +3401,8 @@
             "Critical Care Technology",
             "Public Health"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2770,7 +3415,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 1,700",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Nutrition and Dietetics (Honours) programme covers the science of food and nutrition and its role in health and disease. Students learn human nutrition, clinical and therapeutic dietetics, food science, community nutrition and diet planning. The six-month internship provides practical experience in hospitals, wellness centres and the food industry.",
           "careerPath": [
             "Clinical Dietitian",
             "Nutritionist",
@@ -2787,7 +3432,8 @@
             "Public Health Nutrition",
             "Food Science"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2800,7 +3446,7 @@
         "fees": "₹1,00,000",
         "feesForeign": "USD 1,700",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Respiratory Technology programme trains students to assess and treat patients with breathing disorders. It covers respiratory physiology, pulmonary function testing, mechanical ventilation, oxygen and aerosol therapy and airway management. The one-year internship provides practical training in ICUs and pulmonology departments.",
           "careerPath": [
             "Respiratory Therapist",
             "Pulmonary Function Technologist",
@@ -2817,7 +3463,8 @@
             "Critical Care Technology",
             "Hospital Administration"
           ]
-        }
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2830,7 +3477,7 @@
         "fees": "₹1,50,000",
         "feesForeign": "USD 2,000",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Occupational Therapy programme prepares students to help people regain independence in daily life after injury, illness or disability. It covers anatomy, physiology, psychology, rehabilitation techniques, assistive technology and therapy for physical, mental health and developmental conditions. The one-year internship provides clinical training in hospitals and rehabilitation centres.",
           "careerPath": [
             "Occupational Therapist",
             "Paediatric Therapist",
@@ -2848,7 +3495,8 @@
             "M.O.T Neurosciences",
             "M.O.T Musculoskeletal Sciences"
           ]
-        }
+        },
+        "duration": "5 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2861,7 +3509,7 @@
         "fees": "₹1,60,000",
         "feesForeign": "USD 2,050",
         "profile": {
-          "overview": "",
+          "overview": "The Bachelor of Physiotherapy programme trains students to restore movement and function through exercise, manual therapy and electrotherapy. It covers anatomy, physiology, biomechanics, exercise therapy, orthopaedic, neurological, cardiopulmonary and sports physiotherapy. The one-year internship provides clinical experience in hospitals and rehabilitation centres.",
           "careerPath": [
             "Physiotherapist",
             "Sports Physiotherapist",
@@ -2879,7 +3527,8 @@
             "M.P.T Neuroscience",
             "M.P.T Cardio Pulmonary Science"
           ]
-        }
+        },
+        "duration": "5 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2892,7 +3541,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 1,675",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Physiotherapy in Pediatrics and Neonatal Science provides advanced training in the assessment and treatment of infants and children with developmental, neurological and musculoskeletal conditions. Students gain clinical and research skills in paediatric rehabilitation, neonatal care and early intervention.",
           "careerPath": [
             "Paediatric Physiotherapist",
             "Neonatal Rehabilitation Specialist",
@@ -2909,7 +3558,8 @@
             "Research in Paediatric Rehabilitation",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2922,7 +3572,7 @@
         "fees": "₹1,60,000",
         "feesForeign": "USD 1,800",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Physiotherapy in Obstetrics and Gynaecology Science provides advanced training in physiotherapy for women's health. It covers antenatal and postnatal care, pelvic floor rehabilitation, and management of gynaecological and post-surgical conditions, with clinical and research training.",
           "careerPath": [
             "Women's Health Physiotherapist",
             "Antenatal and Postnatal Care Specialist",
@@ -2939,7 +3589,8 @@
             "Research in Women's Health",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2952,7 +3603,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 1,675",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Physiotherapy in Community Rehabilitation prepares physiotherapists to deliver rehabilitation services in community settings. It covers community-based rehabilitation, disability management, geriatric care, occupational health and public health programmes, with field-based clinical training and research.",
           "careerPath": [
             "Community Physiotherapist",
             "Rehabilitation Coordinator",
@@ -2969,7 +3620,8 @@
             "Public Health",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -2982,7 +3634,7 @@
         "fees": "₹1,60,000",
         "feesForeign": "USD 1,800",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Physiotherapy in Musculoskeletal Science provides advanced training in the assessment and treatment of bone, joint, muscle and spine conditions. It covers orthopaedic rehabilitation, manual therapy, sports injuries and post-surgical care, with clinical and research training.",
           "careerPath": [
             "Orthopaedic Physiotherapist",
             "Sports Injury Specialist",
@@ -2999,7 +3651,8 @@
             "Research in Musculoskeletal Rehabilitation",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3012,7 +3665,7 @@
         "fees": "₹1,60,000",
         "feesForeign": "USD 1,800",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Physiotherapy in NeuroScience provides advanced training in the rehabilitation of patients with neurological conditions such as stroke, spinal cord injury, Parkinson's disease and cerebral palsy. Students gain clinical and research skills in neuro-rehabilitation techniques.",
           "careerPath": [
             "Neuro Physiotherapist",
             "Stroke Rehabilitation Specialist",
@@ -3029,7 +3682,8 @@
             "Research in Neuro-rehabilitation",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3042,7 +3696,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 1,675",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Physiotherapy in Cardio Pulmonary Science provides advanced training in the rehabilitation of patients with heart and lung conditions. It covers cardiac rehabilitation, pulmonary rehabilitation, ICU physiotherapy and exercise prescription, with clinical and research training.",
           "careerPath": [
             "Cardio-Pulmonary Physiotherapist",
             "Cardiac Rehabilitation Specialist",
@@ -3059,7 +3713,8 @@
             "Research in Cardio-Pulmonary Rehabilitation",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3072,7 +3727,7 @@
         "fees": "₹1,60,000",
         "feesForeign": "USD 1,800",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Physiotherapy in Sports Science provides advanced training in the prevention, assessment and rehabilitation of sports injuries. It covers sports biomechanics, exercise physiology, injury prevention, performance enhancement and return-to-sport programmes, with clinical and research training.",
           "careerPath": [
             "Sports Physiotherapist",
             "Team Physiotherapist",
@@ -3089,7 +3744,8 @@
             "Sports Medicine",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3102,7 +3758,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 1,675",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Occupational Therapy in Mental Health provides advanced training in occupational therapy for people with psychiatric and psychosocial conditions. It covers mental health assessment, psychosocial rehabilitation, community mental health and therapeutic interventions, with clinical and research training.",
           "careerPath": [
             "Mental Health Occupational Therapist",
             "Psychosocial Rehabilitation Specialist",
@@ -3132,7 +3788,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 1,675",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Occupational Therapy in Neurosciences provides advanced training in occupational therapy for people with neurological conditions. It covers neuro-rehabilitation, cognitive and perceptual retraining, assistive technology and functional independence, with clinical and research training.",
           "careerPath": [
             "Neuro Occupational Therapist",
             "Stroke Rehabilitation Specialist",
@@ -3162,7 +3818,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 1,675",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Occupational Therapy in Musculoskeletal Sciences provides advanced training in occupational therapy for orthopaedic and hand conditions. It covers hand therapy, splinting, ergonomics, work rehabilitation and functional restoration, with clinical and research training.",
           "careerPath": [
             "Hand Therapist",
             "Orthopaedic Occupational Therapist",
@@ -3192,7 +3848,7 @@
         "fees": "₹1,35,000",
         "feesForeign": "USD 1,675",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Occupational Therapy in Paediatrics and Neonatology provides advanced training in occupational therapy for infants and children. It covers developmental assessment, sensory integration, early intervention and therapy for developmental and neurological conditions, with clinical and research training.",
           "careerPath": [
             "Paediatric Occupational Therapist",
             "Sensory Integration Therapist",
@@ -3222,7 +3878,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,550",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Optometry programme provides advanced training in clinical optometry and vision science. It covers advanced refraction, contact lenses, binocular vision, low vision rehabilitation, paediatric optometry and ocular diseases, with clinical practice and research.",
           "careerPath": [
             "Clinical Optometrist",
             "Low Vision Specialist",
@@ -3239,7 +3895,8 @@
             "Research in Vision Science",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3252,7 +3909,7 @@
         "fees": "₹2,50,000",
         "feesForeign": "USD 2,250",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Anaesthesia and Operation Theatre Technology programme provides advanced training in anaesthesia support and operation theatre management. It covers advanced anaesthesia techniques, critical care, OT management, infection control and patient safety, with clinical and research training.",
           "careerPath": [
             "Senior Anaesthesia Technologist",
             "OT Manager",
@@ -3269,7 +3926,8 @@
             "Hospital Administration",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3282,7 +3940,7 @@
         "fees": "₹1,50,000",
         "feesForeign": "USD 1,750",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Dialysis Therapy programme provides advanced training in renal replacement therapy. It covers advanced haemodialysis and peritoneal dialysis, renal transplant care, dialysis unit management and research in nephrology.",
           "careerPath": [
             "Senior Dialysis Technologist",
             "Dialysis Unit Manager",
@@ -3299,7 +3957,8 @@
             "Hospital Administration",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3312,7 +3971,7 @@
         "fees": "₹1,25,000",
         "feesForeign": "USD 1,625",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Medical Radiography and Imaging Technology programme provides advanced training in diagnostic imaging. It covers advanced CT, MRI, interventional radiology, nuclear medicine, imaging quality assurance and radiation protection, with clinical and research training.",
           "careerPath": [
             "Senior Radiographer",
             "CT / MRI Specialist",
@@ -3329,7 +3988,8 @@
             "Hospital Administration",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3342,7 +4002,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,550",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Nutrition and Dietetics programme provides advanced study in clinical nutrition, therapeutic dietetics, community nutrition, sports nutrition and food science. Students gain clinical and research experience, preparing them for roles as clinical dietitians, nutrition consultants and researchers.",
           "careerPath": [
             "Clinical Dietitian",
             "Nutrition Consultant",
@@ -3359,7 +4019,8 @@
             "Public Health",
             "Teaching and research"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3372,7 +4033,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,550",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Medical Laboratory Sciences programme provides advanced training in clinical laboratory diagnostics. It covers advanced clinical biochemistry, haematology, microbiology, molecular diagnostics, immunology and laboratory management, with research training.",
           "careerPath": [
             "Senior Laboratory Scientist",
             "Lab Quality Manager",
@@ -3389,7 +4050,8 @@
             "Clinical Research",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3402,7 +4064,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,550",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Respiratory Technology programme provides advanced training in respiratory care. It covers advanced mechanical ventilation, pulmonary diagnostics, critical care, neonatal and paediatric respiratory care and pulmonary rehabilitation, with clinical and research training.",
           "careerPath": [
             "Senior Respiratory Therapist",
             "Pulmonary Rehabilitation Specialist",
@@ -3419,7 +4081,8 @@
             "Hospital Administration",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3432,7 +4095,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,550",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Advance Care Paramedics programme provides advanced training in emergency and pre-hospital care. It covers advanced life support, trauma management, critical care transport, disaster response and emergency medical services management, with clinical and research training.",
           "careerPath": [
             "Advanced Care Paramedic",
             "Emergency Services Manager",
@@ -3449,7 +4112,8 @@
             "Public Health",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3462,7 +4126,7 @@
         "fees": "₹1,50,000",
         "feesForeign": "USD 1,750",
         "profile": {
-          "overview": "",
+          "overview": "M.Sc. Cardiovascular Sciences (Echocardiography) provides advanced training in cardiac imaging and diagnostics. It covers transthoracic and transoesophageal echocardiography, Doppler studies, stress echo and cardiac haemodynamics, with clinical and research training.",
           "careerPath": [
             "Echocardiographer",
             "Cardiac Sonographer",
@@ -3479,7 +4143,8 @@
             "Research in Cardiac Imaging",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3492,7 +4157,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,550",
         "profile": {
-          "overview": "",
+          "overview": "M.Sc. Perfusion Technology (Cardiothoracic Surgery) provides advanced training in extracorporeal circulation and cardiac surgery support. It covers advanced perfusion techniques, ECMO, mechanical circulatory support, blood conservation and paediatric perfusion, with clinical and research training.",
           "careerPath": [
             "Clinical Perfusionist",
             "ECMO Specialist",
@@ -3509,7 +4174,8 @@
             "Research in Cardiothoracic Care",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
@@ -3522,7 +4188,7 @@
         "fees": "₹1,10,000",
         "feesForeign": "USD 1,550",
         "profile": {
-          "overview": "",
+          "overview": "M.Sc. Critical Care Technology provides advanced training in the care of critically ill patients. It covers advanced ventilation, haemodynamic monitoring, critical care equipment, ICU management and evidence-based critical care, with clinical and research training.",
           "careerPath": [
             "Senior Critical Care Technologist",
             "ICU Coordinator",
@@ -3539,7 +4205,8 @@
             "Hospital Administration",
             "Teaching and academics"
           ]
-        }
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "WORKING PROFESSIONAL PROGRAM",
@@ -3551,7 +4218,7 @@
         "level": "UG",
         "fees": "₹60,000",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Electrical and Electronics Engineering (EEE) program focuses on the generation, transmission, distribution and utilization of electrical energy. It covers key areas such as electrical machines, power systems, power electronics, control systems, circuit design and renewable energy technologies. The program emphasizes practical applications in electrical infrastructure, industrial automation, electric vehicles and smart energy systems. Students develop technical, analytical and problem-solving skills, preparing them for careers in power generation, electrical industries, renewable energy, automation, research and higher education.",
           "careerPath": [
             "Electrical Engineer",
             "Power Systems Specialist",
@@ -3581,7 +4248,7 @@
         "level": "UG",
         "fees": "₹60,000",
         "profile": {
-          "overview": "",
+          "overview": "The B.Tech in Mechanical Engineering program focuses on the design, development, manufacturing and maintenance of mechanical systems and machinery. It covers key areas such as engineering mechanics, thermodynamics, fluid mechanics, manufacturing technology, machine design and robotics. The program emphasizes practical applications in automotive, aerospace, manufacturing, energy and industrial automation sectors. Students develop technical, analytical and problem-solving skills, preparing them for careers in mechanical design, production, quality control, research and advanced manufacturing industries.",
           "careerPath": [
             "Mechanical Engineer",
             "Design Engineer",
@@ -3611,7 +4278,7 @@
         "level": "UG",
         "fees": "₹60,000",
         "profile": {
-          "overview": "",
+          "overview": "Computer Science and Engineering is the study of theoretical and practical applications of computers in which the principles of mathematics, engineering, software, hardware etc. are applied. This field of engineering has revolutionized the growth of society for the last few decades and will continue to impact the world in the coming decades due to its technological advancements. It is a highly developing and evolving field and has brought along a lot of job opportunities leading to a surge in demand for computer science professionals. It plays a significant role in many fields such as banking, ecommerce, finance, healthcare, security, logistics and every field that one can think of. Pursuing computer science at the graduation level strengthens any students’ career options and makes a student highly sought after by the IT industry and helps him/her to land into the role of System Engineer, System Analyst, Data Scientist, Data Analyst, Software Programmer, Software Tester, Enterprise Architect or Research Analyst by inculcating the skills to build the future technology.",
           "careerPath": [
             "Software Developer",
             "Systems Engineer",
@@ -3641,7 +4308,7 @@
         "level": "PG",
         "fees": "₹60,000",
         "profile": {
-          "overview": "",
+          "overview": "M.Tech in Computer Science and Engineering is a two-year post-graduate program designed for engineers working in various fields to enhance their knowledge and skills with the latest technology developments in Computer Science and Information Technology and related fields. This course offers advanced knowledge of core fundaments in Data Structures and Algorithms, Computer networking, Database systems, Computer System Architecture, Software Engineering and a wide range of optional subjects involving the latest technologies and tools. One full semester is set aside for doing quality project work, with a research focus. This enhances students’ knowledge and also makes them job-focused.",
           "careerPath": [
             "Senior Software Developer",
             "Systems Specialist",
@@ -3669,7 +4336,7 @@
         "level": "PG",
         "fees": "₹60,000",
         "profile": {
-          "overview": "",
+          "overview": "The Department of Computer Science and Engineering offers the M. Tech. program in Artificial Intelligence and Machine Learning (AI & ML) to develop highly skilled professionals capable of designing intelligent systems and data-driven solutions for real-world problems. The program focuses on advanced concepts, research methodologies, and practical applications of AI and ML across diverse domains. The curriculum provides in-depth theoretical knowledge and hands-on experience in areas such as machine learning algorithms, deep learning, natural language processing, computer vision, data science, big data analytics, reinforcement learning, and intelligent decision-making systems. Students also gain exposure to ethical AI, responsible data usage, and model interpretability, ensuring socially responsible deployment of intelligent technologies.",
           "careerPath": [
             "AI Engineer",
             "Machine Learning Specialist",
@@ -3697,7 +4364,7 @@
         "level": "PG",
         "fees": "₹60,000",
         "profile": {
-          "overview": "",
+          "overview": "In an increasingly digitized world, safeguarding critical information systems and data infrastructure is paramount. The M.Tech in Cyber Security at SRM Institute of Science and Technology is an advanced postgraduate program engineered to equip future technologists with deep technical expertise in protecting networks, analyzing cyber threats, and handling sophisticated digital forensic investigations. The program bridges advanced theoretical concepts with real-world, hands-on experimentation. The curriculum evolves dynamically alongside emerging cyber threats. Students are exposed to state-of-the-art security analytics, advanced penetration testing, and digital forensics tools, backed by extensive research opportunities. The program features an industry-aligned curriculum continually updated with inputs from global cybersecurity organizations to cover defensive architecture, offensive hacking strategies, and compliance frameworks. Students also gain access to dedicated Networking and Cyber Security laboratories replicating enterprise architectures and live attack-defense environments.",
           "careerPath": [
             "Cybersecurity Specialist",
             "Security Architect",
@@ -3725,7 +4392,7 @@
         "level": "PG",
         "fees": "₹60,000",
         "profile": {
-          "overview": "",
+          "overview": "The Master of Business Administration (MBA) develops managerial, leadership, analytical and entrepreneurial skills. The programme covers key business areas such as finance, marketing, human resources, operations, business analytics and strategic management.",
           "careerPath": [
             "Business Analyst",
             "Marketing Manager",
@@ -4510,7 +5177,10 @@
     "feesForeign (USD, all-inclusive) from client sheet SRM IST TRC INT FEES Final.xlsx (2027-28), Dec 2026. Second-shift and working-professional courses are not in the sheet, so no USD fee.",
     "profile careerPath/careers/higherStudies added Dec 2026: reused from matching Ramapuram courses, new content for Trichy-only courses (Allied Health, Physio/OT, Food Tech, VLSI etc.). Overview left empty.",
     "international section (Dec 2026): same as Ramapuram with Tiruchirappalli campus name, hostel Rs 1,00,000/year (client WhatsApp), Trichy group photo. Concession table and hostel amenities reused from the Ramapuram client brief.",
-    "hero.scholarships (Dec 2026): same as Ramapuram, from client brochure SRM IST 6 pages."
+    "hero.scholarships (Dec 2026): same as Ramapuram, from client brochure SRM IST 6 pages.",
+    "Dec 2026: FLABS UG + BBA + Hotel Management diploma overview, career path (PDF 'placement opportunities' job roles) and higher studies from client PDF FLABS SRMIST_24_COURSES_MASTER_GUIDE; sector list (careers) kept. Lateral-entry profiles reuse the matching main B.Tech course profile, duration 3 years; no lateral fees published.",
+    "Dec 2026: course overviews filled — reused from matching Ramapuram courses where the programme is the same, written new for the rest (allied health, VLSI, food tech, etc.). Lateral entry reuses the main course overview.",
+    "Dec 2026: duration added from section headings / course titles (CET UG 4 yrs, PG 2 yrs, FLABS UG 3 yrs, BBA 3, MBA 2, allied health from title)."
   ],
   "steps": {
     "items": [

@@ -469,7 +469,7 @@ export function LiveCourses({
                                     </p>
                                   </div>
                                   {c.profile && (
-                                    <div className={`mt-3 grid gap-3 sm:grid-cols-2 ${c.profile.careerPath?.length ? "lg:grid-cols-3" : ""}`}>
+                                    <div className={`mt-3 grid gap-3 sm:grid-cols-2 ${[c.profile.careerPath?.length, c.profile.careers.length, c.profile.higherStudies.length].filter(Boolean).length === 3 ? "lg:grid-cols-3" : ""}`}>
                                       {[
                                         { t: "Career path", Icon: UserCog, items: c.profile.careerPath ?? [] },
                                         { t: "Placement opportunities", Icon: Briefcase, items: c.profile.careers },
