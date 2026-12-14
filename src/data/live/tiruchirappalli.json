@@ -4489,7 +4489,8 @@
     "Client update (Nov 2026, \"SRMIST_Trichy_Rankings_Accreditations_2026-27\" and \"nirf- srmist\" docs): Rankings & Accreditations cards rewritten from the briefing – NAAC A++ (CGPA 3.58, second consecutive cycle, valid to June 2031); UGC/MoE Deemed to be University (12 B status kept from the live site); NIRF 2025 University 11 / Engineering 14 / Overall 22; THE WUR 2027 1001–1200 (from 1201–1500 in 2023–24) and THE Impact 2026 301–400; QS WUR 2027 1001–1200 (from 1201–1400); ARWU 2026 901–1000. Old unverifiable lines removed (\"World ranking 1 among 46 Indian universities\", \"SHANGAI Ranking – 2023 World ranking 1 among 15 Indian Universities\", \"regularly gets ranked…\"). Card titles and wording are ours; the briefing marks some items † (re-confirm on the agency site) – none of those († items: NBA, ABET, IET, QS Asia 230, GreenMetric) are used. Highlights tile \"#1 SRM IST Ranked India's No.1 University\" replaced by \"11th – NIRF 2025, University category\"; ARIIA tile now \"2nd in ARIIA 2020\" (briefing: 2nd in 2020, 4th in 2021, the latest edition).",
     "Client feedback (Nov 2026, \"A4 poster.pdf\"): NAAC card logo replaced with the \"NAAC A++ ACCREDITED\" logo cropped from the client poster (low-resolution source; a vector/original file would be sharper).",
     "feesForeign (USD, all-inclusive) from client sheet SRM IST TRC INT FEES Final.xlsx (2027-28), Dec 2026. Second-shift and working-professional courses are not in the sheet, so no USD fee.",
-    "profile careerPath/careers/higherStudies added Dec 2026: reused from matching Ramapuram courses, new content for Trichy-only courses (Allied Health, Physio/OT, Food Tech, VLSI etc.). Overview left empty."
+    "profile careerPath/careers/higherStudies added Dec 2026: reused from matching Ramapuram courses, new content for Trichy-only courses (Allied Health, Physio/OT, Food Tech, VLSI etc.). Overview left empty.",
+    "international section (Dec 2026): same as Ramapuram with Tiruchirappalli campus name, hostel Rs 1,00,000/year (client WhatsApp), Trichy group photo. Concession table and hostel amenities reused from the Ramapuram client brief."
   ],
   "steps": {
     "items": [
@@ -4499,5 +4500,133 @@
       "Upload required documents",
       "Submit Enquiry form"
     ]
+  },
+  "international": {
+    "eyebrow": "International Admissions 2027–28",
+    "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
+    "campus": "SRM Institute of Science and Technology – Tiruchirappalli Campus, Tamil Nadu, India",
+    "rank": "Ranked 11th among universities in India – NIRF 2025 (SRMIST).",
+    "lead": "Discover an affordable pathway to higher education in India through our transparent international fee structure, designed for:",
+    "audiences": [
+      "Foreign passport holders",
+      "Non-Resident Indians (NRI)",
+      "Overseas Citizens of India (OCI)",
+      "NRI-sponsored students"
+    ],
+    "whyHeading": "Why choose SRMIST Tiruchirappalli?",
+    "why": [
+      "Competitive international tuition fees",
+      "Engineering, technology, management, allied health sciences and liberal arts programmes",
+      "Attractive residential fee concessions for eligible international students",
+      "Transparent academic and accommodation charges",
+      "Personalised international admission guidance"
+    ],
+    "hostel": {
+      "heading": "Hostel & Mess Fee Structure",
+      "text": "Comfortable and affordable campus accommodation for students from across the world.",
+      "price": "₹1,00,000 / year",
+      "priceLabel": "International hostel package – Tiruchirappalli",
+      "priceNote": "Including accommodation, mess and applicable amenities.",
+      "amenities": [
+        "3 sharing Air Conditioned Attach Bath rooms",
+        "Mess Facilities",
+        "Laundry",
+        "Gymnasium",
+        "Separate Boys & Girls Hostels",
+        "International Community"
+      ]
+    },
+    "concessions": {
+      "heading": "Scholarships & Concessions",
+      "subheading": "Proposed fee and concession policy – category-wise comparison",
+      "columns": [
+        "NRI",
+        "OCI",
+        "Foreign Nationals",
+        "NRI Sponsored*"
+      ],
+      "rows": [
+        {
+          "label": "Passport",
+          "values": [
+            "Indian",
+            "Foreign",
+            "Foreign",
+            "Indian*"
+          ]
+        },
+        {
+          "label": "OCI card",
+          "values": [
+            "Not applicable",
+            "Required",
+            "Not applicable",
+            "Not applicable*"
+          ]
+        },
+        {
+          "label": "INR payment",
+          "values": [
+            "Yes",
+            "Yes",
+            "No",
+            "Subject to approval*"
+          ]
+        },
+        {
+          "label": "USD payment",
+          "values": [
+            "Yes",
+            "Yes",
+            "Yes",
+            "Subject to approval*"
+          ]
+        },
+        {
+          "label": "Hostel room rent concession",
+          "values": [
+            "40%",
+            "40%",
+            "100%",
+            "Nil*"
+          ],
+          "highlight": true
+        },
+        {
+          "label": "Merit scholarship",
+          "values": [
+            "As per policy",
+            "As per policy",
+            "As per policy",
+            "Subject to policy*"
+          ]
+        }
+      ],
+      "benefits": [
+        {
+          "value": "40%",
+          "title": "NRI & OCI students",
+          "text": "Hostel room rent concession"
+        },
+        {
+          "value": "100%",
+          "title": "Foreign nationals",
+          "text": "Hostel room rent waiver"
+        }
+      ],
+      "payment": "NRI and OCI: INR or USD  |  Foreign nationals: USD only.",
+      "conditions": [
+        "Hostel concessions apply only to room rent. Mess, deposits and other applicable charges are separate.",
+        "Scholarships and hostel concessions are proposed and subject to institutional approval.",
+        "* NRI-sponsored details are provisional and require confirmation before publication."
+      ]
+    },
+    "photo": {
+      "src": "/assets/tiruchirappalli/why/semester-abroad.webp",
+      "alt": "SRMIST Tiruchirappalli students with visiting international faculty at the Office of International Affairs",
+      "width": 1427,
+      "height": 1075
+    },
+    "applicantNote": "Note: Non-Resident Indian (NRI), holders of PIO or OCI card issued by Government of India should apply under International student application form only."
   }
 }

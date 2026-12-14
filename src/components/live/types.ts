@@ -156,6 +156,8 @@ export interface LiveData {
 }
 
 export interface LiveInternational {
+  /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */
+  applicantNote?: string;
   photo?: LiveImg;
   eyebrow: string;
   heading: string;

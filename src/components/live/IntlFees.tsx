@@ -55,10 +55,11 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
             {shown.map((c, i) => {
               const { degree, name } = splitTitle(cleanTitle(c.title));
               return (
-                <tr key={c.title} className={i % 2 ? "bg-surface-alt/60" : "bg-white"}>
+                <tr key={`${c.title}|${c.section ?? ""}`} className={i % 2 ? "bg-surface-alt/60" : "bg-white"}>
                   <td className="px-4 py-2.5 text-ink">
                     {degree && <span className="mr-1.5 font-semibold text-brand">{degree.replace(/\*$/, "")}</span>}
                     {name}
+                    {/second shift/i.test(c.section ?? "") && <span className="ml-1.5 whitespace-nowrap rounded-full bg-surface-alt px-2 py-0.5 text-xs font-semibold text-muted">Second shift</span>}
                   </td>
                   <td className="whitespace-nowrap px-4 py-2.5 text-right font-semibold text-ink">{pick(c)}</td>
                 </tr>
@@ -274,7 +275,7 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
 
 /** Eligibility at a glance: Indian (regular), international applicants and lateral entry. */
 export function EligibilityBlock({ ug, lateral, intl }: { ug?: UgEligibility; lateral?: { eligibility: string }; intl?: LiveInternational }) {
-  const noteLine = ug?.text.find((t) => /^Note:/i.test(t));
+  const noteLine = ug?.text.find((t) => /^Note:/i.test(t)) ?? intl?.applicantNote;
   const regular = ug?.text.filter((t) => t !== noteLine) ?? [];
   return (
     <section id="eligibility" className="scroll-mt-10 bg-white py-12 lg:py-16">
@@ -285,7 +286,7 @@ export function EligibilityBlock({ ug, lateral, intl }: { ug?: UgEligibility; la
         <div className="grid gap-4 lg:grid-cols-3">
           {ug && (
             <article className="rounded-[var(--radius-card)] border border-line bg-white p-5 lg:col-span-2">
-              <h3 className="font-display text-lg text-brand">{ug.heading.charAt(0) + ug.heading.slice(1).toLowerCase()} – B.Tech</h3>
+              <h3 className="font-display text-lg text-brand">Undergraduate eligibility – B.Tech</h3>
               <ul className="mt-3 space-y-2 text-sm leading-relaxed text-ink/85">
                 {regular.map((t) => (
                   <li key={t} className="flex gap-2">

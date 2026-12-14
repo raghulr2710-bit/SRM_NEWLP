@@ -47,6 +47,7 @@ export const ramapuramSite: LiveSiteConfig = {
 
 /** SRMIST Tiruchirappalli – deep ocean blue (live site #0c477f) + amber. */
 export const tiruchirappalliSite: LiveSiteConfig = {
+  intlMenu: true, // client: Home / Programmes / Fee Structure / Eligibility / Apply Now (same as Ramapuram)
   inst: tiruchirappalli,
   data: tiruchirappalliData as unknown as LiveData,
   palette: {
