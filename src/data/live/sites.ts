@@ -19,6 +19,7 @@ import { trpSections } from "@/components/live/sections/trp";
 export const ramapuramSite: LiveSiteConfig = {
   inst: ramapuram,
   data: ramapuramData as unknown as LiveData,
+  intlMenu: true,
   palette: {
     brand: "#0b4fa0",
     brandInk: "#0a1b3d",

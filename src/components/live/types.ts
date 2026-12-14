@@ -59,6 +59,8 @@ export interface LiveData {
   achievements?: { heading: string; intro?: string; stats?: LiveStat[]; itemsHeading?: string; items: { tag?: string; title: string; text: string }[] };
   /** Research & Innovation stat tiles (TRP). */
   research?: { eyebrow?: string; heading: string; intro?: string; stats: (LiveStat & { icon?: string })[] };
+  /** International admissions + fee structure (Ramapuram) */
+  international?: LiveInternational;
   /** Highlight banners rebuilt as text (only if the site has such banners). */
   highlightSlides?: {
     parts: { text: string; big?: boolean; accent?: boolean; value?: number; suffix?: string }[];
@@ -151,4 +153,25 @@ export interface LiveData {
   };
   /** Anything written by us (not on the live site) – listed for review, never rendered. */
   _notes?: string[];
+}
+
+export interface LiveInternational {
+  eyebrow: string;
+  heading: string;
+  campus: string;
+  rank: string;
+  lead: string;
+  audiences: string[];
+  whyHeading: string;
+  why: string[];
+  hostel: { heading: string; text: string; price: string; priceLabel: string; priceNote: string; amenities: string[] };
+  concessions: {
+    heading: string;
+    subheading?: string;
+    columns: string[];
+    rows: { label: string; values: string[]; highlight?: boolean }[];
+    benefits: { value: string; title: string; text: string }[];
+    payment: string;
+    conditions: string[];
+  };
 }

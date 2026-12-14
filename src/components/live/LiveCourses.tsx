@@ -18,6 +18,7 @@ import {
   Ruler,
   Search,
   UserCog,
+  Globe2,
   X,
   type LucideIcon,
 } from "lucide-react";
@@ -37,6 +38,10 @@ export interface LiveCourse {
   /** Optional honours / fourth-year information supplied with the duration. */
   durationNote?: string;
   fees?: string;
+  /** overrides the "Degree Level" tile (e.g. "Postgraduate Diploma") */
+  levelLabel?: string;
+  /** fee for foreign nationals (e.g. "USD 3,000", all-inclusive) */
+  feesForeign?: string;
   /** marked "New Course" in the client's course & fee list */
   isNew?: boolean;
   /** overrides the degree chip derived from the title (e.g. "B.Tech – Lateral Entry") */
@@ -80,6 +85,7 @@ const ICON = (f: string): LucideIcon =>
                   : /UNDER ?GRAD|\bUG\b|BACHELOR/.test(f)
                     ? Layers
                     : UserCog;
+export const facultyLabel = (f: string) => label(f);
 const label = (f: string) =>
   f === LATERAL
     ? "Lateral Entry"
@@ -94,7 +100,7 @@ const label = (f: string) =>
         .replace("And", "and");
 
 /** "B.Tech - Civil Engineering" → { degree: "B.Tech", name: "Civil Engineering" } (display only; source text unchanged). */
-function splitTitle(t: string) {
+export function splitTitle(t: string) {
   const m = t.match(/^(.+?)\s+[-–]\s+(.+)$/);
   if (m && m[1].length <= 22) return { degree: m[1].trim(), name: m[2].trim() };
   const first = t.split(" ")[0];
@@ -432,14 +438,15 @@ export function LiveCourses({
                               {isOpen && (
                                 <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
                                   {(c.duration || c.fees) && (
-                                    <dl className="mt-3 grid gap-2.5 sm:grid-cols-3">
+                                    <dl className={`mt-3 grid gap-2.5 ${c.feesForeign ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-3"}`}>
                                       {[
-                                        { t: "Degree Level", v: LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
+                                        { t: "Degree Level", v: c.levelLabel ?? LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
                                         { t: "Duration", v: c.duration, Icon: Clock },
                                         { t: "Fees", v: c.fees, Icon: IndianRupee },
+                                        { t: "Foreign Nationals", v: c.feesForeign, note: "All-inclusive", Icon: Globe2 },
                                       ]
                                         .filter((m) => m.v)
-                                        .map(({ t, v, Icon }) => (
+                                        .map(({ t, v, Icon, note }: { t: string; v?: string; Icon: LucideIcon; note?: string }) => (
                                           <div key={t} className="flex items-start gap-3 rounded-xl border border-line bg-white p-3 shadow-[0_1px_2px_rgba(10,20,50,0.04)]">
                                             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[var(--hl)] text-brand-ink">
                                               <Icon aria-hidden="true" className="h-[1.125rem] w-[1.125rem]" />
@@ -447,6 +454,7 @@ export function LiveCourses({
                                             <span className="min-w-0">
                                               <dt className="font-display text-sm font-semibold text-brand">{t}</dt>
                                               <dd className="mt-0.5 text-sm font-medium capitalize text-ink">{v}</dd>
+                                              {note && <dd className="text-xs text-muted">{note}</dd>}
                                             </span>
                                           </div>
                                         ))}

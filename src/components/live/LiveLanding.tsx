@@ -16,7 +16,9 @@ import type { Rgb } from "./HalfGlobe";
 import { d, Heading, Pic, type Img } from "./parts";
 import { defaultSections } from "./sections/default";
 import type { SectionSet } from "./sections/types";
-import { ScrollProgress, SectionTabs } from "./LiveMotion";
+import { ScrollProgress, SectionTabs, type TabItem } from "./LiveMotion";
+import { EligibilityBlock, IntlFees } from "./IntlFees";
+import { FEE_TABS, FEES_TAB_EVENT } from "./feeTabs";
 
 
 /** Per-institution identity: palette, hero visual, globe. Content lives in LiveData. */
@@ -63,6 +65,8 @@ export interface LiveSiteConfig {
   courseWording?: { one: string; many: string; group: string };
   /** course cards: same small title size for every name, no grey footer, button on the left */
   compactCourseCards?: boolean;
+  /** Replace the section tab bar with the client's menu: Home / Programmes / Fee Structure ▾ / Eligibility / Apply Now. */
+  intlMenu?: boolean;
   /** Section tab bar colour (default: brand). */
   tabsTone?: "brand" | "hl";
   /** Campus-specific section designs (fallback: default design). */
@@ -102,7 +106,15 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
     admission: !!(live.steps?.items.length || live.madeSimple?.items.length),
     faqs: !!live.faqs?.items.length,
   };
-  const tabs = [
+  const intlMenu = site.intlMenu && !!live.international;
+  const menuTabs: TabItem[] = [
+    { id: "top", label: "Home", icon: "Home" },
+    { id: "offer", label: "Programmes", icon: "BookOpen" },
+    { id: "fees", label: "Fee Structure", icon: "Wallet", children: FEE_TABS.map((t) => ({ id: `fees-${t.id}`, label: t.label, target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })) },
+    { id: "eligibility", label: "Eligibility", icon: "ClipboardCheck" },
+    { id: ENQUIRY_ANCHOR, label: "Apply Now", icon: "Send", cta: true },
+  ];
+  const tabs = intlMenu ? menuTabs : [
     has.why && { id: "why", label: live.meta.whyLabel, icon: "Sparkles" },
     { id: "offer", label: "Programmes", icon: "BookOpen" },
     has.placements && { id: "placements", label: "Placements", icon: "Briefcase" },
@@ -113,7 +125,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
     has.admission && { id: "admission", label: "Admission", icon: "ClipboardList" },
     has.faqs && { id: "faqs", label: "FAQs", icon: "HelpCircle" },
     { id: "contact", label: "Contact", icon: "MapPin" },
-  ].filter(Boolean) as { id: string; label: string; icon: string }[];
+  ].filter(Boolean) as TabItem[];
   const theme: ThemeTokens = {
     ...inst.theme,
     brand: pal.brand,
@@ -326,12 +338,14 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                     {phone.display}
                   </PhoneLink>
                 )}
+                {!intlMenu && (
                 <a
                   href="#top"
                   className={`inline-flex min-h-10 items-center whitespace-nowrap rounded-[var(--btn-radius,var(--radius-card))] px-4 text-sm font-semibold transition-colors ${site.tabsTone === "hl" ? "bg-brand text-white hover:bg-brand-ink" : "bg-[var(--hl)] text-brand-ink hover:bg-[var(--hl-deep)]"}`}
                 >
                   Register Now
                 </a>
+                )}
               </>
             }
           />
@@ -350,6 +364,9 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
               </div>
             </div>
           </section>
+
+          {live.international && <IntlFees data={live.international} items={live.programmes.items as LiveCourse[]} />}
+          {intlMenu && <EligibilityBlock ug={ug} lateral={lateral} intl={live.international} />}
 
           {live.stats1?.length ? <S.stats1 {...sp} /> : null}
           {has.placements && <S.placements {...sp} />}

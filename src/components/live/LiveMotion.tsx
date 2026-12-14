@@ -16,10 +16,10 @@ import { Children, useCallback, useEffect, useRef, useState, type CSSProperties,
 import { AnimatePresence, LayoutGroup, motion, useReducedMotion, useScroll, useSpring } from "motion/react";
 import { Counter } from "@/components/common/Counter";
 import { VideoEmbed } from "@/components/common/VideoEmbed";
-import { ArrowLeft, ArrowRight, Award, BadgeCheck, BookOpen, Briefcase, Building2, Calendar, Camera, ClipboardList, FlaskConical, Globe2, GraduationCap, HelpCircle, Hourglass, MapPin, Medal, MessageSquareQuote, Quote, Search, Star, Trophy, Users, PlayCircle, Send, Smartphone, Sparkles, Upload, UserPlus, type LucideIcon } from "lucide-react";
+import { ArrowLeft, ArrowRight, Award, ChevronDown, ClipboardCheck, Home, Wallet, BadgeCheck, BookOpen, Briefcase, Building2, Calendar, Camera, ClipboardList, FlaskConical, Globe2, GraduationCap, HelpCircle, Hourglass, MapPin, Medal, MessageSquareQuote, Quote, Search, Star, Trophy, Users, PlayCircle, Send, Smartphone, Sparkles, Upload, UserPlus, type LucideIcon } from "lucide-react";
 
 const STEP_ICON_SET: Record<string, LucideIcon> = { UserPlus, Smartphone, ClipboardList, Upload, Send, BookOpen, Search, Users, BadgeCheck };
-const TAB_ICONS: Record<string, LucideIcon> = { Award, BookOpen, Briefcase, Building2, Camera, ClipboardList, Globe2, HelpCircle, MapPin, PlayCircle, Sparkles };
+const TAB_ICONS: Record<string, LucideIcon> = { Award, ChevronDown, ClipboardCheck, Home, Wallet, Send, BookOpen, Briefcase, Building2, Camera, ClipboardList, Globe2, HelpCircle, MapPin, PlayCircle, Sparkles };
 
 export function ScrollProgress() {
   const { scrollYProgress } = useScroll();
@@ -27,12 +27,22 @@ export function ScrollProgress() {
   return <motion.div aria-hidden="true" style={{ scaleX }} className="fixed inset-x-0 top-0 z-[60] h-[3px] origin-left bg-accent" />;
 }
 
+export type TabItem = {
+  id: string;
+  label: string;
+  icon: string;
+  /** dropdown entries; each scrolls to `target` and fires `event` with `detail` */
+  children?: { id: string; label: string; target: string; event?: string; detail?: string }[];
+  /** call-to-action pill (e.g. Apply Now) – not part of scroll-spy */
+  cta?: boolean;
+};
+
 export function SectionTabs({
   items,
   tone = "brand",
   aside,
 }: {
-  items: { id: string; label: string; icon: string }[];
+  items: TabItem[];
   /** bar colour: brand (default) or the highlight colour */
   tone?: "brand" | "hl";
   /** right-hand slot (desktop): e.g. helpline + register – the bar is the only sticky band */
@@ -44,9 +54,45 @@ export function SectionTabs({
   const wrap = useRef<HTMLDivElement>(null);
   /** While a tab-click jump is in flight, ignore scroll-spy so the highlight doesn't flicker through sections. */
   const jumping = useRef<number | null>(null);
+  const [menu, setMenu] = useState<{ id: string; left: number; top: number } | null>(null);
 
   useEffect(() => {
-    const els = items.map((i) => document.getElementById(i.id)).filter(Boolean) as HTMLElement[];
+    if (!menu) return;
+    const close = () => setMenu(null);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+    const onDown = (e: PointerEvent) => {
+      const t = e.target as HTMLElement;
+      if (!t.closest("[data-tab-menu]") && !t.closest(`[data-tab="${menu.id}"]`)) close();
+    };
+    window.addEventListener("scroll", close, { passive: true });
+    window.addEventListener("resize", close);
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("pointerdown", onDown);
+    return () => {
+      window.removeEventListener("scroll", close);
+      window.removeEventListener("resize", close);
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("pointerdown", onDown);
+    };
+  }, [menu]);
+
+  /** smooth jump to an element, landing just under this sticky bar */
+  const jump = (id: string, spyId: string) => {
+    const target = document.getElementById(id);
+    if (!target) return false;
+    const offset = (wrap.current?.offsetHeight ?? 56) + 12;
+    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    setActive(spyId);
+    if (jumping.current) window.clearTimeout(jumping.current);
+    jumping.current = window.setTimeout(() => (jumping.current = null), 1200);
+    window.scrollTo({ top, behavior: reduce ? "auto" : "smooth" });
+    history.replaceState(null, "", `#${id}`);
+    return true;
+  };
+
+  useEffect(() => {
+    const els = items.filter((i) => !i.cta).map((i) => document.getElementById(i.id)).filter(Boolean) as HTMLElement[];
     const io = new IntersectionObserver(
       (entries) => {
         const v = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
@@ -72,9 +118,45 @@ export function SectionTabs({
       <LayoutGroup>
         <div className="container-x flex items-center gap-3">
         <div ref={bar} className="no-scrollbar flex min-w-0 flex-1 gap-1 overflow-x-auto py-2">
-          {items.map(({ id, label, icon }) => {
+          {items.map(({ id, label, icon, children, cta }) => {
             const on = active === id;
             const Icon = TAB_ICONS[icon] ?? Sparkles;
+            if (cta)
+              return (
+                <a
+                  key={id}
+                  href={`#${id}`}
+                  data-tab={id}
+                  onClick={(e) => {
+                    if (jump(id, active)) e.preventDefault();
+                  }}
+                  className={`inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full px-4 text-sm font-bold transition-colors ${hl ? "bg-brand text-white hover:bg-brand-ink" : "bg-[var(--hl)] text-brand-ink hover:bg-[var(--hl-deep)]"}`}
+                >
+                  <Icon aria-hidden="true" className="h-4 w-4" />
+                  {label}
+                </a>
+              );
+            if (children?.length)
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  data-tab={id}
+                  aria-haspopup="menu"
+                  aria-expanded={menu?.id === id}
+                  onClick={(e) => {
+                    if (menu?.id === id) return setMenu(null);
+                    const rc = e.currentTarget.getBoundingClientRect();
+                    setMenu({ id, left: Math.max(8, Math.min(rc.left, window.innerWidth - 288)), top: rc.bottom + 6 });
+                  }}
+                  className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full px-4 text-sm font-semibold transition-colors ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
+                >
+                  {on && <motion.span layoutId="section-tab" className={`absolute inset-0 -z-10 rounded-full ${hl ? "bg-brand" : "bg-[var(--hl)]"}`} transition={{ type: "spring", stiffness: 420, damping: 36 }} />}
+                  <Icon aria-hidden="true" className={`h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
+                  {label}
+                  <ChevronDown aria-hidden="true" className={`h-4 w-4 transition-transform ${menu?.id === id ? "rotate-180" : ""}`} />
+                </button>
+              );
             return (
               <a
                 key={id}
@@ -82,18 +164,8 @@ export function SectionTabs({
                 data-tab={id}
                 aria-current={on ? "location" : undefined}
                 onClick={(e) => {
-                  const target = document.getElementById(id);
-                  if (!target) return;
-                  e.preventDefault();
                   // land exactly under this tab bar (the only sticky band once scrolled)
-                  const offset = (wrap.current?.offsetHeight ?? 56) + 12;
-                  const top = target.getBoundingClientRect().top + window.scrollY - offset;
-                  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-                  setActive(id);
-                  if (jumping.current) window.clearTimeout(jumping.current);
-                  jumping.current = window.setTimeout(() => (jumping.current = null), 1200);
-                  window.scrollTo({ top, behavior: reduce ? "auto" : "smooth" });
-                  history.replaceState(null, "", `#${id}`);
+                  if (jump(id, id)) e.preventDefault();
                 }}
                 className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full px-4 text-sm font-semibold transition-colors ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
               >
@@ -107,6 +179,33 @@ export function SectionTabs({
         {aside && <div className="hidden shrink-0 items-center gap-3 lg:flex">{aside}</div>}
         </div>
       </LayoutGroup>
+      {menu && (
+        <div data-tab-menu role="menu" style={{ left: menu.left, top: menu.top }} className="fixed z-50 w-72 overflow-hidden rounded-xl border border-line bg-white py-1.5 shadow-[0_24px_50px_-20px_rgba(8,15,40,0.45)]">
+          {items
+            .find((i) => i.id === menu.id)
+            ?.children?.map((c) => (
+              <a
+                key={c.id}
+                role="menuitem"
+                href={`#${c.id}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  setMenu(null);
+                  if (c.event) window.dispatchEvent(new CustomEvent(c.event, { detail: c.detail }));
+                  const spy = menu.id;
+                  // after the menu unmounts, or Chromium drops the smooth scroll
+                  window.setTimeout(() => {
+                    jump(c.target, spy);
+                    history.replaceState(null, "", `#${c.id}`);
+                  }, 30);
+                }}
+                className="block px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-brand-soft hover:text-brand focus-visible:bg-brand-soft"
+              >
+                {c.label}
+              </a>
+            ))}
+        </div>
+      )}
     </div>
   );
 }
