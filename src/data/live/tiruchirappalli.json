@@ -17,6 +17,25 @@
       "alt": "Smiling student with a laptop and backpack",
       "width": 1000,
       "height": 1000
+    },
+    "scholarships": {
+      "heading": "Scholarships for deserving NRI / OCI / PIO students",
+      "items": [
+        {
+          "value": "40%",
+          "title": "Founders Merit Scholarship",
+          "text": "For NRI / OCI / PIO students, based on Grade 12 marks. Eligibility: Score 70% and above in PCM / PCB."
+        },
+        {
+          "value": "65%",
+          "title": "Economic Scholarship",
+          "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
+        },
+        {
+          "title": "2000+ students every year",
+          "text": "Every year 2000+ students avail themselves of various scholarships."
+        }
+      ]
     }
   },
   "logo": {
@@ -4490,7 +4509,8 @@
     "Client feedback (Nov 2026, \"A4 poster.pdf\"): NAAC card logo replaced with the \"NAAC A++ ACCREDITED\" logo cropped from the client poster (low-resolution source; a vector/original file would be sharper).",
     "feesForeign (USD, all-inclusive) from client sheet SRM IST TRC INT FEES Final.xlsx (2027-28), Dec 2026. Second-shift and working-professional courses are not in the sheet, so no USD fee.",
     "profile careerPath/careers/higherStudies added Dec 2026: reused from matching Ramapuram courses, new content for Trichy-only courses (Allied Health, Physio/OT, Food Tech, VLSI etc.). Overview left empty.",
-    "international section (Dec 2026): same as Ramapuram with Tiruchirappalli campus name, hostel Rs 1,00,000/year (client WhatsApp), Trichy group photo. Concession table and hostel amenities reused from the Ramapuram client brief."
+    "international section (Dec 2026): same as Ramapuram with Tiruchirappalli campus name, hostel Rs 1,00,000/year (client WhatsApp), Trichy group photo. Concession table and hostel amenities reused from the Ramapuram client brief.",
+    "hero.scholarships (Dec 2026): same as Ramapuram, from client brochure SRM IST 6 pages."
   ],
   "steps": {
     "items": [
