@@ -156,6 +156,7 @@ export interface LiveData {
 }
 
 export interface LiveInternational {
+  photo?: LiveImg;
   eyebrow: string;
   heading: string;
   campus: string;

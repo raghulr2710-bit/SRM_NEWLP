@@ -7,14 +7,16 @@
  * The tab bar's "Fee Structure" dropdown opens a tab via the "lp:fees-tab" event or a #fees-<tab> hash.
  */
 
+import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
-import { BadgeCheck, BedDouble, CheckCircle2, Dumbbell, Globe2, GraduationCap, IndianRupee, Shirt, Soup, Trophy, Users, type LucideIcon } from "lucide-react";
+import { BadgeCheck, BedDouble, Dumbbell, Globe2, GraduationCap, Headset, House, IndianRupee, MapPin, ReceiptText, Shirt, Soup, Trophy, Users, Wallet, type LucideIcon } from "lucide-react";
 import type { LiveInternational } from "./types";
 import { facultyLabel, splitTitle, type LiveCourse, type UgEligibility } from "./LiveCourses";
 import { Heading } from "./parts";
 import { FEE_TABS, FEES_TAB_EVENT, type FeeTab } from "./feeTabs";
 
 
+const WHY_ICONS: LucideIcon[] = [Wallet, GraduationCap, House, ReceiptText, Headset];
 const AMENITY_ICONS: LucideIcon[] = [BedDouble, Soup, Shirt, Dumbbell, Users, Globe2];
 const cleanTitle = (t: string) => t.replace(/\s*\((Duration[^)]*)\)\s*$/i, "").replace(/\s*\(Duration[^)]*\)/i, "");
 
@@ -93,45 +95,66 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
 
   const c = data.concessions;
   return (
-    <section id="fees" className="scroll-mt-10 bg-surface-alt py-12 lg:py-16">
-      <div className="container-x">
-        {/* ---------- international admissions intro ---------- */}
-        <div className="relative isolate overflow-hidden rounded-[var(--radius-card)] bg-brand-ink p-6 text-white sm:p-8 lg:p-10">
-          <span aria-hidden="true" className="absolute inset-x-0 bottom-0 -z-10 h-1.5 bg-[var(--hl)]" />
-          <span aria-hidden="true" className="absolute -right-24 -top-24 -z-10 h-72 w-72 rounded-full bg-white/5" />
-          <div className="grid gap-8 lg:grid-cols-[1.15fr_1fr] lg:gap-12">
-            <div>
+    <section id="fees" className="scroll-mt-10 bg-surface-alt pb-12 lg:pb-16">
+        {/* ---------- international admissions intro: content + student photo, reasons row ---------- */}
+        <div className="relative isolate overflow-hidden bg-brand-ink text-white">
+          <span aria-hidden="true" className="absolute inset-x-0 bottom-0 z-10 h-1.5 bg-[var(--hl)]" />
+          <div className="grid lg:grid-cols-[1.25fr_1fr]">
+            {/* photo first on mobile, right column on desktop */}
+            {data.photo && (
+              <div className="relative order-first aspect-[4/3] sm:aspect-[16/10] lg:order-last lg:aspect-auto lg:min-h-[36rem]">
+                <Image src={data.photo.src} alt={data.photo.alt} fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover object-[50%_22%]" />
+                <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-brand-ink to-transparent lg:hidden" />
+              </div>
+            )}
+            <div className="relative px-5 py-8 sm:p-8 lg:py-14 lg:pr-12 lg:pl-[max(2rem,calc((100vw-1440px)/2+2.5rem))]">
+              <span aria-hidden="true" className="absolute -left-24 -top-24 -z-10 h-72 w-72 rounded-full bg-white/5" />
               <p className="inline-flex items-center gap-2 rounded-full bg-[var(--hl)] px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-ink">
                 <Globe2 aria-hidden="true" className="h-3.5 w-3.5" /> {data.eyebrow}
               </p>
-              <h2 className="mt-4 font-display text-2xl leading-tight text-white sm:text-3xl lg:text-[2.25rem]">{data.heading}</h2>
-              <p className="mt-3 text-sm text-white/80 sm:text-base">{data.campus}</p>
-              <p className="mt-4 inline-flex items-start gap-2 rounded-xl bg-white/10 px-3.5 py-2.5 text-sm font-semibold text-white">
+              <h2 className="mt-5 font-display text-[1.75rem] leading-[1.15] text-white sm:text-4xl lg:text-[2.6rem]">
+                {data.heading.split(/(?<=\.)\s+/).map((part, i) => (
+                  <span key={i} className={`block ${i === 1 ? "text-[var(--hl)]" : ""}`}>{part}</span>
+                ))}
+              </h2>
+              <p className="mt-4 flex items-start gap-2 text-sm text-white/80 sm:text-base">
+                <MapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[var(--hl)]" /> {data.campus}
+              </p>
+              <p className="mt-4 inline-flex items-start gap-2.5 rounded-xl bg-white/10 px-3.5 py-2.5 text-sm font-semibold text-white">
                 <Trophy aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[var(--hl)]" /> {data.rank}
               </p>
-              <p className="mt-5 text-sm leading-relaxed text-white/85 sm:text-base">{data.lead}</p>
-              <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+              <p className="mt-6 text-sm leading-relaxed text-white/85 sm:text-base">{data.lead}</p>
+              <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
                 {data.audiences.map((a) => (
-                  <li key={a} className="flex items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-sm font-medium">
-                    <BadgeCheck aria-hidden="true" className="h-4 w-4 shrink-0 text-[var(--hl)]" /> {a}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="rounded-2xl bg-white p-5 text-ink sm:p-6">
-              <h3 className="font-display text-lg text-brand">{data.whyHeading}</h3>
-              <ul className="mt-4 space-y-3">
-                {data.why.map((w) => (
-                  <li key={w} className="flex gap-3 text-sm leading-relaxed">
-                    <CheckCircle2 aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-brand" />
-                    {w}
+                  <li key={a} className="flex items-center gap-2.5 rounded-xl border border-white/15 bg-white/[0.06] px-3.5 py-3 text-sm font-semibold">
+                    <BadgeCheck aria-hidden="true" className="h-5 w-5 shrink-0 text-[var(--hl)]" /> {a}
                   </li>
                 ))}
               </ul>
             </div>
           </div>
+          {/* why choose: one row of reasons */}
+          <div className="border-t border-white/10 bg-white/[0.04] py-8 lg:py-10">
+            <div className="container-x">
+            <h3 className="font-display text-lg text-white">{data.whyHeading}</h3>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+              {data.why.map((w, i) => {
+                const Icon = WHY_ICONS[i % WHY_ICONS.length];
+                return (
+                  <li key={w} className="flex items-start gap-3 rounded-xl bg-white p-4 text-sm font-medium leading-snug text-ink lg:flex-col">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-soft text-brand">
+                      <Icon aria-hidden="true" className="h-5 w-5" />
+                    </span>
+                    {w}
+                  </li>
+                );
+              })}
+            </ul>
+            </div>
+          </div>
         </div>
 
+      <div className="container-x">
         {/* ---------- fee structure tabs ---------- */}
         <div id="fee-tabs" className="mt-10 scroll-mt-24 lg:mt-12">
           <Heading eyebrow="Fee Structure" Icon={IndianRupee}>
