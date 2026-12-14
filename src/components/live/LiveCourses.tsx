@@ -443,7 +443,7 @@ export function LiveCourses({
                                         { t: "Degree Level", v: c.levelLabel ?? LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
                                         { t: "Duration", v: c.duration, Icon: Clock },
                                         { t: "Fees", v: c.fees, Icon: IndianRupee },
-                                        { t: "Foreign Nationals", v: c.feesForeign, note: "All-inclusive", Icon: Globe2 },
+                                        { t: "Foreign Nationals", v: c.feesForeign, note: common ? undefined : "All-inclusive", Icon: Globe2 },
                                       ]
                                         .filter((m) => m.v)
                                         .map(({ t, v, Icon, note }: { t: string; v?: string; Icon: LucideIcon; note?: string }) => (
@@ -496,7 +496,7 @@ export function LiveCourses({
                             </AnimatePresence>
                           </div>
                           {/* common-eligibility campuses (TRP) have no details toggle, so the USD fee sits on the card */}
-                          {common && c.feesForeign && (
+                          {common && c.feesForeign && !c.profile && (
                             <p className="mx-4 mt-1 inline-flex w-fit items-center gap-1.5 rounded-lg bg-brand-soft px-2.5 py-1 text-xs text-ink">
                               <Globe2 aria-hidden="true" className="h-3.5 w-3.5 shrink-0 text-brand" />
                               <span>International fee:</span>
@@ -504,8 +504,8 @@ export function LiveCourses({
                             </p>
                           )}
                           {!c.hideActions && (
-                          <div className={`flex items-center gap-2 px-4 ${compactCards ? "pb-4 pt-1" : "bg-surface-alt/70 py-2"} ${compactCards ? "justify-start" : common ? "justify-end" : "justify-between"}`}>
-                            {!common && (
+                          <div className={`flex items-center gap-2 px-4 ${compactCards ? "pb-4 pt-1" : "bg-surface-alt/70 py-2"} ${compactCards ? (common && c.profile ? "justify-between" : "justify-start") : common && !c.profile ? "justify-end" : "justify-between"}`}>
+                            {(!common || c.profile) && (
                             <button
                               type="button"
                               aria-expanded={isOpen}

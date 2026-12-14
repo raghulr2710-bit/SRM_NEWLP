@@ -128,7 +128,28 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,200"
+        "feesForeign": "USD 2,200",
+        "profile": {
+          "overview": "The B.E in Civil Engineering program focuses on the planning, design, construction and maintenance of infrastructure such as buildings, roads, bridges, dams and transportation systems. It covers core areas including structural engineering, geotechnical engineering, surveying, construction materials, transportation and environmental engineering. The program integrates engineering principles, modern technologies and sustainable construction practices to address real-world infrastructure challenges.",
+          "careerPath": [
+            "Civil Engineer",
+            "Site Engineer",
+            "Structural Design Engineer",
+            "Project Engineer"
+          ],
+          "careers": [
+            "Construction and infrastructure firms",
+            "Consultancy and project management",
+            "Government and urban development sectors"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Structural Engineering",
+            "Construction Engineering and Management",
+            "Geotechnical Engineering",
+            "Transportation Engineering"
+          ]
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -138,7 +159,28 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,475",
+        "profile": {
+          "overview": "Computer Science and Engineering is the study of theoretical and practical applications of computers in which the principles of mathematics, engineering, software, hardware etc. are applied. This field of engineering has revolutionized the growth of society for the last few decades and will continue to impact the world in the coming decades due to its technological advancements. It is a highly developing and evolving field and has brought along a lot of job opportunities leading to a surge in demand for computer science professionals. It plays a significant role in many fields such as banking, ecommerce, finance, healthcare, security, logistics and every field that one can think of. Pursuing computer science at the graduation level strengthens any students’ career options and makes a student highly sought after by the IT industry and helps him/her to land into the role of System Engineer, System Analyst, Data Scientist, Data Analyst, Software Programmer, Software Tester, Enterprise Architect or Research Analyst by inculcating the skills to build the future technology.",
+          "careerPath": [
+            "Software Developer",
+            "Systems Engineer",
+            "Application Developer",
+            "IT Consultant"
+          ],
+          "careers": [
+            "Software and IT services",
+            "Product development and technology companies",
+            "Fintech, startups and digital enterprises"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Computer Science and Engineering",
+            "Data Science",
+            "Cyber Security",
+            "AI and Machine Learning"
+          ]
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -148,7 +190,28 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,475",
+        "profile": {
+          "overview": "Artificial intelligence (AI) is the simulation of human intelligence in robots that have been trained to think and act like humans. The phrase can also refer to any machine that demonstrates human-like characteristics like learning and problem-solving. Artificial intelligence’s finest feature is its ability to reason and take actions that have the best possibility of reaching a certain goal. Machine learning is a subset of artificial intelligence that relates to the concept of computer programs learning from and adapting to new data without the assistance of humans. Deep learning algorithms allow for this autonomous learning by absorbing large volumes of unstructured data, including text, photos, and video. After two decades of Google, social media, and widespread smartphone use, Artificial Intelligence (AI) will be the next Big Thing in technology transformation. Artificial intelligence has found a particular place in people’s homes and daily lives as Smart Home Assistants and smart cities. Artificial intelligence and machine learning are becoming increasingly important in fields such as health care, agriculture, manufacturing, and defense. Amazon Echo and Google Home are popular smart home devices that allow you to perform a range of tasks simply by speaking to them.",
+          "careerPath": [
+            "AI Engineer",
+            "Machine Learning Engineer",
+            "Data Scientist",
+            "Software Developer"
+          ],
+          "careers": [
+            "AI and software product companies",
+            "Analytics and automation",
+            "Healthcare, finance and technology sectors"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in AI and Machine Learning",
+            "Data Science",
+            "Computer Science",
+            "Robotics"
+          ]
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -158,7 +221,28 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,200"
+        "feesForeign": "USD 2,200",
+        "profile": {
+          "overview": "The B.E in Electrical and Electronics Engineering (EEE) program focuses on the generation, transmission, distribution and utilization of electrical energy. It covers key areas such as electrical machines, power systems, power electronics, control systems, circuit design and renewable energy technologies. The program emphasizes practical applications in electrical infrastructure, industrial automation, electric vehicles and smart energy systems. Students develop technical, analytical and problem-solving skills, preparing them for careers in power generation, electrical industries, renewable energy, automation, research and higher education.",
+          "careerPath": [
+            "Electrical Engineer",
+            "Power Systems Engineer",
+            "Control Systems Engineer",
+            "Electrical Design Engineer"
+          ],
+          "careers": [
+            "Power and energy industries",
+            "Electrical equipment and manufacturing",
+            "Renewable energy and infrastructure"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Electrical Engineering",
+            "Power Systems",
+            "Power Electronics",
+            "Renewable Energy"
+          ]
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -168,7 +252,31 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,475",
+        "profile": {
+          "overview": "Electronics & Communication Engineering (ECE) is one of the most dynamic and impactful branches of engineering, driving innovation across industries and shaping the future of global technology. At SRM TRP Engineering College, the B.E ECE programme equips students with a strong foundation in electronics, communication systems, embedded technologies, signal processing, and modern communication networks. This discipline plays a vital role in sectors such as telecommunications, healthcare, aerospace, consumer electronics, automation, defence, and smart infrastructure making ECE graduates highly versatile and industry-ready. The curriculum is designed to blend theoretical concepts with hands-on learning, enabling students to solve real-world engineering challenges. Students are trained to address national and global issues related to technology, sustainability, safety, and societal well-being. The program nurtures the ability to create economically viable, socially relevant, and technologically innovative solutions that cater to emerging needs.",
+          "careerPath": [
+            "Electronics Engineer",
+            "Communication Engineer",
+            "Embedded Systems Engineer",
+            "Design Engineer",
+            "VLSI Engineer"
+          ],
+          "careers": [
+            "Electronics and semiconductor industries",
+            "Telecom and networking",
+            "Embedded and hardware product companies"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in ECE",
+            "VLSI Design",
+            "Communication Systems",
+            "Embedded Systems",
+            "Electronics",
+            "Signal processing"
+          ]
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -178,7 +286,28 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,200"
+        "feesForeign": "USD 2,200",
+        "profile": {
+          "overview": "The B.E in Mechanical Engineering is a comprehensive degree program. The goal of the mechanical engineering curriculum is to create a flexible undergraduate educational experience in design, mathematics, modeling, computing, management, engineering science, humanities, social sciences and fine arts. Principal study topics include fluid mechanics, thermodynamics & heat transfer, solid mechanics, materials engineering, manufacturing, energy systems, dynamics & control Computer Aided Design (CAD), Computer Integrated Manufacturing (CIM) and others. This broad and flexible program allows students to customize their programs to meet their objectives and particular career goals. Traditional students can prepare for technological careers in industry, graduate school or management.",
+          "careerPath": [
+            "Mechanical Design Engineer",
+            "Production Engineer",
+            "Quality Engineer",
+            "Maintenance Engineer"
+          ],
+          "careers": [
+            "Automotive and manufacturing industries",
+            "Energy and industrial equipment",
+            "Product design and engineering services"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Mechanical Engineering",
+            "Manufacturing Engineering",
+            "Thermal Engineering",
+            "Robotics and Automation"
+          ]
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -188,7 +317,28 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,475",
+        "profile": {
+          "overview": "The B.Tech in Artificial Intelligence and Data Science programme combines computer science, statistics and machine learning to build intelligent, data-driven systems. Students learn programming, data structures, databases, data analytics, machine learning, deep learning, big data technologies and data visualisation, with hands-on projects on real-world datasets. The programme prepares graduates to turn data into insights and to design AI solutions for industry, research and entrepreneurship.",
+          "careerPath": [
+            "Data Scientist",
+            "AI / ML Engineer",
+            "Data Analyst",
+            "Business Intelligence Analyst"
+          ],
+          "careers": [
+            "Software and IT services",
+            "AI, analytics and product companies",
+            "Fintech, healthcare and e-commerce"
+          ],
+          "higherStudies": [
+            "M.E / M.Tech / MS in Artificial Intelligence",
+            "Data Science",
+            "Machine Learning",
+            "MBA in Business Analytics"
+          ]
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -198,7 +348,28 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,475",
+        "profile": {
+          "overview": "Technological advancements on human life are not complete without the role of Information Technology, along all axes. All-pervading nature of Information Technology is culminated with huge demand for education in the said field. The steady rise in the number of students opting to specialize in Information Technology is a testimony for that. Education in Information Technology imparts the knowledge through which the needs of users within an organizational and societal context can be met. Develops skills in software, information systems, networking, databases, cybersecurity and IT infrastructure for digital organisations.",
+          "careerPath": [
+            "IT Engineer",
+            "Software Developer",
+            "Systems Analyst",
+            "Network Engineer"
+          ],
+          "careers": [
+            "IT and software services",
+            "Enterprise technology",
+            "Digital solutions and infrastructure"
+          ],
+          "higherStudies": [
+            "M.Tech / MS in Information Technology",
+            "Computer Science",
+            "Cyber Security",
+            "Data Science"
+          ]
+        },
+        "duration": "4 Years"
       },
       {
         "faculty": "POSTGRADUATE",
@@ -208,7 +379,22 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "feesForeign": "USD 1,700"
+        "feesForeign": "USD 1,700",
+        "profile": {
+          "overview": "The MBA @ SRM is a unique experience of participative learning. You will apply the theories learned in the classroom to solve the workplace challenges; learn to collaborate and work effectively in teams across and within functional areas, enhance your communication skills, sharpen critical and analytical thinking, deepen your ethical decision-making in business contexts, and proactively anticipate rapidly changing business challenges in a global economy. You will have the opportunity to build a supportive network of fellow students from different professions, backgrounds, and nationalities. The program is designed to offer in-depth knowledge and hands-on experience through several carefully chiselled modules in each area of Business Administration.",
+          "careerPath": [],
+          "careers": [
+            "General management roles, consulting, strategy roles, leadership positions in finance, operations, HR, and marketing in top companies, including multinational corporations (MNCs) and consulting firms."
+          ],
+          "higherStudies": [
+            "Ph.D. in Business Administration.",
+            "Doctorate in Management (DBA)",
+            "specialized certifications like CFA",
+            "Six Sigma",
+            "Project Management Professional (PMP)."
+          ]
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "POSTGRADUATE",
@@ -218,7 +404,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "feesForeign": "USD 1,750"
+        "feesForeign": "USD 1,750",
+        "profile": {
+          "overview": "The M.E in Thermal Engineering programme deepens knowledge of thermodynamics, heat and mass transfer, fluid mechanics, IC engines, refrigeration and air conditioning, and renewable energy systems. Students use computational tools such as CFD and simulation software and work on research projects in energy conversion and thermal system design, preparing them for advanced roles in industry, research and teaching.",
+          "careerPath": [
+            "Thermal Design Engineer",
+            "HVAC Engineer",
+            "Energy Systems Engineer",
+            "CFD Analyst"
+          ],
+          "careers": [
+            "Power plants and energy companies",
+            "Automotive and aerospace industries",
+            "HVAC, refrigeration and manufacturing"
+          ],
+          "higherStudies": [
+            "Ph.D in Thermal Engineering",
+            "Research in Renewable Energy",
+            "Teaching and academics"
+          ]
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "POSTGRADUATE",
@@ -228,7 +434,27 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "feesForeign": "USD 1,750"
+        "feesForeign": "USD 1,750",
+        "profile": {
+          "overview": "The M.E in VLSI Design programme focuses on the design and verification of integrated circuits. It covers digital and analog IC design, CMOS technology, HDL-based design, FPGA prototyping, low-power design, physical design and testing, using industry-standard EDA tools. Graduates are prepared for careers in the semiconductor industry, embedded systems and research.",
+          "careerPath": [
+            "VLSI Design Engineer",
+            "Verification Engineer",
+            "Physical Design Engineer",
+            "FPGA / Embedded Engineer"
+          ],
+          "careers": [
+            "Semiconductor and chip design companies",
+            "Electronics and embedded product companies",
+            "EDA tool and research organisations"
+          ],
+          "higherStudies": [
+            "Ph.D in VLSI / Microelectronics",
+            "Research in Semiconductor Technology",
+            "Teaching and academics"
+          ]
+        },
+        "duration": "2 Years"
       },
       {
         "faculty": "Ph.D. Programmes",
@@ -925,7 +1151,8 @@
     "Client update (Nov 2026): Fully Equipped Research labs image (Why TRP? and Life at SRM TRP) replaced with the client photo of students in an electronics lab.",
     "Client update (Nov 2026): Green & Eco Friendly Campus image (Why TRP? and Life at SRM TRP) replaced with the client aerial campus photo (same shot as srm-trp-campus-aerial.webp, which is the higher-resolution copy).",
     "Client update (Nov 2026): HiTech Library image (Why TRP? and Life at SRM TRP) now the client library photo (students with a laptop among bookshelves), replacing the interim computer-lab photo.",
-    "feesForeign (USD) from client sheet SRM IST TRC INT FEES Final.xlsx, tab SRM TRP (2027), Dec 2026. Ph.D programmes are not in the sheet."
+    "feesForeign (USD) from client sheet SRM IST TRC INT FEES Final.xlsx, tab SRM TRP (2027), Dec 2026. Ph.D programmes are not in the sheet.",
+    "UG/PG profile, duration and eligibility added Dec 2026: overview and career boxes reused from matching Ramapuram courses (B.Tech -> B.E wording), new content for AI & DS, M.E Thermal, M.E VLSI. Eligibility from the common TRP eligibility text."
   ],
   "steps": {
     "heading": "Your admission, step by step",
