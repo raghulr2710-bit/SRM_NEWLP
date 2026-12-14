@@ -12,6 +12,25 @@
       "alt": "SRMIST Ramapuram student holding books",
       "width": 843,
       "height": 1100
+    },
+    "scholarships": {
+      "heading": "Scholarships for deserving NRI / OCI / PIO students",
+      "items": [
+        {
+          "value": "40%",
+          "title": "Founders Merit Scholarship",
+          "text": "For NRI / OCI / PIO students, based on Grade 12 marks. Eligibility: Score 70% and above in PCM / PCB."
+        },
+        {
+          "value": "65%",
+          "title": "Economic Scholarship",
+          "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
+        },
+        {
+          "title": "2000+ students every year",
+          "text": "Every year 2000+ students avail themselves of various scholarships."
+        }
+      ]
     }
   },
   "logo": {
@@ -4588,7 +4607,8 @@
     "Client feedback (Nov 2026): Liberal Arts and Business Studies 'DIPLOMA COURSE' heading now states duration 1 year (client instruction).",
     "Client corrections (srmrmp Flabs and Management corrections.docx, Dec 2026): removed Diploma in Hotel Management and Catering Science; B.Sc Digital Film Technology renamed (formerly Film Technology); Agentic AI eligibility adds the mandatory-subject line; B.Sc Hotel and Hospitality Administration gets overview, 3 years + NEP note, Rs 1,00,000 and 50% eligibility; Executive PG Diplomas in Practical English and Life Skills (Postgraduate, 1 Year, Rs 90,000), Deep Tech and Leadership and AI Based Healthcare Management (Postgraduate Diploma, 1 Year, Rs 1,00,000) get overview, level, duration, fees and two-line eligibility.",
     "Client update (Foreign National-Fees (USD).xlsx, Dec 2026): feesForeign (USD, all-inclusive) added for 80 programmes, shown in View details. Not in the sheet, so no USD fee: B.Tech Biomedical Engineering w/s Machine Intelligence, B.Tech Mechanical w/s AI & ML, M.Tech Data Science, M.Tech Cyber Security, B.Sc Hotel and Hospitality Administration, and the Working Professional (part-time) courses.",
-    "Client update (WhatsApp, Dec 2026): international admissions block (intro, audiences, why choose, hostel & mess package, category-wise concession table) added as international; Ramapuram menu replaced with Home / Programmes / Fee Structure (Domestic, International, Hostel & Mess, Scholarships & Concessions) / Eligibility / Apply Now. Trichy hostel price (Rs 1,00,000 / year) from the same message not shown on the Ramapuram page."
+    "Client update (WhatsApp, Dec 2026): international admissions block (intro, audiences, why choose, hostel & mess package, category-wise concession table) added as international; Ramapuram menu replaced with Home / Programmes / Fee Structure (Domestic, International, Hostel & Mess, Scholarships & Concessions) / Eligibility / Apply Now. Trichy hostel price (Rs 1,00,000 / year) from the same message not shown on the Ramapuram page.",
+    "hero.scholarships (Dec 2026): from client brochure SRM IST 6 pages – 40% Founders Merit, 65% Economic, 2000+ students."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
