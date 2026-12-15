@@ -374,7 +374,7 @@ export function EligibilityBlock({ ug, lateral, intl, levels = [] }: { ug?: UgEl
             </article>
           )}
           <div className="grid content-start gap-4">
-            {showIntl && (
+            {showIntl && noteLine && (
               <article className="rounded-[var(--radius-card)] bg-brand-ink p-5 text-white">
                 <h3 className="flex items-center gap-2 font-display text-lg">
                   <Globe2 aria-hidden="true" className="h-5 w-5 text-[var(--hl)]" /> International applicants
