@@ -179,8 +179,8 @@ export interface LiveInternational {
   audiences?: string[];
   whyHeading?: string;
   why?: string[];
-  /** price fields optional: content-only until a campus confirms its hostel fee */
-  hostel: { heading: string; text: string; price?: string; priceLabel?: string; priceNote?: string; amenities: string[] };
+  /** price fields optional: content-only until a campus confirms its hostel fee; omit when the campus publishes no hostel details */
+  hostel?: { heading: string; text: string; price?: string; priceLabel?: string; priceNote?: string; amenities: string[] };
   concessions: {
     heading: string;
     subheading?: string;

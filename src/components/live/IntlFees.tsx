@@ -198,7 +198,7 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
                 note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined}
               />
             )}
-            {tab === "hostel" && (
+            {tab === "hostel" && data.hostel && (
               <div className="grid gap-6 lg:grid-cols-[1fr_1.2fr] lg:items-start">
                 <div>
                   <h3 className="font-display text-xl text-ink">{data.hostel.heading}</h3>

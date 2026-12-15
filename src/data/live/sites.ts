@@ -121,6 +121,7 @@ export const easwariSite: LiveSiteConfig = {
 
 /** SRM TRP Engineering College – logo indigo-purple (#2f2f62) + yellow. */
 export const trpSite: LiveSiteConfig = {
+  intlMenu: true, // client: menu like Ramapuram – Home / Programmes / Fee Structure (no Domestic tab) / Eligibility / Apply Now
   courseWording: { one: "programme", many: "programmes", group: "Programme" },
   compactCourseCards: true,
   inst: trp,
