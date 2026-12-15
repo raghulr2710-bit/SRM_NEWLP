@@ -30,7 +30,7 @@ import { PromoVideo } from "../PromoVideo";
 import { LogoMarquee } from "../LiveMotion";
 import { Heading, Pic, PromoHeading, Value, type Img } from "../parts";
 import type { LiveData } from "../types";
-import { CampusTabs, PartnerLogoTabs, SpotlightCard, TiltCard, TimelineRail, QuoteSlider, WhyShowcase } from "./easwari.client";
+import { CampusTabs, PartnerLogoTabs, SpotlightCard, TiltCard, TimelineRail, QuoteSlider, WhyScroller } from "./easwari.client";
 import type { SectionProps, SectionSet } from "./types";
 
 /**
@@ -69,7 +69,7 @@ function EasPromo({ live }: SectionProps) {
   );
 }
 
-/** Why: Motion Studio aceternity-components-direction-aware-hover — uniform photo grid. */
+/** Why: auto-scrolling photo cards with arrows (AutoScrollRow). */
 function EasWhy({ live }: SectionProps) {
   if (!live.why) return null;
   // Items without a photo still show (video, or a branded placeholder until the photo arrives).
@@ -82,7 +82,7 @@ function EasWhy({ live }: SectionProps) {
           {live.why.heading}
         </Heading>
         <Reveal>
-          <WhyShowcase items={items} />
+          <WhyScroller items={items} />
         </Reveal>
       </div>
     </section>

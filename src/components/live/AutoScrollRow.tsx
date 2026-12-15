@@ -9,9 +9,13 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
  * pauses on hover / focus / touch, and has prev / next arrows that move one card at a time.
  * Reduced motion: no auto-scroll; the row stays swipeable and the arrows still work.
  */
-export function AutoScrollRow({ children, label, itemClassName = "", speed = 40 }: { children: ReactNode; label: string; itemClassName?: string; speed?: number }) {
+export function AutoScrollRow({ children, label, itemClassName = "", speed = 40, hold = false }: { children: ReactNode; label: string; itemClassName?: string; speed?: number; /** stop auto-scrolling (e.g. while a video plays) */ hold?: boolean }) {
   const ref = useRef<HTMLUListElement>(null);
   const paused = useRef(false);
+  const held = useRef(hold);
+  useEffect(() => {
+    held.current = hold;
+  }, [hold]);
   const reduce = useReducedMotion();
   const items = Children.toArray(children);
 
@@ -24,7 +28,7 @@ export function AutoScrollRow({ children, label, itemClassName = "", speed = 40 
     const tick = (now: number) => {
       const dt = Math.min(now - last, 64);
       last = now;
-      if (!paused.current) {
+      if (!paused.current && !held.current) {
         const half = el.scrollWidth / 2;
         if (Math.abs(el.scrollLeft - pos) > 2) pos = el.scrollLeft; // user / arrow moved it
         pos += (speed * dt) / 1000;

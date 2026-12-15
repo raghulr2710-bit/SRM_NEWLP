@@ -65,6 +65,8 @@ export interface LiveSiteConfig {
   courseWording?: { one: string; many: string; group: string };
   /** course cards: same small title size for every name, no grey footer, button on the left */
   compactCourseCards?: boolean;
+  /** programme cards: "Explore" opens the overview alone (no eligibility box when an overview exists) */
+  courseOverviewOnly?: boolean;
   /** Replace the section tab bar with the client's menu: Home / Programmes / Fee Structure ▾ / Eligibility / Apply Now. */
   intlMenu?: boolean;
   /** Section tab bar colour (default: brand). */
@@ -124,7 +126,10 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
   const menuTabs: TabItem[] = [
     { id: "top", label: "Home", icon: "Home" },
     { id: "offer", label: "Programmes", icon: "BookOpen" },
-    { id: "fees", label: "Fee Structure", icon: "Wallet", children: FEE_TABS.filter((t) => !live.international?.tabs || live.international.tabs.includes(t.id)).map((t) => ({ id: `fees-${t.id}`, label: t.label, target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })) },
+    // no Fee Structure item when the site lists no fee tabs (international.tabs: [])
+    ...(live.international?.tabs?.length === 0
+      ? []
+      : [{ id: "fees", label: "Fee Structure", icon: "Wallet", children: FEE_TABS.filter((t) => !live.international?.tabs || live.international.tabs.includes(t.id)).map((t) => ({ id: `fees-${t.id}`, label: t.label, target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })) } as TabItem]),
     { id: "eligibility", label: "Eligibility", icon: "ClipboardCheck" },
     { id: ENQUIRY_ANCHOR, label: "Apply Now", icon: "Send", cta: true },
   ];
@@ -374,7 +379,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                 {live.programmes.heading}
               </Heading>
               <div>
-                <LiveCourses items={live.programmes.items as LiveCourse[]} ugEligibility={ug} flabsUgNote={live.programmes.flabsUgNote} flabsStats={live.placements?.facultyStats} wording={site.courseWording} commonEligibility={live.programmes.commonEligibility} compactCards={site.compactCourseCards} lateral={lateral} explore={live.programmes.explore} />
+                <LiveCourses items={live.programmes.items as LiveCourse[]} ugEligibility={ug} flabsUgNote={live.programmes.flabsUgNote} flabsStats={live.placements?.facultyStats} wording={site.courseWording} commonEligibility={live.programmes.commonEligibility} compactCards={site.compactCourseCards} lateral={lateral} overviewOnly={site.courseOverviewOnly} />
               </div>
             </div>
           </section>

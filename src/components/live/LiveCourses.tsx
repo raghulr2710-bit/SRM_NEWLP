@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { animate, AnimatePresence, LayoutGroup, motion } from "motion/react";
 import {
   ArrowUpRight,
@@ -23,7 +23,6 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { useEnquiry } from "@/components/common/EnquiryContext";
-import { DocModal } from "./DocModal";
 
 export interface LiveCourse {
   faculty: string;
@@ -132,7 +131,7 @@ export function LiveCourses({
   commonEligibility,
   compactCards = false,
   lateral,
-  explore,
+  overviewOnly = false,
 }: {
   items: LiveCourse[];
   ugEligibility?: UgEligibility;
@@ -143,12 +142,10 @@ export function LiveCourses({
   /** compact cards: one small title size for all names, footer without grey band, button on the left */
   compactCards?: boolean;
   lateral?: { eligibility: string; programmes: string[]; degreeLabel?: string; profiles?: Record<string, Pick<LiveCourse, "duration" | "fees" | "profile">> };
-  /** cards without course details show "Explore" (opens this document in a popup) instead of "View eligibility" */
-  explore?: { url: string; title: string };
+  /** "Explore" toggle that opens the programme overview alone (eligibility only when there is no overview) */
+  overviewOnly?: boolean;
 }) {
   const { openEnquiry } = useEnquiry();
-  const [docOpen, setDocOpen] = useState(false);
-  const closeDoc = useCallback(() => setDocOpen(false), []);
   const W = wording ?? { one: "course", many: "courses", group: "Faculty" };
   const Many = W.many.charAt(0).toUpperCase() + W.many.slice(1);
   const faculties = useMemo(() => [...new Set(items.map((i) => i.faculty)), ...(lateral?.programmes.length ? [LATERAL] : [])], [items, lateral]);
@@ -210,7 +207,6 @@ export function LiveCourses({
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[18.5rem_minmax(0,1fr)] lg:gap-8">
-      {explore && <DocModal open={docOpen} onClose={closeDoc} url={explore.url} title={explore.title} />}
       {/* ---------- faculty navigation ---------- */}
       <LayoutGroup>
         <nav aria-label="Faculties" className="min-w-0 lg:sticky lg:top-36 lg:self-start lg:overflow-hidden lg:rounded-3xl lg:border lg:border-brand/10 lg:bg-gradient-to-b lg:from-brand-soft lg:to-[var(--hl-soft)] lg:p-3 lg:shadow-[0_24px_48px_-36px_rgba(10,20,50,0.45)]">
@@ -468,13 +464,15 @@ export function LiveCourses({
                                     </dl>
                                   )}
                                   {c.durationNote && <p className="mt-3 text-sm leading-relaxed text-muted">{c.durationNote}</p>}
-                                  {c.profile?.overview && <p className="mt-3 text-sm leading-relaxed text-muted">{c.profile.overview}</p>}
+                                  {c.profile?.overview && <p className={`mt-3 text-sm leading-relaxed ${overviewOnly ? "text-ink/80" : "text-muted"}`}>{c.profile.overview}</p>}
+                                  {!(overviewOnly && c.profile?.overview) && (
                                   <div className="mt-3 rounded-xl border-l-4 border-[var(--hl)] bg-[var(--hl-soft)] p-3.5">
                                     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--hl-ink)]">Eligibility</p>
                                     <p className="mt-1.5 whitespace-pre-line text-sm leading-relaxed text-ink/80">
                                       {c.eligibility ?? "Eligibility not published on the admissions page – ask a counsellor."}
                                     </p>
                                   </div>
+                                  )}
                                   {c.profile && (
                                     <div className={`mt-3 grid gap-3 sm:grid-cols-2 ${[c.profile.careerPath?.length, c.profile.careers.length, c.profile.higherStudies.length].filter(Boolean).length === 3 ? "lg:grid-cols-3" : ""}`}>
                                       {[
@@ -512,23 +510,14 @@ export function LiveCourses({
                           )}
                           {!c.hideActions && (
                           <div className={`flex items-center gap-2 px-4 ${compactCards ? "pb-4 pt-1" : "bg-surface-alt/70 py-2"} ${compactCards ? (common && c.profile ? "justify-between" : "justify-start") : common && !c.profile ? "justify-end" : "justify-between"}`}>
-                            {explore && !c.profile ? (
-                            <button
-                              type="button"
-                              onClick={() => setDocOpen(true)}
-                              className="inline-flex min-h-10 items-center gap-1 text-[0.8125rem] font-semibold text-brand transition-colors hover:text-brand-ink"
-                            >
-                              Explore
-                              <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
-                            </button>
-                            ) : (!common || c.profile) && (
+                            {(!common || c.profile) && (
                             <button
                               type="button"
                               aria-expanded={isOpen}
                               onClick={() => setOpen(isOpen ? null : id)}
                               className="inline-flex min-h-10 items-center gap-1 text-[0.8125rem] font-medium text-brand transition-colors hover:text-brand-ink"
                             >
-                              {c.profile ? (isOpen ? "Hide details" : "View details") : isOpen ? "Hide eligibility" : "View eligibility"}
+                              {overviewOnly ? (isOpen ? "Close" : "Explore") : c.profile ? (isOpen ? "Hide details" : "View details") : isOpen ? "Hide eligibility" : "View eligibility"}
                               <ChevronDown aria-hidden="true" className={`h-3.5 w-3.5 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`} />
                             </button>
                             )}

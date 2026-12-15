@@ -98,7 +98,7 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
 
   const c = data.concessions;
   return (
-    <section id="fees" className={`scroll-mt-10 bg-surface-alt pb-12 lg:pb-16 ${data.heading ? "" : "pt-2"}`}>
+    <section id="fees" className={`scroll-mt-10 bg-surface-alt ${tabs.length ? "pb-12 lg:pb-16" : ""} ${data.heading ? "" : "pt-2"}`}>
         {/* ---------- international admissions intro: content + student photo, reasons row ---------- */}
         {data.heading && (
         <div className="relative isolate overflow-hidden bg-brand-ink text-white">
@@ -161,8 +161,9 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
         </div>
         )}
 
+      {tabs.length > 0 && (
       <div className="container-x">
-        {/* ---------- fee structure tabs ---------- */}
+        {/* ---------- fee structure tabs (none when data.tabs is empty) ---------- */}
         <div id="fee-tabs" className="mt-10 scroll-mt-24 lg:mt-12">
           <Heading eyebrow="Fee Structure" Icon={IndianRupee}>
             Fee Structure 2027–28
@@ -287,6 +288,7 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
           </div>
         </div>
       </div>
+      )}
     </section>
   );
 }

@@ -150,7 +150,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Automobile Engineering emphasizes Electric Vehicle Technology, Hybrid Systems, and Sustainable Mobility. Students gain expertise in Advanced Vehicle Design, Autonomous Driving Systems, and Performance Optimization. The curriculum also covers Digital Manufacturing, Additive Manufacturing, and Smart Transportation Systems for modern industry requirements.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -159,7 +164,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Biomedical Engineering focuses on Medical Electronics, Instrumentation, and Image Processing for healthcare innovation. It includes Rehabilitation Engineering, MedTech Wearables, and Embedded Systems for advanced medical applications. Emphasis is placed on Biomechanics, Tissue Engineering, and AI techniques for physiological modeling and patient care technologies.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -168,7 +178,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Civil Engineering focuses on Smart Cities, Transportation Infrastructure, and Water Engineering. It includes Geo-Informatics, Geo-Technics, and Building Information Modeling for sustainable urban planning. Students are trained in Remote Sensing, Ocean Engineering, and Sustainable Construction for addressing real-world challenges in civil engineering.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -177,7 +192,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Computer Science and Design combines principles of Computer Science with UX/UI Design and Visual Computing. Students gain expertise in Human-Computer Interaction, Animation, and Game Design. The curriculum focuses on AR/VR, Cognitive Systems, and AI-based creative solutions for industries.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -186,7 +206,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Computer Science and Engineering offers specialization in Cloud Computing, Quantum Computing, and Data-Centric Technologies. It integrates Parallel Computing, Social Robotics, and Information Systems with a focus on High-Performance Computing. Students also explore AI, Software-Hardware Integration, and Advanced Algorithms for modern computing solutions.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -195,7 +220,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in CSE with AI & ML specialization emphasizes Deep Learning, Generative AI, and Data Privacy. Students study Natural Language Processing, Simulation, and AI-based Modeling. The program equips them with expertise in Cybersecurity and High-Performance Computing for cutting-edge AI applications.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -204,7 +234,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in CSE with Cybersecurity specialization emphasizes Cryptography, Blockchain, and Cyber Forensics. Students study Ethical Hacking, Security in Social Networks, and Critical Infrastructure Protection. The curriculum equips them with advanced skills in Wireless and Mobile Security.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -213,7 +248,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Electrical and Electronics Engineering emphasizes Power Systems, Renewable Energy, and Smart Grids. Students gain expertise in Embedded Systems, Robotics, and Automation for sustainable development. The curriculum also covers Electric Vehicle Technology, High-Voltage Engineering, and Microgrids.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -222,7 +262,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Electronics and Communication Engineering emphasizes 5G/6G, AI-driven Signal Processing, and High-Speed Communications. It includes advanced studies in FPGA-based Systems, VLSI for AI, System-on-Chip (SoC) Design, Embedded Systems, RF Systems, and Antenna Design for next-gen communication. Students also explore Space Communication and Intelligent Wireless Systems to address evolving industry demands.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -231,7 +276,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Mechanical Engineering offers expertise in Electric Vehicle Technology, Additive Manufacturing, and Digital Production. Students study Modern Mobility Systems, Advanced Welding, and Product Development. The curriculum integrates NDT, PLM, Process Equipment Design, and Smart Manufacturing for industrial growth.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -240,7 +290,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Engineering in Robotics and Automation emphasizes AI-Driven Robotics, Autonomous Systems, and Smart Manufacturing. Students explore Avionics, Drone Technology, and Machine Vision. The program integrates Digital Automation, Robotics Design, and Smart Mobility for advanced technological solutions.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -249,7 +304,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Technology in Artificial Intelligence and Data Science emphasizes Deep Learning, Generative AI, and Predictive Analytics for data-centric applications. It integrates Human-Machine Interaction, Cybersecurity, and Smart Product Development with Big Data and Cloud Computing. Students also explore High-Performance Computing and Ethical AI practices, preparing them for advanced AI-driven industries.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -258,7 +318,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Technology in Biotechnology integrates Molecular Biology, Genetic Engineering, and Bioprocess Technology. It emphasizes Drug Development, Bioinformatics, and Industrial Biotechnology for healthcare and agriculture advancements. The curriculum also covers Environmental Biotechnology and Genomics for sustainable solutions in science and technology.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -267,7 +332,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Technology in Computer Science and Business Systems in partnership with BFSI industries focuses on FinTech, Cognitive Science, and Enterprise Systems. It integrates Data Mining, Computational Finance, and Business Analytics with IT Solutions. Students explore Data Visualization, Modeling, and AI-driven Business Management.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "UNDERGRADUATE",
@@ -276,7 +346,12 @@
         "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": false,
         "partTime": false,
-        "level": "UG"
+        "level": "UG",
+        "profile": {
+          "overview": "The Bachelor of Technology in Information Technology emphasizes Full Stack Development, Cloud Computing, and Cybersecurity. It includes Virtual Reality, Advanced Databases, and IT Service Management. Students gain expertise in Software Testing, DevOps, and Cyber-Physical Systems for innovative IT solutions.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "POSTGRADUATE",
@@ -351,11 +426,7 @@
         "level": "PhD",
         "hideActions": true
       }
-    ],
-    "explore": {
-      "url": "https://drive.google.com/file/d/17qRqHIV9JUr4VqRuZs9FAakHZhrS04Y7/view",
-      "title": "Explore SRM Easwari programmes"
-    }
+    ]
   },
   "steps": {
     "items": [
@@ -435,15 +506,6 @@
           "alt": "Fireworks over the SRM Easwari stage at a campus fest",
           "width": 1440,
           "height": 959
-        }
-      },
-      {
-        "title": "Student Clubs",
-        "image": {
-          "src": "/assets/easwari/client/student-clubs-fashion-show.webp",
-          "alt": "Students on stage at a campus fashion show",
-          "width": 1254,
-          "height": 1254
         }
       },
       {
@@ -1527,7 +1589,7 @@
         "alt": "NSS volunteers collecting waste during a clean-up drive",
         "width": 1400,
         "height": 1002,
-        "title": "Clean-up Drive",
+        "title": "NSS Clean-up Drive",
         "tag": "NSS"
       },
       {
@@ -1535,7 +1597,7 @@
         "alt": "NSS volunteers clearing garden waste on campus",
         "width": 1400,
         "height": 927,
-        "title": "Campus Clean-up",
+        "title": "Green Campus Drive",
         "tag": "NSS"
       },
       {
@@ -1796,7 +1858,8 @@
     "why: Foreign Language Program uses the Easwari library photo as a stand-in until the client sends a Foreign Language photo (Dec 2026).",
     "international (Dec 2026): Fee Structure section with only the Hostel & Mess and Scholarships & Concessions tabs (client). Hostel text and amenities reused from Ramapuram as placeholder content, NO fee shown; scholarships = the Easwari client doc \"Scholarships intl\". Replace with Easwari hostel/fee details when the client shares them.",
     "international intro band (Dec 2026): same layout and headline as Ramapuram (client). Campus, rank (from rankings: NIRF 101–150, NAAC A, autonomous), why points and photo are Easwari-specific; no fee or concession claims.",
-    "programmes.explore (Dec 2026): client asked to replace \"View eligibility\" on the cards with \"Explore\", opening this Google Drive file in a popup."
+    "Fee Structure section and menu item removed (client, Dec 2026): international.tabs is empty. Hostel/scholarship content kept in the data for when fees are shared; the International Admissions band stays.",
+    "programmes profile.overview (Dec 2026): UG overviews verbatim from the client brochure (Easwari Engineering College, pages 7–9), shown under \"Explore\" on each card (site option courseOverviewOnly). PG programmes have no brochure overview, so Explore shows eligibility."
   ],
   "factsHeading": {
     "eyebrow": "Research",
@@ -1884,10 +1947,7 @@
     ]
   },
   "international": {
-    "tabs": [
-      "hostel",
-      "scholarships"
-    ],
+    "tabs": [],
     "eyebrow": "International Admissions 2027–28",
     "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
     "campus": "SRM Easwari Engineering College – Ramapuram, Chennai, India",

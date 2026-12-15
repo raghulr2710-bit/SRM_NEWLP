@@ -70,9 +70,7 @@ export interface LiveData {
   programmes: {
     heading: string;
     ugEligibility?: unknown; // see UgEligibility in LiveCourses.tsx (optional)
-    flabsUgNote?: string;
-    /** document behind each card's "Explore" button (opens in a popup); replaces "View eligibility" */
-    explore?: { url: string; title: string };
+    flabsUgNote?: string;
     lateralEntry?: {
       eligibility: string;
       programmes: string[];

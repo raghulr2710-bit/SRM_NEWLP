@@ -375,9 +375,7 @@ export function QuoteSlider({ items, interval = 6500 }: { items: Story[]; interv
 }
 
 /* ------------------------------------------------------------------ */
-/* Why – Motion Studio: motion-examples tab-select + aceternity tabs:   */
-/* every reason visible as a selectable card; the active one shows its  */
-/* photo large (crossfade) and a progress bar while it auto-advances.   */
+/* Why – auto-scrolling row of photo cards, one per reason.          */
 /* ------------------------------------------------------------------ */
 
 const WHY_ICON = (t: string): LucideIcon =>
@@ -451,105 +449,60 @@ function WhyVideo({ url, title, onPlay }: { url: string; title: string; onPlay: 
   );
 }
 
-export function WhyShowcase({ items, interval = 4500 }: { items: WhyItem[]; interval?: number }) {
-  const [active, setActive] = useState(0);
-  const [hold, setHold] = useState(false);
+/** Why: one auto-scrolling row of photo cards (AutoScrollRow); the video card plays inline and holds the scroll. */
+export function WhyScroller({ items }: { items: WhyItem[] }) {
   const [videoOn, setVideoOn] = useState(false);
-  const reduce = useReducedMotion();
   const n = items.length;
-  const pick = (i: number) => {
-    if (i !== active) setVideoOn(false);
-    setActive(i);
-  };
-  useEffect(() => {
-    if (hold || videoOn || reduce || n < 2) return;
-    const t = window.setTimeout(() => setActive((a) => (a + 1) % n), interval);
-    return () => window.clearTimeout(t);
-  }, [active, hold, videoOn, reduce, n, interval]);
-  const cur = items[active];
-  if (!cur) return null;
-
   return (
-    <div
-      className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:items-stretch lg:gap-8"
-      onMouseEnter={() => setHold(true)}
-      onMouseLeave={() => setHold(false)}
-      onFocus={() => setHold(true)}
-      onBlur={() => setHold(false)}
-    >
-      {/* reasons – always visible */}
-      <ul className="order-2 grid grid-cols-2 gap-2.5 sm:gap-3 lg:order-1" aria-label="Reasons to choose SRM Easwari, Chennai">
-        {items.map((it, i) => {
-          const on = i === active;
-          const Icon = WHY_ICON(it.title);
-          return (
-            <li key={it.title}>
-              <button
-                type="button"
-                onClick={() => pick(i)}
-                onMouseEnter={() => pick(i)}
-                aria-pressed={on}
-                className={`group relative flex h-full min-h-[4.75rem] w-full cursor-pointer items-center gap-3 overflow-hidden rounded-2xl border p-3 text-left transition-[background-color,border-color,color,box-shadow] duration-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[var(--hl)] sm:min-h-[5.5rem] sm:gap-4 sm:p-4 ${
-                  on ? "border-transparent bg-gradient-to-br from-brand to-[var(--brand-deep)] text-white shadow-[0_18px_36px_-22px_rgba(60,10,20,0.7)]" : "border-line bg-white text-ink hover:border-[var(--hl)]"
-                }`}
-              >
-                <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-colors sm:h-11 sm:w-11 ${on ? "bg-[var(--hl)] text-brand-ink" : "bg-brand-soft text-brand group-hover:bg-[var(--hl)]/30"}`}>
-                  <Icon aria-hidden="true" className="h-5 w-5" />
-                </span>
-                <span className="min-w-0">
-                  <span className={`block font-display text-xs font-semibold tracking-[0.12em] ${on ? "text-[var(--hl)]" : "text-brand/60"}`}>{String(i + 1).padStart(2, "0")}</span>
-                  <span className="block text-[0.8125rem] font-semibold leading-snug sm:text-[0.95rem]">{it.title}</span>
-                </span>
-                {on && !reduce && !hold && !videoOn && (
-                  <motion.span
-                    key={`p${active}`}
-                    aria-hidden="true"
-                    className="absolute inset-x-0 bottom-0 h-1 origin-left bg-[var(--hl)]"
-                    initial={{ scaleX: 0 }}
-                    animate={{ scaleX: 1 }}
-                    transition={{ duration: interval / 1000, ease: "linear" }}
-                  />
-                )}
-              </button>
-            </li>
-          );
-        })}
-      </ul>
+    <AutoScrollRow label="Reasons to choose SRM Easwari" itemClassName="w-[16.5rem] sm:w-[19rem]" speed={32} hold={videoOn}>
+      {items.map((it, i) => (
+        <WhyCard key={it.title} item={it} index={i} total={n} onPlay={() => setVideoOn(true)} />
+      ))}
+    </AutoScrollRow>
+  );
+}
 
-      {/* active photo */}
-      <div className="relative order-1 aspect-[4/3] overflow-hidden rounded-3xl bg-brand-soft shadow-[0_40px_80px_-50px_rgba(60,10,20,0.7)] lg:order-2 lg:aspect-auto lg:min-h-[24rem]">
-        <AnimatePresence initial={false}>
-          <motion.div
-            key={cur.image?.src ?? cur.videoUrl ?? cur.title}
-            className="absolute inset-0"
-            initial={reduce ? { opacity: 0 } : { opacity: 0, scale: 1.06 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: reduce ? 0.15 : 0.7, ease: [0.16, 1, 0.3, 1] }}
-          >
-            {cur.image ? (
-              <Image src={cur.image.src} alt={cur.image.alt} fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
-            ) : cur.videoUrl ? (
-              <WhyVideo url={cur.videoUrl} title={cur.title} onPlay={() => setVideoOn(true)} />
-            ) : (
-              <WhyPlaceholder title={cur.title} />
-            )}
-          </motion.div>
-        </AnimatePresence>
-        {!videoOn && (
-          <>
-            <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--brand-deep)]/85 via-transparent to-transparent" />
-            <span aria-hidden="true" className="pointer-events-none absolute inset-y-6 left-0 w-1.5 rounded-r-full bg-[var(--hl)]" />
-          </>
-        )}
-        <div className={`pointer-events-none absolute inset-x-5 bottom-5 text-white transition-opacity ${videoOn ? "opacity-0" : ""}`} aria-live="polite">
-          <p className="font-display text-sm font-semibold tracking-[0.14em] text-[var(--hl)]">
-            {String(active + 1).padStart(2, "0")} / {String(n).padStart(2, "0")}
-          </p>
-          <p className="mt-1 font-display text-xl font-semibold leading-snug sm:text-2xl">{cur.title}</p>
-        </div>
-      </div>
-    </div>
+function WhyCard({ item, index, total, onPlay }: { item: WhyItem; index: number; total: number; onPlay: () => void }) {
+  const [playing, setPlaying] = useState(false);
+  return (
+    <article className="group relative aspect-[4/5] overflow-hidden rounded-3xl bg-brand-soft shadow-[0_10px_18px_-12px_rgba(60,10,20,0.55)]">
+      {item.image ? (
+        <Image
+          src={item.image.src}
+          alt={item.image.alt}
+          fill
+          sizes="(min-width:640px) 19rem, 16.5rem"
+          className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
+        />
+      ) : item.videoUrl ? (
+        <WhyVideo
+          url={item.videoUrl}
+          title={item.title}
+          onPlay={() => {
+            setPlaying(true);
+            onPlay();
+          }}
+        />
+      ) : (
+        <WhyPlaceholder title={item.title} />
+      )}
+      {!playing && (
+        <>
+          <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--brand-deep)] via-[var(--brand-deep)]/25 to-transparent" />
+          <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-[var(--hl)] px-3 py-1 font-display text-xs font-bold tracking-[0.12em] text-brand-ink shadow-sm">
+            {String(index + 1).padStart(2, "0")}
+            <span className="font-semibold opacity-60"> / {String(total).padStart(2, "0")}</span>
+          </span>
+          <div className="pointer-events-none absolute inset-x-4 bottom-4 flex items-end gap-3 text-white">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-[var(--hl)] ring-1 ring-white/25 backdrop-blur-sm">
+              {createElement(WHY_ICON(item.title), { "aria-hidden": true, className: "h-5 w-5" })}
+            </span>
+            <h3 className="font-display text-lg font-semibold leading-snug">{item.title}</h3>
+          </div>
+          <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-[var(--hl)] transition-transform duration-500 group-hover:scale-x-100" />
+        </>
+      )}
+    </article>
   );
 }
 

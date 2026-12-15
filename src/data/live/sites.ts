@@ -84,6 +84,7 @@ export const tiruchirappalliSite: LiveSiteConfig = {
 
 /** Easwari Engineering College – maroon (live site #430005) + Easwari yellow (#fbca38). */
 export const easwariSite: LiveSiteConfig = {
+  courseOverviewOnly: true, // client: "Explore" shows the brochure overview on each programme card
   intlMenu: true, // client: Home / Programmes / Fee Structure / Eligibility / Apply Now (same as Ramapuram)
   courseWording: { one: "programme", many: "programmes", group: "Programme" },
   inst: easwari,
