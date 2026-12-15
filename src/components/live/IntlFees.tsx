@@ -309,7 +309,7 @@ function LevelCard({ l, index }: { l: LevelEligibility; index: number }) {
         </span>
         <div className="relative min-w-0">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--hl)]">{String(index + 1).padStart(2, "0")} · {l.levels.join(" / ").replace("PhD", "Ph.D.")}</p>
-          <h3 className="mt-0.5 font-display text-xl leading-snug text-white sm:text-[1.35rem]">{l.label} eligibility</h3>
+          <h3 className="mt-0.5 font-display text-xl leading-snug text-white sm:text-[1.35rem]">{l.label} Eligibility</h3>
         </div>
       </div>
       <div className="flex flex-1 flex-col px-5 py-5 sm:px-6">

@@ -389,7 +389,7 @@
           "higherStudies": [
             "Ph.D. in Business Administration.",
             "Doctorate in Management (DBA)",
-            "specialized certifications like CFA",
+            "Specialized certifications like CFA",
             "Six Sigma",
             "Project Management Professional (PMP)."
           ]
@@ -496,7 +496,7 @@
             "text": "As per AICTE and Anna University norms."
           }
         ],
-        "note": "Lateral Entry seats are available"
+        "note": "Lateral entry seats are available"
       },
       "POSTGRADUATE": {
         "items": [
@@ -529,7 +529,7 @@
         }
       },
       {
-        "title": "HiTech Library",
+        "title": "Hi-Tech Library",
         "image": {
           "src": "/assets/trp/infrastructure/library-students-laptop.webp",
           "alt": "Two students working on a laptop among bookshelves in the library",
@@ -547,7 +547,7 @@
         }
       },
       {
-        "title": "Green & Eco Friendly Campus",
+        "title": "Green & Eco-Friendly Campus",
         "image": {
           "src": "/assets/trp/campus/srm-trp-campus-aerial.webp",
           "alt": "Aerial view of the SRM TRP Engineering College campus surrounded by greenery",
@@ -556,7 +556,7 @@
         }
       },
       {
-        "title": "Fully Equipped Research labs",
+        "title": "Fully Equipped Research Labs",
         "image": {
           "src": "/assets/trp/infrastructure/research-lab-bioreactor.webp",
           "alt": "Two students in lab coats taking notes beside a bioreactor and freeze dryer in a research lab",
@@ -599,7 +599,7 @@
       {
         "name": "Jeyakartika G",
         "department": "B.Tech – AI & DS",
-        "ctc": "CTC : 14 LPA",
+        "ctc": "CTC: 14 LPA",
         "company": "Shnoor International LLC",
         "photo": {
           "src": "/assets/trp/placements/2027/jeyakartika-g.webp",
@@ -617,7 +617,7 @@
       {
         "name": "Priyaa Ravi",
         "department": "B.Tech – AI & DS",
-        "ctc": "CTC : 10.75 LPA",
+        "ctc": "CTC: 10.75 LPA",
         "company": "IBM",
         "photo": {
           "src": "/assets/trp/placements/2027/priyaa-ravi.webp",
@@ -635,7 +635,7 @@
       {
         "name": "R. Rajadurai",
         "department": "B.E – CSE",
-        "ctc": "CTC : 10 LPA",
+        "ctc": "CTC: 10 LPA",
         "company": "Rocket",
         "photo": {
           "src": "/assets/trp/placements/2027/r-rajadurai.webp",
@@ -653,7 +653,7 @@
       {
         "name": "R. Arun Balaji",
         "department": "B.E – CSE",
-        "ctc": "CTC : 14 LPA",
+        "ctc": "CTC: 14 LPA",
         "company": "Shnoor International LLC",
         "photo": {
           "src": "/assets/trp/placements/2027/r-arun-balaji.webp",
@@ -671,7 +671,7 @@
       {
         "name": "Mounika M",
         "department": "B.E – EEE",
-        "ctc": "CTC : 14 LPA",
+        "ctc": "CTC: 14 LPA",
         "company": "Shnoor International LLC",
         "photo": {
           "src": "/assets/trp/placements/2027/mounika-m.webp",
@@ -689,7 +689,7 @@
       {
         "name": "Mohamed Faisal S",
         "department": "B.E – CSE",
-        "ctc": "CTC : 7 LPA",
+        "ctc": "CTC: 7 LPA",
         "company": "TCS Digital",
         "photo": {
           "src": "/assets/trp/placements/2027/mohamed-faisal-s.webp",
@@ -707,7 +707,7 @@
       {
         "name": "Aarthi S",
         "department": "B.E – CSE",
-        "ctc": "Stipend : ₹50,000 / month",
+        "ctc": "Stipend: ₹50,000 / month",
         "company": "IBM",
         "photo": {
           "src": "/assets/trp/placements/2027/aarthi-s.webp",
@@ -725,7 +725,7 @@
     ]
   },
   "recruiters": {
-    "heading": "Our major Recruiters",
+    "heading": "Our Major Recruiters",
     "logos": [
       {
         "name": "Amazon",
@@ -889,7 +889,7 @@
         "alt": "Two students working on a laptop among bookshelves in the library",
         "width": 637,
         "height": 472,
-        "title": "HiTech Library",
+        "title": "Hi-Tech Library",
         "tag": "Library"
       },
       {
@@ -897,7 +897,7 @@
         "alt": "Aerial view of the SRM TRP Engineering College campus surrounded by greenery",
         "width": 1300,
         "height": 873,
-        "title": "Green & Eco Friendly Campus",
+        "title": "Green & Eco-Friendly Campus",
         "tag": "Campus"
       },
       {
@@ -919,7 +919,7 @@
         "alt": "Two students in lab coats taking notes beside a bioreactor and freeze dryer in a research lab",
         "width": 1113,
         "height": 827,
-        "title": "Fully Equipped Research labs",
+        "title": "Fully Equipped Research Labs",
         "tag": "Labs"
       },
       {
@@ -1558,7 +1558,7 @@
     "rank": "NAAC ‘A+’ Grade · NBA accredited programmes · Autonomous, affiliated to Anna University.",
     "lead": "Discover an affordable pathway to engineering and management education in India, with scholarships for deserving international students, designed for:",
     "audiences": [
-      "Foreign nationals (international students)",
+      "Foreign Nationals (International Students)",
       "Non-Resident Indians (NRI)",
       "Overseas Citizens of India (OCI)",
       "Persons of Indian Origin (PIO)"
@@ -1652,11 +1652,11 @@
         },
         {
           "value": "100%",
-          "title": "Foreign nationals",
+          "title": "Foreign Nationals",
           "text": "Hostel room rent waiver"
         }
       ],
-      "payment": "NRI and OCI: INR or USD  |  Foreign nationals: USD only.",
+      "payment": "NRI and OCI: INR or USD  |  Foreign Nationals: USD only.",
       "conditions": [
         "Hostel concessions apply only to room rent. Mess, deposits and other applicable charges are separate.",
         "Scholarships and hostel concessions are proposed and subject to institutional approval.",
