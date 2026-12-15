@@ -330,7 +330,7 @@
       "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
       "heading": "QUALIFYING EXAMINATION",
       "text": [],
-      "qualifyingExamination": "Applicant should have passed in Higher secondary examination (10, +2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate ( 3 subjects) in Physics (mandatory) , Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India , CBSE , ISCE , Matriculation , IB or NIOS",
+      "qualifyingExamination": "Applicant should have passed in Higher secondary examination (10, +2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate ( 3 subjects) in Physics (mandatory), Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India, CBSE, ISCE, Matriculation, IB or NIOS",
       "note": "For B.Tech Programs offered by the Department of Biotechnology, Department of Genetic Engineering and Department of Biomedical Engineering – Minimum 60% aggregate in PCM / PMB/PCB/PCB or Z (Botany or Zoology). Students who have not studied Mathematics as one of the major subjects in +2 must undertake an additional 4 credit courses in Mathematics during the First Year of B.Tech. Students who have completed +2 under NIOS must have completed the 10th standard from regular schooling or vice-versa. Students who have not studied Chemistry should undergo a bridge course in Chemistry in the first year."
     },
     "flabsUgNote": "* Students can choose to add a 4th year to their education to obtain a B.A (Honors.) / B.Sc (Honors.) / B.C.A (Honors.) / B.Com (Honors.) degree in accordance with NEP regulations.",
@@ -1729,7 +1729,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Commerce (General)",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy . (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1796,7 +1796,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Accounting & Finance",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy . (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1833,7 +1833,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* (Honours) & Logistics",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy . (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1868,7 +1868,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Business Analytics",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy . (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1899,7 +1899,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* International Accounting and Finance",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy . (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1934,7 +1934,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Banking, Financial Services and Insurance (BFSI)",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy . (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1972,7 +1972,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Computer Applications",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy . (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2776,7 +2776,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "SECOND SHIFT UNDERGRADUATE COURSES",
         "title": "B.Com* Accounting & Finance",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy . (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2960,7 +2960,7 @@
           "higherStudies": [
             "Ph.D. in Business Administration.",
             "Doctorate in Management (DBA)",
-            "specialized certifications like CFA",
+            "Specialized certifications like CFA",
             "Six Sigma",
             "Project Management Professional (PMP)."
           ]
@@ -3093,10 +3093,10 @@
         }
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc. Cardiac Care Technology 4 Years(3 Years + 1 Year Internship)",
-        "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology , provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to determine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
+        "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology, provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to determine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -3124,10 +3124,10 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc. Cardio Perfusion Technology 4 Years(3 Years + 1 Year Internship)",
-        "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % MarksinPhysics,Chemistry and Biology/ Botany + Zoology/ Biotechnology , provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
+        "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60% marks in Physics, Chemistry and Biology/ Botany + Zoology/ Biotechnology, provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -3155,7 +3155,7 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Medical Radiology and Imaging Technology 4 Years(3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
@@ -3186,7 +3186,7 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Medical Laboratory Science 4Years(3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council..",
@@ -3218,10 +3218,10 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Anaesthesia and Operation Theatre Technology 4Years(3 Years + 1 Year Internship)",
-        "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology , provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
+        "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology, provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -3249,10 +3249,10 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Physician Associates 4Years(3 Years + 1 Year Internship)",
-        "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology , provided the candidate has passed in a Biotechnology , provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
+        "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology, provided the candidate has passed in a Biotechnology, provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -3281,7 +3281,7 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Dialysis Therapy Technology 4Years(3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
@@ -3312,10 +3312,10 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc. Critical Care Technology 4Years(3 Years + 1 Year Internship)",
-        "eligibility": "Eligibility Criteria - Age : Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of the year of Admission\nQualification : HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology from a recognized Board/University in India\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association",
+        "eligibility": "Eligibility Criteria - Age: Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of the year of Admission\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology from a recognized Board/University in India\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -3343,7 +3343,7 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Optometry 5 Years (4 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Age: Completion of 17 years on or before 31st December of year of Admission\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry and Mathematics / Biology / Botany & Zoology\nPercentage of Marks: Minimum 50 % aggregate of marks in PCB / PCM\nCandidate must possess both Physical and Mental fitness to undergo the academic course and does not suffer from any intellectual disability or contagious disease",
@@ -3374,10 +3374,10 @@
         "duration": "5 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Emergency Medical Technologist (Paramedics) 4Years(3 Years + 1 Year Internship)",
-        "eligibility": "Eligibility Criteria - Age : Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of year of Admission.\nQualification : HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology has passed in each subject Separately.\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB.\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian Universities/ Academic Council.",
+        "eligibility": "Eligibility Criteria - Age: Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of year of Admission.\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology has passed in each subject Separately.\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB.\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian Universities/ Academic Council.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -3405,10 +3405,10 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Nutrition and Dietetics (Honours) 4Years(includes 6 Months Internship)",
-        "eligibility": "Eligibility Criteria - Age : Minimum age limit is 17 years and the maximum age limit is 30 years on or before 31st December of the year of Admission\nQualification : HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry and Biology / Botany & Zoology / Biotechnology / Nutrition / Home Science from a recognized Board/University in India\nPercentage of Marks : Minimum 50 % aggregate of marks in Physics, Chemistry and Biology/Botany & Zoology/ Biotechnology/Nutrition/Home Science\nCandidates who studied abroad should possess equivalent qualifications as determined by the Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian University as per the guidelines/ Academic Council.",
+        "eligibility": "Eligibility Criteria - Age: Minimum age limit is 17 years and the maximum age limit is 30 years on or before 31st December of the year of Admission\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry and Biology / Botany & Zoology / Biotechnology / Nutrition / Home Science from a recognized Board/University in India\nPercentage of Marks : Minimum 50 % aggregate of marks in Physics, Chemistry and Biology/Botany & Zoology/ Biotechnology/Nutrition/Home Science\nCandidates who studied abroad should possess equivalent qualifications as determined by the Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian University as per the guidelines/ Academic Council.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -3436,10 +3436,10 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Respiratory Technology 4Years(3 Years + 1 Year Internship)",
-        "eligibility": "Eligibility Criteria - Age : Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of year of Admission\nQualification : HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian Universities/Academic Council.",
+        "eligibility": "Eligibility Criteria - Age: Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of year of Admission\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian Universities/Academic Council.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -3467,7 +3467,7 @@
         "duration": "4 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Occupational Therapy 5 Years (4 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - 1. Candidate must have passed Senior Secondary (10+2) or equivalent with Physics, Chemistry & Biology (or Botany & Zoology) with 50 % aggregate with English pass. However, in respect of the candidates belonging to Scheduled Castes, Scheduled Tribes, or Other Backward Classes (NCL), the minimum marks obtained in Physics, Chemistry,and Biology are taken together in the qualifying examination shall be 40 % marks instead of 50% marks for Unreserved and General -EWS Candidates. In respect of PwBD/PwD candidates, the minimum marks in the qualifying examination in Physics, Chemistry, and Biology (or Botany & Zoology ) taken together shall be 40 % instead of 50%. English pass required for all categories.\n2.The candidate must have appeared in the National Eligibility Entrance Test (NEET) conducted by National Testing Agency (NTA) for the academic year of the admission. However, there shall be no minimum qualifying marks or cut-off percentile requirement for application for the admission.\n3. Admission on the basis of NEET Merit /Marks (with no cut-off marks or cut-off percentile for application) of the academic year of the admission.",
@@ -3499,7 +3499,7 @@
         "duration": "5 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
         "title": "Bachelor of Physiotherapy5 Years (4 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - 1. He/she must have passed the Higher Secondary (10+2) or equivalent examination by recognised any Indian board or a duly constituted Board or National Open School with pass marks with minimum 50% in aggregate of physics, chemistry and biology (botany & zoology),\n2. No candidate will be admitted on any ground unless he/she has appeared in the NEET examination.\n3. Admission to Bachelor of Physiotherapy program shall be made on the basis of NEET examination (with no cut-off marks or cut-off percentile for application) of the academic year of the admission. Eligibility (minimum 50% with physics, chemistry and biology) and merit list based on 10+2 passing marks.\n4. Candidates who have studied abroad and have passed the equivalent qualification as determined by the Association of Indian Universities and Equivalence Committee of the NCAHP, and must fulfil the criteria as per points 1-3 above.\n5. He/she should have attained the age of 17 years as on - current year, as on the date of admission.\n6. He/she has to furnish at the time of submission of application form, a certificate of Physical fitness from an Authorized Medical Attendant to ascertain that the candidate does not have any physical disability as per the guideline mentioned below.\n7. Guidelines regarding admission of students with “Specified Disabilities” under the Rights of Persons with Disabilities Act, 2016 with respect to admission in BPT Course",
@@ -3531,10 +3531,10 @@
         "duration": "5 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.P.T in Pediatrics and Neonatal Science 2 Years",
-        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University.Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
+        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University. Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3562,7 +3562,7 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.P.T in Obstetrics and Gynaecology Science 2 Years",
         "eligibility": "Eligibility\n1. The Candidates should have passed the Bachelor of Physiotherapy (BPT) Degree or equivalent (4 years + 6 months of compulsory internship on or before 31st May of that academic year) from a UGC recognized University in India (on campus full time program)\n2. Minimum 55% aggregate of marks or CGPA of 5.5 in qualifying examination\n3. A candidate shall, at the time of admission, submit to the Head of the Institution, a Certificate of Medical Fitness from an authorized Medical Officer certifying that the candidate is fit to undergo the academic program\n4. Candidates who have completed Bachelor of Physiotherapy (BPT) Degrees in other country Universities should obtain eligibility/ Equivalent certificates from this University before admission\n5. The Candidates who have passed a Bachelor of Physiotherapy (BPT) from other than SRM Institute of Science and Technology shall obtain a Migration Certificate from Parent University",
@@ -3593,10 +3593,10 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.P.T Community Rehabilitation 2 Years",
-        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University.Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
+        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University. Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3624,10 +3624,10 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.P.T in Musculoskeletal Science 2 Years",
-        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University.Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
+        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University. Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3655,10 +3655,10 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.P.T in NeuroScience 2 Years",
-        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University.Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
+        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University. Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3686,10 +3686,10 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.P.T in Cardio Pulmonary Science 2 Years",
-        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University.Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
+        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University. Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3717,10 +3717,10 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.P.T in Sports Science 2 Years",
-        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University.Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
+        "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University. Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3748,7 +3748,7 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.O.T Mental Health",
         "eligibility": "Eligibility\n1. The Candidates should have passed the Bachelor of Occupational Therapy (BOT) Degree or equivalent (4 years + 6 months of internship on or before 31st May of that academic year) from a UGC recognized University in India (on campus full time program)\n2. Minimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\n3. Age: Minimum age limit is 21 years on or before 31st December of year of Admission.\n4. Candidates who have passed Bachelor of Occupational Therapy (BOT) from other than SRM Institute of Science and Technology shall obtain Migration Certificate from Parent University.",
@@ -3778,7 +3778,7 @@
         }
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.O.T Neurosciences",
         "eligibility": "Eligibility\n1. The Candidates should have passed the Bachelor of Occupational Therapy (BOT) Degree or equivalent (4 years + 6 months of internship on or before 31st May of that academic year) from a UGC recognized University in India (on campus full time program)\n2. Minimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\n3. Age: Minimum age limit is 21 years on or before 31st December of year of Admission.\n4. Candidates who have passed Bachelor of Occupational Therapy (BOT) from other than SRM Institute of Science and Technology shall obtain Migration Certificate from Parent University.",
@@ -3808,7 +3808,7 @@
         }
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.O.T Musculoskeletal Sciences",
         "eligibility": "Eligibility\n1. The Candidates should have passed the Bachelor of Occupational Therapy (BOT) Degree or equivalent (4 years + 6 months of internship on or before 31st May of that academic year) from a UGC recognized University in India (on campus full time program)\n2. Minimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\n3. Age: Minimum age limit is 21 years on or before 31st December of year of Admission.\n4. Candidates who have passed Bachelor of Occupational Therapy (BOT) from other than SRM Institute of Science and Technology shall obtain Migration Certificate from Parent University.",
@@ -3838,7 +3838,7 @@
         }
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.O.T Paediatrics & Neonatology",
         "eligibility": "Eligibility\n1. The Candidates should have passed the Bachelor of Occupational Therapy (BOT) Degree or equivalent (4 years + 6 months of internship on or before 31st May of that academic year) from a UGC recognized University in India (on campus full time program)\n2. Minimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\n3. Age: Minimum age limit is 21 years on or before 31st December of year of Admission.\n4. Candidates who have passed Bachelor of Occupational Therapy (BOT) from other than SRM Institute of Science and Technology shall obtain Migration Certificate from Parent University.",
@@ -3868,10 +3868,10 @@
         }
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "Master of Optometry 2 Years",
-        "eligibility": "Eligibility\n1. Age : Minimum age limit is 21 years on or before 31th December of the year of admission to the course.\n2. Qualification : Bachelor of Optometry or equivalent (3 years + 1 year of internship) from a UGC recognized University.\n3. Percentage of Marks :Minimum 60% aggregate of marks or CGPA of 6.0 in qualifying examination. Candidate must possess both Physical and Mental fitness to undergo the academic course and does not suffer from any intellectual disability or contagious disease.",
+        "eligibility": "Eligibility\n1. Age: Minimum age limit is 21 years on or before 31th December of the year of admission to the course.\n2. Qualification: Bachelor of Optometry or equivalent (3 years + 1 year of internship) from a UGC recognized University.\n3. Percentage of Marks :Minimum 60% aggregate of marks or CGPA of 6.0 in qualifying examination. Candidate must possess both Physical and Mental fitness to undergo the academic course and does not suffer from any intellectual disability or contagious disease.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3899,10 +3899,10 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "Masters of Anaesthesia and Operation Theatre Technology 2 Years",
-        "eligibility": "Eligibility\nAge : Minimum age limit is 21 years and Maximum age limit is 28 year on or before 31st December of Admission year.\nQualification : B.Sc Operation Theatre and Anesthesia Technology, B.Sc Anesthesia Technology (3 years + 1 year internship)\nPercentage of Marks : Minimum 50 % aggregate of marks or CGPA of 5.0 in qualifying examination\nCandidates who are physically fit and mentally sound to undergo the academic course and does not suffer from any intellectual disability or contagious disease.",
+        "eligibility": "Eligibility\nAge: Minimum age limit is 21 years and Maximum age limit is 28 year on or before 31st December of Admission year.\nQualification: B.Sc Operation Theatre and Anesthesia Technology, B.Sc Anesthesia Technology (3 years + 1 year internship)\nPercentage of Marks : Minimum 50 % aggregate of marks or CGPA of 5.0 in qualifying examination\nCandidates who are physically fit and mentally sound to undergo the academic course and does not suffer from any intellectual disability or contagious disease.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3930,10 +3930,10 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "Master of Dialysis Therapy (M.DT) 2 Years",
-        "eligibility": "Eligibility\nAge : Minimum age limit is 21 years and Maximum age limit is 28 years on or before 31st December of Admission year.\nQualification : B.Sc Renal Dialysis Technology / B.Sc Dialysis Technology ( 3 years +1 year internship)\nPercentage of Marks : Minimum 50 % aggregate of marks or CGPA of 5.0 in qualifying examination.\nCandidates who are physically fit and mentally sound to undergo the academic course and does not suffer from any intellectual disability or contagious disease.",
+        "eligibility": "Eligibility\nAge: Minimum age limit is 21 years and Maximum age limit is 28 years on or before 31st December of Admission year.\nQualification: B.Sc Renal Dialysis Technology / B.Sc Dialysis Technology ( 3 years +1 year internship)\nPercentage of Marks : Minimum 50 % aggregate of marks or CGPA of 5.0 in qualifying examination.\nCandidates who are physically fit and mentally sound to undergo the academic course and does not suffer from any intellectual disability or contagious disease.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -3961,7 +3961,7 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "Master of Medical Radiography and Imaging Technology (M.RIT) 2 Years",
         "eligibility": "Eligibility\nCandidate shall have completed full time education in B.Sc. in Medical Radiology & Imaging Technology/B.Sc. Medical Technology Radio diagnosis and Imaging/ B.Sc. Radiological Technology/B.Sc. in Radiography/B.Sc. Medical Technology (X-ray)/B.Sc. Medical Imaging Technology/B.Sc. Radiology and Imaging Technology with a minimum 50% marks in B.Sc. from a UGC recognized University. Medium of Education: English\nMinimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\nAge: Minimum age limit is 21 years on or before 31st December of year of Admission.\nCandidates have to fulfill the medical standards required for admission as set out by the admission committee.",
@@ -3992,10 +3992,10 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "Master of Nutrition and Dietetics 2 Years",
-        "eligibility": "Eligibility\nAge : Minimum age limit is 21 years and Maximum age limit is 28 years on or before 31st December of Admission year.\nQualification : B.Sc Nutrition and dietetics and Food Service Management / Food Science and Nutrition / B.Sc Clinical Nutrition and Dietetics /B.Sc Food Service Management and Dietetics / Home science with majors in Nutrition and dietetics / Human science with majors in Nutrition and dietetics/Clinical Nutrition with Majors in Nutrition and Dietetics.\nPercentage of Marks : Minimum 50 % aggregate of marks or CGPA of 5.0 in qualifying examination Incase of students from foreign universities, they should have qualification recognized as equivalent to an undergraduate degree.\nCandidates who are physically fit and mentally sound to undergo the academic course and does not suffer from any intellectual disability or contagious disease.",
+        "eligibility": "Eligibility\nAge: Minimum age limit is 21 years and Maximum age limit is 28 years on or before 31st December of Admission year.\nQualification: B.Sc Nutrition and dietetics and Food Service Management / Food Science and Nutrition / B.Sc Clinical Nutrition and Dietetics /B.Sc Food Service Management and Dietetics / Home science with majors in Nutrition and dietetics / Human science with majors in Nutrition and dietetics/Clinical Nutrition with Majors in Nutrition and Dietetics.\nPercentage of Marks : Minimum 50 % aggregate of marks or CGPA of 5.0 in qualifying examination Incase of students from foreign universities, they should have qualification recognized as equivalent to an undergraduate degree.\nCandidates who are physically fit and mentally sound to undergo the academic course and does not suffer from any intellectual disability or contagious disease.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -4023,7 +4023,7 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "Master of Medical Laboratory Sciences(M.MLS) 2 Years",
         "eligibility": "Eligibility\nCandidate shall have passed a B.Sc. Medical Laboratory technology from a UGC recognized University.\nMedium of Education: English.\nMinimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\nAge: Minimum age limit is 21 years on or before 31st December of year of Admission.\nIn case of students from foreign Universities, they should have qualifications recognized as equivalent to an Undergraduate degree.\nCandidates have to fulfill the medical standards required for admission as set out by the admission committee.",
@@ -4054,7 +4054,7 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "Master of Respiratory Technology (M.RT) 2 Years",
         "eligibility": "Eligibility\nCandidate shall have passed B.Sc. in Respiratory Therapy 3.5 years to 4 years (regular mode) from a UGC recognized University.\nMedium of Education: English.\nMinimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\nAge: Minimum age limit is 21 years on or before 31st December of year of Admission.\nIn case of students from foreign Universities, they should have qualifications recognized as equivalent to an Undergraduate degree.\nCandidates have to fulfill the medical standards required for admission as set out by the admission committee.",
@@ -4085,9 +4085,9 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
-        "title": "Master of Advance care Paramedics 2 Years",
+        "title": "Master of Advance Care Paramedics 2 Years",
         "eligibility": "Eligibility\nCandidate shall have passed a B.Sc. AECT/TCM/ETCT/Critical care Technology/Anaesthesia Technology (regular mode) from a UGC-recognized University.\nMedium of Education: English\nMinimum 50% aggregate of marks in qualifying examination.\nAge: Minimum age limit is 21 years Maximum age limit is 28 years on or before 31st December of year of Admission.\nIn case of students from foreign Universities, they should have qualifications recognized as equivalent to an Undergraduate degree.\nCandidates have to fulfill the medical standards required for admission as set out by the admission committee.",
         "lateralEntry": false,
         "partTime": false,
@@ -4116,7 +4116,7 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.Sc. Cardiovascular Sciences (Echocardiography) 2 Years",
         "eligibility": "Eligibility\nAge limit: Completed the age of 21 years on or before 31st December of the year of admission to the program.\nUnder-graduate degree from a recognized University with minimum 50% marks or CGPA of 5.0.\nIn case of students from foreign Universities, they should have qualifications recognised as equivalent to an Under-graduate degree.\nQualifying degree: B.Sc. in Cardiac Care Technology.",
@@ -4147,7 +4147,7 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.Sc. Perfusion Technology (Cardiothoracic Surgery) 2 Years",
         "eligibility": "Eligibility\nAge limit: Completed the age of 21 years on or before 31st December of the year of admission to the program.\nUnder-graduate degree from a recognized University with minimum 50% marks or CGPA of 5.0.\nIn case of students from foreign Universities, they should have qualifications recognised as equivalent to an Under-graduate degree.\nQualifying degree: B.Sc. Cardio Perfusion Technology/ B.Sc. Cardiac Care Technology/ B.Sc. Anaesthesia Technology/ B.Sc. Critical Care Technology/B.Sc. Respiratory Care Technology.",
@@ -4178,7 +4178,7 @@
         "duration": "2 Years"
       },
       {
-        "faculty": "MEDICINE AND ALLIED HEALTH SCINCES",
+        "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
         "title": "M.Sc Critical Care Technology 2 Years",
         "eligibility": "Eligibility\n1. Age: Minimum age limit is 21 years and Maximum age limit is 28 years on or before 31st December of Admission year.\n2. Qualification: B.Sc Critical Care Technology / Operation Theatre and Anaesthesia Technology / Anaesthesia Technology / Emergency and Trauma Care / Respiratory Care Technology / Cardiac Care Technology / Physician Assistant / Cardio Perfusion Technology / Renal Dialysis Technology / Physician Assistant (3 years + 1 year internship) from recognized Institution.\n3. Percentage of Marks: Minimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\n4. Candidates who are physically fit and mentally sound to undergo the academic course and do not suffer from any intellectual disability or contagious disease",
@@ -4433,7 +4433,7 @@
     "intro": "Experience the best of Placement & Academic Excellence",
     "items": [
       {
-        "title": "Placement in the Fortune 500 companies",
+        "title": "Placement in the Fortune 500 Companies",
         "image": {
           "src": "/assets/tiruchirappalli/why/placement-fortune-500.webp",
           "alt": "Two SRMIST Tiruchirappalli students with folders outside the institute building",
@@ -4442,7 +4442,7 @@
         }
       },
       {
-        "title": "Semester Abroad Program in 9+ countries",
+        "title": "Semester Abroad Program in 9+ Countries",
         "image": {
           "src": "/assets/tiruchirappalli/why/semester-abroad.webp",
           "alt": "Students with visiting international faculty at an international relations event",
@@ -4460,7 +4460,7 @@
         }
       },
       {
-        "title": "Support for Innovation & Start-ups",
+        "title": "Support for Innovation & Start-Ups",
         "image": {
           "src": "/assets/tiruchirappalli/why/innovation-start-ups.webp",
           "alt": "Guest speaker presenting an IoT and green-energy technology talk",
@@ -4507,7 +4507,7 @@
     ]
   },
   "collaborations": {
-    "heading": "Gain global exposure with Semester abroad programs in 40+ countries",
+    "heading": "Gain global exposure with Semester Abroad programs in 40+ countries",
     "items": [
       {
         "name": "Massachusetts Institute of Technology",
@@ -4613,7 +4613,7 @@
         "name": "AKILA L",
         "batch": "2026 BATCH",
         "department": "B.TECH - ECE",
-        "ctc": "CTC : 20.7 LPA",
+        "ctc": "CTC: 20.7 LPA",
         "company": "Optum",
         "photo": {
           "src": "/assets/tiruchirappalli/placements/akila-l.png",
@@ -4632,7 +4632,7 @@
         "name": "LOGESHWARI S",
         "batch": "2026 BATCH",
         "department": "B.TECH - ECE",
-        "ctc": "CTC : 14 LPA",
+        "ctc": "CTC: 14 LPA",
         "company": "Barclays",
         "photo": {
           "src": "/assets/tiruchirappalli/placements/logeshwari-s.png",
@@ -4651,7 +4651,7 @@
         "name": "AMARNATH C",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE(AI&ML)",
-        "ctc": "CTC : 18 LPA",
+        "ctc": "CTC: 18 LPA",
         "company": "Evernorth Health Services",
         "photo": {
           "src": "/assets/tiruchirappalli/placements/amarnath-c.png",
@@ -4670,7 +4670,7 @@
         "name": "MEGHAVARSHINI M",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE(AI&ML)",
-        "ctc": "CTC : 12.35 LPA",
+        "ctc": "CTC: 12.35 LPA",
         "company": "Commonwealth Bank of Australia",
         "photo": {
           "src": "/assets/tiruchirappalli/placements/meghavarshini-m.png",
@@ -4689,7 +4689,7 @@
         "name": "SRIDEVI S",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE(AI&ML)",
-        "ctc": "CTC : 12 LPA",
+        "ctc": "CTC: 12 LPA",
         "company": "Airspan",
         "photo": {
           "src": "/assets/tiruchirappalli/placements/sridevi-s.jpg",
@@ -4708,7 +4708,7 @@
         "name": "BHARATH KUMAR K",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE(AI&ML)",
-        "ctc": "CTC : 12 LPA",
+        "ctc": "CTC: 12 LPA",
         "company": "potpie.ai",
         "photo": {
           "src": "/assets/tiruchirappalli/placements/bharath-kumar-k.png",
@@ -4727,7 +4727,7 @@
         "name": "SHRI RAAM AC",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE(AI&ML)",
-        "ctc": "CTC : 12 LPA",
+        "ctc": "CTC: 12 LPA",
         "company": "Tomoro.tech",
         "photo": {
           "src": "/assets/tiruchirappalli/placements/shri-raam-ac.jpg",
@@ -4746,7 +4746,7 @@
         "name": "SRIPATHI TEJAVARDHAN",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE(AI&ML)",
-        "ctc": "CTC : 12 LPA",
+        "ctc": "CTC: 12 LPA",
         "company": "CME Group",
         "photo": {
           "src": "/assets/tiruchirappalli/placements/sripathi-tejavardhan.png",
@@ -5113,7 +5113,7 @@
     "items": [
       {
         "q": "What is the eligibility for B.Tech?",
-        "a": "Applicant should have passed in Higher secondary examination (10, +2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate ( 3 subjects) in Physics (mandatory) , Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India , CBSE , ISCE , Matriculation , IB or NIOS"
+        "a": "Applicant should have passed in Higher secondary examination (10, +2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate ( 3 subjects) in Physics (mandatory), Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India, CBSE, ISCE, Matriculation, IB or NIOS"
       },
       {
         "q": "Is lateral entry available for B.Tech?",
@@ -5295,16 +5295,16 @@
       "benefits": [
         {
           "value": "40%",
-          "title": "NRI & OCI students",
+          "title": "NRI & OCI Students",
           "text": "Hostel room rent concession"
         },
         {
           "value": "100%",
-          "title": "Foreign nationals",
+          "title": "Foreign Nationals",
           "text": "Hostel room rent waiver"
         }
       ],
-      "payment": "NRI and OCI: INR or USD  |  Foreign nationals: USD only.",
+      "payment": "NRI and OCI: INR or USD  |  Foreign Nationals: USD only.",
       "conditions": [
         "Hostel concessions apply only to room rent. Mess, deposits and other applicable charges are separate.",
         "Scholarships and hostel concessions are proposed and subject to institutional approval.",

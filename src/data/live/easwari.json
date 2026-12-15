@@ -419,7 +419,7 @@
       {
         "faculty": "Ph.D.",
         "section": null,
-        "title": "Ph.D. - Available in all Disciplines",
+        "title": "Ph.D. - Available in all disciplines",
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
@@ -441,7 +441,7 @@
     "heading": "Why SRM Easwari",
     "items": [
       {
-        "title": "Safely located within Chennai City",
+        "title": "Safely Located within Chennai City",
         "image": {
           "src": "/assets/easwari/client/chennai-city-aerial.webp",
           "alt": "Aerial view of the SRM Easwari campus buildings in Chennai city",
@@ -482,7 +482,7 @@
         "videoUrl": "https://www.youtube.com/watch?v=Fu8d6F6DWHA"
       },
       {
-        "title": "Support for Innovation & Start - ups",
+        "title": "Support for Innovation & Start-Ups",
         "image": {
           "src": "/assets/easwari/client/innovation-centre-startup-conclave.webp",
           "alt": "Students at the SRM Easwari Innovation Centre startup conclave",
@@ -491,7 +491,7 @@
         }
       },
       {
-        "title": "Placement in Top MNC’s",
+        "title": "Placement in Top MNCs",
         "image": {
           "src": "/assets/easwari/client/placement-day-2026.webp",
           "alt": "Students celebrating Placement Day, Batch 2022–2026",
@@ -500,7 +500,7 @@
         }
       },
       {
-        "title": "Vibrant campus life",
+        "title": "Vibrant Campus Life",
         "image": {
           "src": "/assets/easwari/client/campus-fest-fireworks.webp",
           "alt": "Fireworks over the SRM Easwari stage at a campus fest",
@@ -509,7 +509,7 @@
         }
       },
       {
-        "title": "Green & Eco Friendly Campus",
+        "title": "Green & Eco-Friendly Campus",
         "image": {
           "src": "/assets/easwari/client/green-campus-entrance.webp",
           "alt": "Tree-covered main entrance of the campus from above",
@@ -1721,7 +1721,7 @@
         "name": "Aswanth Ram A S",
         "line2": "M.S. in Electrical & Computer Engg. Illinois Institute of Technology, Chicago",
         "line3": "SRM Easwari Alumni",
-        "quote": "Easwari Engineering college, a place where I was able to connect and build my career, and the reason why I am here now with multiple PhD offers from ivy leagues in USA.",
+        "quote": "Easwari Engineering College, a place where I was able to connect and build my career, and the reason why I am here now with multiple PhD offers from Ivy Leagues in the USA.",
         "photo": {
           "src": "/assets/easwari/testimonials/aswanth-ram-a-s.png",
           "alt": "Aswanth Ram A S",
