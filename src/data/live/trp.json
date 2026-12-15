@@ -143,7 +143,7 @@
             "Government and urban development sectors"
           ],
           "higherStudies": [
-            "M.Tech / MS in Structural Engineering",
+            "M.E / M.Tech / MS in Structural Engineering",
             "Construction Engineering and Management",
             "Geotechnical Engineering",
             "Transportation Engineering"
@@ -174,7 +174,7 @@
             "Fintech, startups and digital enterprises"
           ],
           "higherStudies": [
-            "M.Tech / MS in Computer Science and Engineering",
+            "M.E / M.Tech / MS in Computer Science and Engineering",
             "Data Science",
             "Cyber Security",
             "AI and Machine Learning"
@@ -205,7 +205,7 @@
             "Healthcare, finance and technology sectors"
           ],
           "higherStudies": [
-            "M.Tech / MS in AI and Machine Learning",
+            "M.E / M.Tech / MS in AI and Machine Learning",
             "Data Science",
             "Computer Science",
             "Robotics"
@@ -236,7 +236,7 @@
             "Renewable energy and infrastructure"
           ],
           "higherStudies": [
-            "M.Tech / MS in Electrical Engineering",
+            "M.E / M.Tech / MS in Electrical Engineering",
             "Power Systems",
             "Power Electronics",
             "Renewable Energy"
@@ -268,7 +268,7 @@
             "Embedded and hardware product companies"
           ],
           "higherStudies": [
-            "M.Tech / MS in ECE",
+            "M.E / M.Tech / MS in ECE",
             "VLSI Design",
             "Communication Systems",
             "Embedded Systems",
@@ -301,7 +301,7 @@
             "Product design and engineering services"
           ],
           "higherStudies": [
-            "M.Tech / MS in Mechanical Engineering",
+            "M.E / M.Tech / MS in Mechanical Engineering",
             "Manufacturing Engineering",
             "Thermal Engineering",
             "Robotics and Automation"
@@ -363,7 +363,7 @@
             "Digital solutions and infrastructure"
           ],
           "higherStudies": [
-            "M.Tech / MS in Information Technology",
+            "M.E / M.Tech / MS in Information Technology",
             "Computer Science",
             "Cyber Security",
             "Data Science"
@@ -1153,7 +1153,8 @@
     "Client update (Nov 2026): HiTech Library image (Why TRP? and Life at SRM TRP) now the client library photo (students with a laptop among bookshelves), replacing the interim computer-lab photo.",
     "feesForeign (USD) from client sheet SRM IST TRC INT FEES Final.xlsx, tab SRM TRP (2027), Dec 2026. Ph.D programmes are not in the sheet.",
     "UG/PG profile, duration and eligibility added Dec 2026: overview and career boxes reused from matching Ramapuram courses (B.Tech -> B.E wording), new content for AI & DS, M.E Thermal, M.E VLSI. Eligibility from the common TRP eligibility text.",
-    "international (Dec 2026, client: menu like Ramapuram, no Domestic tab): all content from TRP only – tabs International (programmes.feesForeign) + Scholarships (hero.scholarships, verbatim from apply.trp.srmtrichy.edu.in). No Hostel & Mess tab: TRP publishes no hostel/mess details (apply site has none; main site not readable). eyebrow/heading/lead are the shared SRM international-band wording; campus from contact.address; rank line from the rankings badges (NAAC A+, NBA, Anna University autonomy) – TRP has no NIRF line; why points written by us from TRP fees, scholarships and the Malaysia internship."
+    "international (Dec 2026, client: menu like Ramapuram, no Domestic tab): all content from TRP only – tabs International (programmes.feesForeign), Hostel & Mess and Scholarships & Concessions (both copied from Tiruchirappalli, see the next note). eyebrow/heading/lead are the shared SRM international-band wording; campus from contact.address; rank line from the rankings badges (NAAC A+, NBA, Anna University autonomy) – TRP has no NIRF line; why points written by us from TRP fees, scholarships and the Malaysia internship.",
+    "international.hostel + international.concessions (15 Dec 2026, client): same content as the Tiruchirappalli tabs, only the name changed (priceLabel \"International hostel package – SRM TRP\"). Replaces the earlier TRP banner-scholarship cards in this tab; the banner strip itself is unchanged."
   ],
   "steps": {
     "heading": "Your admission, step by step",
@@ -1548,6 +1549,7 @@
   "international": {
     "tabs": [
       "international",
+      "hostel",
       "scholarships"
     ],
     "eyebrow": "International Admissions 2027–28",
@@ -1578,27 +1580,102 @@
     "photoPosition": "45% 62%",
     "concessions": {
       "heading": "Scholarships & Concessions",
-      "subheading": "Scholarships for deserving NRI / OCI / PIO students",
+      "subheading": "Proposed fee and concession policy – category-wise comparison",
+      "columns": [
+        "NRI",
+        "OCI",
+        "Foreign Nationals",
+        "NRI Sponsored*"
+      ],
+      "rows": [
+        {
+          "label": "Passport",
+          "values": [
+            "Indian",
+            "Foreign",
+            "Foreign",
+            "Indian*"
+          ]
+        },
+        {
+          "label": "OCI card",
+          "values": [
+            "Not applicable",
+            "Required",
+            "Not applicable",
+            "Not applicable*"
+          ]
+        },
+        {
+          "label": "INR payment",
+          "values": [
+            "Yes",
+            "Yes",
+            "No",
+            "Subject to approval*"
+          ]
+        },
+        {
+          "label": "USD payment",
+          "values": [
+            "Yes",
+            "Yes",
+            "Yes",
+            "Subject to approval*"
+          ]
+        },
+        {
+          "label": "Hostel room rent concession",
+          "values": [
+            "40%",
+            "40%",
+            "100%",
+            "Nil*"
+          ],
+          "highlight": true
+        },
+        {
+          "label": "Merit scholarship",
+          "values": [
+            "As per policy",
+            "As per policy",
+            "As per policy",
+            "Subject to policy*"
+          ]
+        }
+      ],
       "benefits": [
         {
           "value": "40%",
-          "title": "Chairman – Merit Scholarship",
-          "text": "For NRI/OCI/PIO students, based on Grade 12th marks. Eligibility: Score 70% and above in PCM."
+          "title": "NRI & OCI students",
+          "text": "Hostel room rent concession"
         },
         {
-          "value": "75%",
-          "title": "Economic Scholarship",
-          "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
-        },
-        {
-          "title": "Special Scholarship",
-          "text": "For students from Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE)."
-        },
-        {
-          "value": "1500+",
-          "title": "Students every year",
-          "text": "avail themselves of various scholarships."
+          "value": "100%",
+          "title": "Foreign nationals",
+          "text": "Hostel room rent waiver"
         }
+      ],
+      "payment": "NRI and OCI: INR or USD  |  Foreign nationals: USD only.",
+      "conditions": [
+        "Hostel concessions apply only to room rent. Mess, deposits and other applicable charges are separate.",
+        "Scholarships and hostel concessions are proposed and subject to institutional approval.",
+        "* NRI-sponsored details are provisional and require confirmation before publication."
+      ]
+    },
+    "hostel": {
+      "heading": "Hostel & Mess Fee Structure",
+      "text": "Comfortable and affordable campus accommodation for students from across the world.",
+      "price": "₹1,00,000 / year",
+      "priceLabel": "International hostel package – SRM TRP",
+      "priceNote": "Including accommodation, mess and applicable amenities.",
+      "amenities": [
+        "3 sharing Air Conditioned Attach Bath rooms",
+        "Mess Facilities",
+        "Laundry",
+        "Gymnasium",
+        "Separate Boys & Girls Hostels",
+        "International Community"
       ]
     }
   }
