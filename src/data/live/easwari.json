@@ -12,7 +12,31 @@
     ],
     "button": "Registration Open for 2027",
     "formHeading": "Admissions Open 2027",
-    "text": "SRM Easwari, Chennai is a place for learning, discovery, innovation, expression, and discourse."
+    "text": "SRM Easwari, Chennai is a place for learning, discovery, innovation, expression, and discourse.",
+    "scholarships": {
+      "heading": "Scholarships for deserving NRI / OCI / PIO students",
+      "items": [
+        {
+          "value": "40%",
+          "title": "Chairman – Merit Scholarship",
+          "text": "For NRI/OCI/PIO students, based on Grade 12th marks. Eligibility: Score 70% and above in PCM."
+        },
+        {
+          "value": "75%",
+          "title": "Economic Scholarship",
+          "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
+        },
+        {
+          "title": "Special Scholarship",
+          "text": "For students from Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE)."
+        },
+        {
+          "value": "1500+",
+          "title": "Students every year",
+          "text": "avail themselves of various scholarships."
+        }
+      ]
+    }
   },
   "logo": {
     "src": "/assets/easwari/logo/eec-logo.png",
@@ -327,7 +351,11 @@
         "level": "PhD",
         "hideActions": true
       }
-    ]
+    ],
+    "explore": {
+      "url": "https://drive.google.com/file/d/17qRqHIV9JUr4VqRuZs9FAakHZhrS04Y7/view",
+      "title": "Explore SRM Easwari programmes"
+    }
   },
   "steps": {
     "items": [
@@ -339,7 +367,7 @@
     ]
   },
   "why": {
-    "heading": "Why SRM Easwari, Chennai?",
+    "heading": "Why SRM Easwari",
     "items": [
       {
         "title": "Safely located within Chennai City",
@@ -360,7 +388,7 @@
         }
       },
       {
-        "title": "Semester Abroad Program",
+        "title": "Semester Abroad & International Internship",
         "image": {
           "src": "/assets/easwari/client/global-immersion-singapore.webp",
           "alt": "Students at NUS, Singapore on the India–Singapore Global Immersion Programme 2026",
@@ -369,21 +397,26 @@
         }
       },
       {
-        "title": "Vibrant campus life",
+        "title": "Foreign Language Program",
         "image": {
-          "src": "/assets/easwari/client/campus-fest-fireworks.webp",
-          "alt": "Fireworks over the SRM Easwari stage at a campus fest",
-          "width": 1440,
-          "height": 959
+          "src": "/assets/easwari/hero/hero-bg.webp",
+          "alt": "Easwari student studying at a library desk",
+          "width": 1000,
+          "height": 521
         }
       },
       {
-        "title": "Green & Eco Friendly Campus",
+        "title": "Centres of Excellence",
+        "image": null,
+        "videoUrl": "https://www.youtube.com/watch?v=Fu8d6F6DWHA"
+      },
+      {
+        "title": "Support for Innovation & Start - ups",
         "image": {
-          "src": "/assets/easwari/client/green-campus-entrance.webp",
-          "alt": "Tree-covered main entrance of the campus from above",
-          "width": 1400,
-          "height": 788
+          "src": "/assets/easwari/client/innovation-centre-startup-conclave.webp",
+          "alt": "Students at the SRM Easwari Innovation Centre startup conclave",
+          "width": 1600,
+          "height": 949
         }
       },
       {
@@ -396,6 +429,15 @@
         }
       },
       {
+        "title": "Vibrant campus life",
+        "image": {
+          "src": "/assets/easwari/client/campus-fest-fireworks.webp",
+          "alt": "Fireworks over the SRM Easwari stage at a campus fest",
+          "width": 1440,
+          "height": 959
+        }
+      },
+      {
         "title": "Student Clubs",
         "image": {
           "src": "/assets/easwari/client/student-clubs-fashion-show.webp",
@@ -405,16 +447,16 @@
         }
       },
       {
-        "title": "Support for Innovation & Start - ups",
+        "title": "Green & Eco Friendly Campus",
         "image": {
-          "src": "/assets/easwari/client/innovation-centre-startup-conclave.webp",
-          "alt": "Students at the SRM Easwari Innovation Centre startup conclave",
-          "width": 1600,
-          "height": 949
+          "src": "/assets/easwari/client/green-campus-entrance.webp",
+          "alt": "Tree-covered main entrance of the campus from above",
+          "width": 1400,
+          "height": 788
         }
       }
     ],
-    "intro": "A fully automated library with 1,00,000+ books and e-resources, a 300-bed multispeciality hospital on campus, separate hostels and a green campus with 900+ trees."
+    "intro": "With 25+ Centres of Excellence, students get hands-on exposure to AI, robotics, automation and more through industry-grade labs. This practical training is backed by 98%+ placements, 500+ recruiters and offers of up to ₹50 LPA."
   },
   "collaborations": {
     "heading": "Global Academic Collaboration",
@@ -465,7 +507,645 @@
         }
       }
     ],
-    "intro": "104 national and industry MoUs and 21 international MoUs – with partners such as the University of Liverpool (UK), University of Windsor (Canada), Northern Illinois University (USA) and RWTH Aachen University (Germany)."
+    "intro": "104 national and industry MoUs and 21 international MoUs – with partners such as the University of Liverpool (UK), University of Windsor (Canada), Northern Illinois University (USA) and RWTH Aachen University (Germany).",
+    "groups": [
+      {
+        "title": "Global Academic & Research Partnerships",
+        "items": [
+          {
+            "name": "Nan Kai University of Science and Technology",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-nan-kai.webp",
+              "alt": "Nan Kai University of Science and Technology logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Ming Chi University of Technology",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-ming-chi.webp",
+              "alt": "Ming Chi University of Technology logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Fo Guang University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-fo-guang.webp",
+              "alt": "Fo Guang University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Tunghai University International College",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-tunghai.webp",
+              "alt": "Tunghai University International College logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "National University of Kaohsiung",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-kaohsiung.webp",
+              "alt": "National University of Kaohsiung logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "National Ilan University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-ilan.webp",
+              "alt": "National Ilan University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "National Formosa University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-formosa.webp",
+              "alt": "National Formosa University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Tatung University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-tatung.webp",
+              "alt": "Tatung University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "ITB Indonesia",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-itb.webp",
+              "alt": "ITB Indonesia logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Regent College London",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-regent-college-london.webp",
+              "alt": "Regent College London logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "aivancity School of AI & Data for Business & Society",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-aivancity.webp",
+              "alt": "aivancity School of AI & Data for Business & Society logo",
+              "width": 480,
+              "height": 200
+            }
+          }
+        ]
+      },
+      {
+        "title": "International Academic Progression",
+        "items": [
+          {
+            "name": "Massachusetts Institute of Technology",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-mit.webp",
+              "alt": "Massachusetts Institute of Technology logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Imperial College London",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-imperial.webp",
+              "alt": "Imperial College London logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "The University of Manchester",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-manchester.webp",
+              "alt": "The University of Manchester logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Stanford University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-stanford.webp",
+              "alt": "Stanford University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "New York University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-nyu.webp",
+              "alt": "New York University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Arizona State University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-asu.webp",
+              "alt": "Arizona State University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "The University of Edinburgh",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-edinburgh.webp",
+              "alt": "The University of Edinburgh logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "UNSW Sydney",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-unsw.webp",
+              "alt": "UNSW Sydney logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "National Taiwan University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-ntu-taiwan.webp",
+              "alt": "National Taiwan University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "The University of Dublin",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-dublin.webp",
+              "alt": "The University of Dublin logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "National University of Singapore",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-nus.webp",
+              "alt": "National University of Singapore logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Duke University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-duke.webp",
+              "alt": "Duke University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Purdue University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-purdue.webp",
+              "alt": "Purdue University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Illinois Urbana-Champaign",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-illinois.webp",
+              "alt": "University of Illinois Urbana-Champaign logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "The University of Texas at Austin",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-ut-austin.webp",
+              "alt": "The University of Texas at Austin logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Ottawa",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-uottawa.webp",
+              "alt": "University of Ottawa logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Birmingham",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-birmingham.webp",
+              "alt": "University of Birmingham logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Utrecht University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-utrecht.webp",
+              "alt": "Utrecht University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of York",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-york.webp",
+              "alt": "University of York logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "The University of Warwick",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-warwick.webp",
+              "alt": "The University of Warwick logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Michigan",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-michigan.webp",
+              "alt": "University of Michigan logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Rice University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-rice.webp",
+              "alt": "Rice University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Queen Mary University of London",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-queen-mary.webp",
+              "alt": "Queen Mary University of London logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Southern California",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-usc.webp",
+              "alt": "University of Southern California logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "RMIT University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-rmit.webp",
+              "alt": "RMIT University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Liverpool",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-liverpool.webp",
+              "alt": "University of Liverpool logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Rochester",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-rochester.webp",
+              "alt": "University of Rochester logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Technology Sydney",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-uts.webp",
+              "alt": "University of Technology Sydney logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "KTH Royal Institute of Technology",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-kth.webp",
+              "alt": "KTH Royal Institute of Technology logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "The University of Western Australia",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-uwa.webp",
+              "alt": "The University of Western Australia logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Monash University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-monash.webp",
+              "alt": "Monash University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Adelaide University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-adelaide.webp",
+              "alt": "Adelaide University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Toronto",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-toronto.webp",
+              "alt": "University of Toronto logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Nanyang Technological University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/progression-ntu-singapore.webp",
+              "alt": "Nanyang Technological University logo",
+              "width": 480,
+              "height": 200
+            }
+          }
+        ]
+      },
+      {
+        "title": "International Research Collaborations",
+        "items": [
+          {
+            "name": "Trinity College Dublin",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-trinity-college-dublin.webp",
+              "alt": "Trinity College Dublin logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Aristotle University of Thessaloniki",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-aristotle.webp",
+              "alt": "Aristotle University of Thessaloniki logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Arizona State University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-asu.webp",
+              "alt": "Arizona State University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Brunel University London",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-brunel.webp",
+              "alt": "Brunel University London logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Central South University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-central-south.webp",
+              "alt": "Central South University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "East China Jiaotong University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-ecjtu.webp",
+              "alt": "East China Jiaotong University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "China University of Geosciences",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-cug.webp",
+              "alt": "China University of Geosciences logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Johns Hopkins University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-johns-hopkins.webp",
+              "alt": "Johns Hopkins University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Ton Duc Thang University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-ton-duc-thang.webp",
+              "alt": "Ton Duc Thang University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "National Tsing Hua University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-tsing-hua.webp",
+              "alt": "National Tsing Hua University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Kyushu Institute of Technology",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-kyutech.webp",
+              "alt": "Kyushu Institute of Technology logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Mekelle University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-mekelle.webp",
+              "alt": "Mekelle University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Monash University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-monash.webp",
+              "alt": "Monash University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Hanoi University of Science and Technology",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-hust.webp",
+              "alt": "Hanoi University of Science and Technology logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Qassim University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-qassim.webp",
+              "alt": "Qassim University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "The University of Melbourne",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-melbourne.webp",
+              "alt": "The University of Melbourne logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University College Cork",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-ucc.webp",
+              "alt": "University College Cork logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Dschang",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-dschang.webp",
+              "alt": "University of Dschang logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Birmingham",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-birmingham.webp",
+              "alt": "University of Birmingham logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Oxford",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-oxford.webp",
+              "alt": "University of Oxford logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Manchester University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-manchester-university.webp",
+              "alt": "Manchester University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "The University of Sydney",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-sydney.webp",
+              "alt": "The University of Sydney logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Ottawa",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-uottawa.webp",
+              "alt": "University of Ottawa logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "University of Strathclyde",
+            "logo": {
+              "src": "/assets/easwari/collaborations/research-strathclyde.webp",
+              "alt": "University of Strathclyde logo",
+              "width": 480,
+              "height": 200
+            }
+          }
+        ]
+      }
+    ]
   },
   "placements": {
     "heading": "Our Star Achievers 2026",
@@ -683,52 +1363,276 @@
           "width": 200,
           "height": 72
         }
+      },
+      {
+        "name": "Goldman Sachs",
+        "logo": {
+          "src": "/assets/easwari/recruiters/goldman-sachs.webp",
+          "alt": "Goldman Sachs",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Juspay",
+        "logo": {
+          "src": "/assets/easwari/recruiters/juspay.webp",
+          "alt": "Juspay",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Citi",
+        "logo": {
+          "src": "/assets/easwari/recruiters/citi.webp",
+          "alt": "Citi",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Mr. Cooper / Rocket",
+        "logo": {
+          "src": "/assets/easwari/recruiters/mr-cooper-rocket.webp",
+          "alt": "Mr. Cooper / Rocket",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Accenture",
+        "logo": {
+          "src": "/assets/easwari/recruiters/accenture.webp",
+          "alt": "Accenture",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "J.P. Morgan",
+        "logo": {
+          "src": "/assets/easwari/recruiters/jp-morgan.webp",
+          "alt": "J.P. Morgan",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Prodapt",
+        "logo": {
+          "src": "/assets/easwari/recruiters/prodapt.webp",
+          "alt": "Prodapt",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Silicon Labs",
+        "logo": {
+          "src": "/assets/easwari/recruiters/silicon-labs.webp",
+          "alt": "Silicon Labs",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "KONE",
+        "logo": {
+          "src": "/assets/easwari/recruiters/kone.webp",
+          "alt": "KONE",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "JGC",
+        "logo": {
+          "src": "/assets/easwari/recruiters/jgc.webp",
+          "alt": "JGC",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Caterpillar",
+        "logo": {
+          "src": "/assets/easwari/recruiters/caterpillar.webp",
+          "alt": "Caterpillar",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Cisco",
+        "logo": {
+          "src": "/assets/easwari/recruiters/cisco.webp",
+          "alt": "Cisco",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "ServiceNow",
+        "logo": {
+          "src": "/assets/easwari/recruiters/servicenow.webp",
+          "alt": "ServiceNow",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "DTCC",
+        "logo": {
+          "src": "/assets/easwari/recruiters/dtcc.webp",
+          "alt": "DTCC",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Soliton",
+        "logo": {
+          "src": "/assets/easwari/recruiters/soliton.webp",
+          "alt": "Soliton",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "LTM",
+        "logo": {
+          "src": "/assets/easwari/recruiters/ltm.webp",
+          "alt": "LTM",
+          "width": 500,
+          "height": 180
+        }
       }
     ]
   },
   "ctaHeading": "2026 Record Setting Placements With Highest Package of 50 LPA from Top Companies",
   "campus": {
-    "heading": "Life at SRM Easwari, Chennai",
+    "heading": "Student Life at SRM Easwari, Chennai",
     "items": [
       {
-        "src": "/assets/easwari/hero/hero-bg.webp",
-        "alt": "Easwari student studying at a library desk",
-        "width": 1000,
-        "height": 521,
-        "title": "Library",
-        "tag": "Campus"
+        "src": "/assets/easwari/student-life/nss-unit.webp",
+        "alt": "NSS volunteers with the Easwari Engineering College National Service Scheme banner",
+        "width": 1400,
+        "height": 1046,
+        "title": "NSS Unit",
+        "tag": "NSS"
       },
       {
-        "src": "/assets/easwari/client/green-campus-entrance.webp",
-        "alt": "Tree-covered main entrance of the campus from above",
+        "src": "/assets/easwari/student-life/nss-clean-up-drive.webp",
+        "alt": "NSS volunteers collecting waste during a clean-up drive",
+        "width": 1400,
+        "height": 1002,
+        "title": "Clean-up Drive",
+        "tag": "NSS"
+      },
+      {
+        "src": "/assets/easwari/student-life/nss-campus-clean-up.webp",
+        "alt": "NSS volunteers clearing garden waste on campus",
+        "width": 1400,
+        "height": 927,
+        "title": "Campus Clean-up",
+        "tag": "NSS"
+      },
+      {
+        "src": "/assets/easwari/student-life/yrc-blood-donation-day.webp",
+        "alt": "YRC volunteers with certificates on National Voluntary Blood Donation Day",
+        "width": 1400,
+        "height": 1050,
+        "title": "National Voluntary Blood Donation Day",
+        "tag": "YRC"
+      },
+      {
+        "src": "/assets/easwari/student-life/yrc-coastal-cleanup-day.webp",
+        "alt": "Students on a Chennai beach for International Coastal Cleanup Day",
+        "width": 1380,
+        "height": 886,
+        "title": "International Coastal Cleanup Day",
+        "tag": "YRC"
+      },
+      {
+        "src": "/assets/easwari/student-life/rotaract-tree-planting.webp",
+        "alt": "Planting a sapling during a Rotaract tree planting drive",
+        "width": 1120,
+        "height": 1400,
+        "title": "Tree Planting Drive",
+        "tag": "Rotaract"
+      },
+      {
+        "src": "/assets/easwari/student-life/rotaract-community-meet.webp",
+        "alt": "Rotaract members with elders at a community meet",
+        "width": 1400,
+        "height": 1050,
+        "title": "Community Meet",
+        "tag": "Rotaract"
+      },
+      {
+        "src": "/assets/easwari/student-life/rotaract-spreading-smiles.webp",
+        "alt": "Rotaract volunteer with a child at the Spreading Smiles street event in Chennai",
+        "width": 1050,
+        "height": 1400,
+        "title": "Spreading Smiles",
+        "tag": "Rotaract"
+      },
+      {
+        "src": "/assets/easwari/student-life/rotaract-football-meet.webp",
+        "alt": "Players and Rotaract members at a football meet",
+        "width": 1269,
+        "height": 943,
+        "title": "Football Meet",
+        "tag": "Rotaract"
+      },
+      {
+        "src": "/assets/easwari/student-life/rotaract-community-programme.webp",
+        "alt": "Rotaract Club of SRM Easwari Engineering College community programme",
         "width": 1400,
         "height": 788,
-        "title": "Green Campus",
-        "tag": "Campus"
+        "title": "Community Programme",
+        "tag": "Rotaract"
       },
       {
-        "src": "/assets/easwari/infrastructure/automobile-engineering-lab.jpg",
-        "alt": "Automobile Engineering laboratory",
-        "width": 500,
-        "height": 500,
-        "title": "Automobile Engineering Lab",
-        "tag": "Labs"
+        "src": "/assets/easwari/student-life/sports-volleyball.webp",
+        "alt": "Volleyball match on the campus court",
+        "width": 1400,
+        "height": 728,
+        "title": "Volleyball",
+        "tag": "Sports"
       },
       {
-        "src": "/assets/easwari/client/robotics-lab-student.webp",
-        "alt": "Student programming a robotic arm in the Robotics lab",
-        "width": 1600,
-        "height": 1065,
-        "title": "Robotics Lab",
-        "tag": "Labs"
+        "src": "/assets/easwari/student-life/campus-life-dance.webp",
+        "alt": "Students performing a classical dance on stage",
+        "width": 672,
+        "height": 448,
+        "title": "Cultural Dance",
+        "tag": "Campus Life"
       },
       {
-        "src": "/assets/easwari/client/robotics-lab-abb-arm.webp",
-        "alt": "Students and faculty with an ABB robot arm in the Robotics lab",
-        "width": 1600,
-        "height": 1065,
-        "title": "ABB Robotics Lab",
-        "tag": "Labs"
+        "src": "/assets/easwari/student-life/campus-life-fest.webp",
+        "alt": "Students celebrating with coloured smoke at a campus event",
+        "width": 405,
+        "height": 274,
+        "title": "Campus Celebrations",
+        "tag": "Campus Life"
+      },
+      {
+        "src": "/assets/easwari/student-life/campus-life-homecoming.webp",
+        "alt": "Alumni at the Homecoming 2026 photo wall",
+        "width": 304,
+        "height": 191,
+        "title": "Homecoming 2026",
+        "tag": "Campus Life"
+      },
+      {
+        "src": "/assets/easwari/student-life/campus-life-friends.webp",
+        "alt": "Two students on a swing on campus",
+        "width": 304,
+        "height": 196,
+        "title": "Campus Moments",
+        "tag": "Campus Life"
       },
       {
         "src": "/assets/easwari/client/campus-fest-fireworks.webp",
@@ -736,7 +1640,7 @@
         "width": 1440,
         "height": 959,
         "title": "Campus Fest",
-        "tag": "Student Life"
+        "tag": "Campus Life"
       },
       {
         "src": "/assets/easwari/client/student-clubs-fashion-show.webp",
@@ -744,7 +1648,7 @@
         "width": 1254,
         "height": 1254,
         "title": "Student Clubs",
-        "tag": "Student Life"
+        "tag": "Campus Life"
       }
     ]
   },
@@ -887,7 +1791,12 @@
     "Client feedback (Nov 2026): stats1 band replaced with the four figures from the client graphic – 98% Placement, 10% Higher Education Abroad, 50 LPA Highest Package, 20+ Centre of Excellence (previous 30 Years, 25K+ Alumni, 1424+ Placed, 432 Companies, 51 LPA removed). Note: the graphic says 50 LPA while the placements heading elsewhere says 51 LPA – to be confirmed.",
     "Client feedback (Nov 2026): institution name used consistently as 'SRM Easwari, Chennai' – replaces 'SRM Easwari, Ramapuram' and 'SRM EEC' (Why heading/tab, promo text, meta.shortName, Life at… heading). Formal name 'SRM Easwari Engineering College' (video title, consent text) and the alumni tag 'SRM Easwari Alumni' unchanged.",
     "Client photos (Nov 2026): Why tiles 01–08 now use client-supplied photos (city aerial, ABB welding cell, NUS Singapore immersion, fest fireworks, green entrance, Placement Day 2022–2026, fashion show, Innovation Centre conclave); Life at SRM Easwari: Green Campus, Campus Fest (was Live Music on Campus), Student Clubs photos replaced and two Robotics Lab photos added (the awaited Robotics lab photo). All WebP, max 1600 px; matching of photos to tiles, titles and alt texts are ours.",
-    "Life at SRM Easwari kept at 7 photos (gallery layout = 1 large + 6): old Computer Lab photo removed to make room for the two Robotics Lab photos."
+    "Life at SRM Easwari kept at 7 photos (gallery layout = 1 large + 6): old Computer Lab photo removed to make room for the two Robotics Lab photos.",
+    "hero.scholarships (Dec 2026): from client doc \"Scholarships intl\" (same as SRM TRP): 40% Chairman Merit, 75% Economic, Gulf special scholarship, 1500+ students a year.",
+    "why: Foreign Language Program uses the Easwari library photo as a stand-in until the client sends a Foreign Language photo (Dec 2026).",
+    "international (Dec 2026): Fee Structure section with only the Hostel & Mess and Scholarships & Concessions tabs (client). Hostel text and amenities reused from Ramapuram as placeholder content, NO fee shown; scholarships = the Easwari client doc \"Scholarships intl\". Replace with Easwari hostel/fee details when the client shares them.",
+    "international intro band (Dec 2026): same layout and headline as Ramapuram (client). Campus, rank (from rankings: NIRF 101–150, NAAC A, autonomous), why points and photo are Easwari-specific; no fee or concession claims.",
+    "programmes.explore (Dec 2026): client asked to replace \"View eligibility\" on the cards with \"Explore\", opening this Google Drive file in a popup."
   ],
   "factsHeading": {
     "eyebrow": "Research",
@@ -973,5 +1882,74 @@
         "text": "₹22 lakh StartupTN grant for a Pre-Incubation Centre, and recognised as the Chennai District Hub by EDII-TN."
       }
     ]
+  },
+  "international": {
+    "tabs": [
+      "hostel",
+      "scholarships"
+    ],
+    "eyebrow": "International Admissions 2027–28",
+    "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
+    "campus": "SRM Easwari Engineering College – Ramapuram, Chennai, India",
+    "rank": "NIRF 101–150 band · NAAC ‘A’ Grade · Autonomous, affiliated to Anna University.",
+    "lead": "Discover an affordable pathway to engineering and management education in India, designed for:",
+    "audiences": [
+      "Foreign passport holders",
+      "Non-Resident Indians (NRI)",
+      "Overseas Citizens of India (OCI)",
+      "NRI-sponsored students"
+    ],
+    "whyHeading": "Why choose SRM Easwari, Chennai?",
+    "why": [
+      "Scholarships of up to 75% for deserving international students",
+      "Engineering, technology, management and computer applications programmes",
+      "Semester abroad and international internship opportunities",
+      "A safe, green campus within Chennai city",
+      "Personalised international admission guidance"
+    ],
+    "photo": {
+      "src": "/assets/easwari/client/global-immersion-singapore.webp",
+      "alt": "SRM Easwari students at NUS, Singapore on the India–Singapore Global Immersion Programme 2026",
+      "width": 960,
+      "height": 1280
+    },
+    "photoPosition": "50% 100%",
+    "hostel": {
+      "heading": "Hostel & Mess Facilities",
+      "text": "Comfortable and affordable campus accommodation for students from across the world.",
+      "amenities": [
+        "3 sharing Air Conditioned Attach Bath rooms",
+        "Mess Facilities",
+        "Laundry",
+        "Gymnasium",
+        "Separate Boys & Girls Hostels",
+        "International Community"
+      ]
+    },
+    "concessions": {
+      "heading": "Scholarships & Concessions",
+      "subheading": "Scholarships for deserving NRI / OCI / PIO students",
+      "benefits": [
+        {
+          "value": "40%",
+          "title": "Chairman – Merit Scholarship",
+          "text": "For NRI/OCI/PIO students, based on Grade 12th marks. Eligibility: Score 70% and above in PCM."
+        },
+        {
+          "value": "75%",
+          "title": "Economic Scholarship",
+          "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
+        },
+        {
+          "title": "Special Scholarship",
+          "text": "For students from Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE)."
+        },
+        {
+          "value": "1500+",
+          "title": "Students every year",
+          "text": "avail themselves of various scholarships."
+        }
+      ]
+    }
   }
 }

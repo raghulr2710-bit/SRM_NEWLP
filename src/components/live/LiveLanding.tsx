@@ -107,10 +107,24 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
     faqs: !!live.faqs?.items.length,
   };
   const intlMenu = site.intlMenu && !!live.international;
+  // Eligibility fallback when a site has no UG eligibility panel: one card per level, from the programme list.
+  // Levels that share the same wording become one card, e.g. "Postgraduate & Ph.D.".
+  const LEVEL_LABEL: Record<string, string> = { UG: "Undergraduate", PG: "Postgraduate", PhD: "Ph.D." };
+  const levelEligibility: { label: string; text: string; levels: string[]; degrees: string[] }[] = [];
+  if (!ug)
+    for (const c of live.programmes.items) {
+      if (!c.eligibility || !LEVEL_LABEL[c.level]) continue;
+      let row = levelEligibility.find((l) => l.text === c.eligibility);
+      if (!row) levelEligibility.push((row = { label: "", text: c.eligibility, levels: [], degrees: [] }));
+      if (!row.levels.includes(c.level)) row.levels.push(c.level);
+      const degree = c.title.split(/\s[–-]\s/)[0].split(/\s+/)[0];
+      if (degree && !row.degrees.includes(degree)) row.degrees.push(degree);
+      row.label = row.levels.map((l) => LEVEL_LABEL[l]).join(" & ");
+    }
   const menuTabs: TabItem[] = [
     { id: "top", label: "Home", icon: "Home" },
     { id: "offer", label: "Programmes", icon: "BookOpen" },
-    { id: "fees", label: "Fee Structure", icon: "Wallet", children: FEE_TABS.map((t) => ({ id: `fees-${t.id}`, label: t.label, target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })) },
+    { id: "fees", label: "Fee Structure", icon: "Wallet", children: FEE_TABS.filter((t) => !live.international?.tabs || live.international.tabs.includes(t.id)).map((t) => ({ id: `fees-${t.id}`, label: t.label, target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })) },
     { id: "eligibility", label: "Eligibility", icon: "ClipboardCheck" },
     { id: ENQUIRY_ANCHOR, label: "Apply Now", icon: "Send", cta: true },
   ];
@@ -360,13 +374,13 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                 {live.programmes.heading}
               </Heading>
               <div>
-                <LiveCourses items={live.programmes.items as LiveCourse[]} ugEligibility={ug} flabsUgNote={live.programmes.flabsUgNote} flabsStats={live.placements?.facultyStats} wording={site.courseWording} commonEligibility={live.programmes.commonEligibility} compactCards={site.compactCourseCards} lateral={lateral} />
+                <LiveCourses items={live.programmes.items as LiveCourse[]} ugEligibility={ug} flabsUgNote={live.programmes.flabsUgNote} flabsStats={live.placements?.facultyStats} wording={site.courseWording} commonEligibility={live.programmes.commonEligibility} compactCards={site.compactCourseCards} lateral={lateral} explore={live.programmes.explore} />
               </div>
             </div>
           </section>
 
           {live.international && <IntlFees data={live.international} items={live.programmes.items as LiveCourse[]} />}
-          {intlMenu && <EligibilityBlock ug={ug} lateral={lateral} intl={live.international} />}
+          {intlMenu && <EligibilityBlock ug={ug} lateral={lateral} intl={live.international} levels={levelEligibility} />}
 
           {live.stats1?.length ? <S.stats1 {...sp} /> : null}
           {has.placements && <S.placements {...sp} />}

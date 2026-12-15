@@ -1,9 +1,11 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from "react";
+import { createElement, useEffect, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from "react";
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
-import { ArrowLeft, ArrowRight, Briefcase, Building2, Leaf, Lightbulb, MapPin, Music2, Plane, Quote, Sparkles, Users, type LucideIcon } from "lucide-react";
+import { ArrowLeft, ArrowRight, Briefcase, Building2, Cpu, Languages, Leaf, Lightbulb, MapPin, Music2, Plane, Play, Quote, Sparkles, Users, type LucideIcon } from "lucide-react";
+import { youTubeId } from "@/components/common/VideoEmbed";
+import { AutoScrollRow } from "../AutoScrollRow";
 import type { LiveImg } from "../types";
 
 /** Easwari client pieces (state / pointer / scroll driven). Server sections pass plain data + children only. */
@@ -120,54 +122,113 @@ export function TiltCard({ children, className = "" }: { children: ReactNode; cl
   );
 }
 
-/**
- * Motion Studio: aceternity-components-focus-cards.
- * Hovering (or focusing) one photo blurs and dims the others and reveals its title.
- * Titles are always shown on touch devices.
- */
-export function FocusGallery({ items }: { items: (LiveImg & { title: string; tag?: string })[] }) {
-  const [active, setActive] = useState<number | null>(null);
-  // Bento that fits one screen on desktop: 5 × 2 grid, featured photo 2 × 2, six photos 1 × 1.
-  // With six photos the last one spans two columns (desktop and phone) so the grid has no hole.
-  const span = (i: number) =>
-    i === 0
-      ? "col-span-2 aspect-[16/10] sm:row-span-2 sm:aspect-auto"
-      : items.length === 6 && i === 5
-        ? "col-span-2 aspect-[16/10] sm:col-span-1 sm:aspect-auto lg:col-span-2"
-        : i === 6
-        ? "aspect-square sm:col-span-3 sm:aspect-auto lg:col-span-1"
-        : "aspect-square sm:aspect-auto";
+/** Pill tabs shared by the partner logos and the student life gallery. */
+function PillTabs({ tabs, active, onPick, label, counts }: { tabs: string[]; active: string; onPick: (t: string) => void; label: string; counts?: number[] }) {
   return (
-    <ul
-      className="grid grid-cols-2 gap-3 sm:auto-rows-[11rem] sm:grid-cols-3 lg:h-[min(60vh,32rem)] lg:min-h-[24rem] lg:grid-cols-5 lg:grid-rows-2 lg:gap-3.5"
-      onMouseLeave={() => setActive(null)}
-    >
-      {items.map((it, i) => {
-        const dim = active !== null && active !== i;
-        const on = active === i;
+    <div role="tablist" aria-label={label} className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 sm:flex-wrap sm:justify-center">
+      {tabs.map((t, i) => {
+        const on = t === active;
         return (
-          <li
-            key={it.src + i}
-            tabIndex={0}
-            onMouseEnter={() => setActive(i)}
-            onFocus={() => setActive(i)}
-            onBlur={() => setActive(null)}
-            className={`relative overflow-hidden rounded-2xl bg-brand-soft outline-none ring-offset-2 transition-[filter,transform,opacity] duration-300 ease-out focus-visible:ring-2 focus-visible:ring-brand motion-reduce:transition-opacity ${span(i)} ${
-              dim ? "opacity-60 blur-[3px] motion-safe:scale-[0.98] motion-reduce:blur-none" : ""
+          <button
+            key={t}
+            type="button"
+            role="tab"
+            aria-selected={on}
+            onClick={() => onPick(t)}
+            className={`inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[var(--hl)] ${
+              on ? "border-transparent bg-brand text-white" : "border-line bg-white text-ink hover:border-brand/40"
             }`}
           >
-            <Image src={it.src} alt={it.alt} fill sizes={i === 0 ? "(min-width:1024px) 40vw, 100vw" : "(min-width:1024px) 20vw, 50vw"} className={`object-cover transition-transform duration-700 ease-out ${on ? "scale-105" : ""}`} />
-            {/* caption – always visible (tag + title), stronger on the featured photo */}
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--brand-deep)]/85 via-black/15 to-transparent" />
-            <div className={`absolute inset-x-0 bottom-0 flex flex-col items-start gap-1.5 ${i === 0 ? "p-4 sm:p-6" : "p-3 sm:p-3.5"}`}>
-              {it.tag && <span className="rounded-full bg-[var(--hl)] px-2.5 py-0.5 text-xs font-semibold text-brand-ink">{it.tag}</span>}
-              <span className={`font-display font-semibold leading-snug text-white drop-shadow ${i === 0 ? "text-xl sm:text-3xl" : "text-sm sm:text-base"}`}>{it.title}</span>
-              {i === 0 && <span aria-hidden="true" className="mt-1 block h-1 w-10 rounded-full bg-[var(--hl)]" />}
-            </div>
-          </li>
+            {t}
+            {counts && <span className={`rounded-full px-1.5 text-xs tabular-nums ${on ? "bg-[var(--hl)] text-brand-ink" : "bg-brand-soft text-brand"}`}>{counts[i]}</span>}
+          </button>
         );
       })}
-    </ul>
+    </div>
+  );
+}
+
+/**
+ * Partner logos by category. Every logo file is the same padded 480 × 200 canvas,
+ * so the cards line up at one size whatever the logo's shape.
+ */
+export function PartnerLogoTabs({ groups }: { groups: { title: string; items: { name: string; logo: LiveImg }[] }[] }) {
+  const [tab, setTab] = useState(groups[0]?.title ?? "");
+  const reduce = useReducedMotion();
+  const cur = groups.find((g) => g.title === tab) ?? groups[0];
+  if (!cur) return null;
+  return (
+    <div className="mt-10 lg:mt-12">
+      <div className="flex justify-center">
+        <PillTabs tabs={groups.map((g) => g.title)} active={cur.title} onPick={setTab} label="Partner categories" counts={groups.map((g) => g.items.length)} />
+      </div>
+      <ul role="tabpanel" aria-label={cur.title} className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-6">
+        {cur.items.map((p, i) => (
+          <motion.li
+            key={cur.title + p.name}
+            initial={reduce ? false : { opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.3, delay: Math.min(i, 12) * 0.025, ease: [0.16, 1, 0.3, 1] }}
+            className="flex flex-col items-center rounded-2xl border border-line bg-white p-3 shadow-[0_18px_40px_-34px_rgba(60,10,20,0.45)] transition-[border-color,transform] duration-200 hover:-translate-y-0.5 hover:border-[var(--hl)] sm:p-4"
+          >
+            <span className="relative block aspect-[12/5] w-full">
+              <Image src={p.logo.src} alt={p.logo.alt} fill sizes="(min-width:1280px) 180px, (min-width:640px) 30vw, 45vw" className="object-contain" />
+            </span>
+            <span aria-hidden="true" className="mt-2 block h-0.5 w-6 rounded-full bg-[var(--hl)]" />
+            <p className="mt-1.5 text-center text-xs font-medium leading-snug text-muted sm:text-[0.8125rem]">{p.name}</p>
+          </motion.li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+type GalleryItem = LiveImg & { title: string; tag?: string };
+
+function GalleryCard({ it }: { it: GalleryItem }) {
+  return (
+    <figure className="group relative h-60 overflow-hidden rounded-2xl bg-brand-soft shadow-[0_18px_36px_-26px_rgba(60,10,20,0.6)] sm:h-72 lg:h-80" style={{ aspectRatio: `${Math.min(Math.max(it.width / it.height, 0.75), 1.6)}` }}>
+      <Image src={it.src} alt={it.alt} fill sizes="(min-width:1024px) 520px, 80vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
+      <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--brand-deep)]/80 via-transparent to-transparent" />
+      <figcaption className="absolute inset-x-0 bottom-0 flex flex-col items-start gap-1.5 p-4">
+        {it.tag && <span className="rounded-full bg-[var(--hl)] px-2.5 py-0.5 text-xs font-semibold text-brand-ink">{it.tag}</span>}
+        <span className="font-display text-base font-semibold leading-snug text-white drop-shadow sm:text-lg">{it.title}</span>
+      </figcaption>
+    </figure>
+  );
+}
+
+/**
+ * Student life: "All" plus one tab per category (the photo's tag, first-seen order).
+ * Four or more photos run in the shared auto-scrolling row with arrows (same as the
+ * other landing pages); smaller categories sit in a centred static row.
+ */
+export function CampusTabs({ items }: { items: GalleryItem[] }) {
+  const ALL = "All";
+  const tags = [ALL, ...new Set(items.map((it) => it.tag ?? "Campus"))];
+  const [tab, setTab] = useState(ALL);
+  const shown = tab === ALL ? items : items.filter((it) => (it.tag ?? "Campus") === tab);
+  return (
+    <div>
+      <PillTabs tabs={tags} active={tab} onPick={setTab} label="Student life categories" counts={tags.map((t) => (t === ALL ? items.length : items.filter((it) => (it.tag ?? "Campus") === t).length))} />
+      <div role="tabpanel" aria-label={tab} className="mt-4 sm:mt-5">
+        {shown.length >= 4 ? (
+          <AutoScrollRow key={tab} label={`${tab} photos`}>
+            {shown.map((it) => (
+              <GalleryCard key={it.src} it={it} />
+            ))}
+          </AutoScrollRow>
+        ) : (
+          <ul key={tab} className="no-scrollbar flex gap-5 overflow-x-auto py-3 sm:justify-center">
+            {shown.map((it) => (
+              <li key={it.src} className="shrink-0">
+                <GalleryCard it={it} />
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
   );
 }
 
@@ -320,7 +381,11 @@ export function QuoteSlider({ items, interval = 6500 }: { items: Story[]; interv
 /* ------------------------------------------------------------------ */
 
 const WHY_ICON = (t: string): LucideIcon =>
-  /chennai|located|city/i.test(t)
+  /language/i.test(t)
+    ? Languages
+    : /excellence/i.test(t)
+      ? Cpu
+      : /chennai|located|city/i.test(t)
     ? MapPin
     : /infrastructure|lab/i.test(t)
       ? Building2
@@ -338,16 +403,69 @@ const WHY_ICON = (t: string): LucideIcon =>
                   ? Lightbulb
                   : Sparkles;
 
-export function WhyShowcase({ items, interval = 4500 }: { items: { title: string; image: LiveImg }[]; interval?: number }) {
+type WhyItem = { title: string; image: LiveImg | null; videoUrl?: string };
+
+/** Click-to-play YouTube tile for the Why panel: thumbnail first, player only after a click. */
+function WhyVideo({ url, title, onPlay }: { url: string; title: string; onPlay: () => void }) {
+  const id = youTubeId(url);
+  const [playing, setPlaying] = useState(false);
+  const [thumb, setThumb] = useState(id ? `https://i.ytimg.com/vi/${id}/maxresdefault.jpg` : "");
+  const toHq = () => setThumb((t) => (t.includes("hqdefault") ? t : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`));
+  if (!id) return null;
+  if (playing)
+    return (
+      <iframe
+        className="absolute inset-0 h-full w-full bg-black"
+        src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
+        title={title}
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowFullScreen
+      />
+    );
+  return (
+    <button
+      type="button"
+      onClick={() => {
+        setPlaying(true);
+        onPlay();
+      }}
+      className="group absolute inset-0 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-[var(--hl)]"
+    >
+      {/* eslint-disable-next-line @next/next/no-img-element -- remote YouTube thumbnail with fallback */}
+      <img
+        src={thumb}
+        alt=""
+        loading="lazy"
+        onLoad={(e) => e.currentTarget.naturalWidth < 200 && toHq()}
+        onError={toHq}
+        className="absolute inset-0 h-full w-full scale-[1.02] object-cover transition-transform duration-700 group-hover:scale-[1.06]"
+      />
+      <span className="absolute inset-0 z-10 flex items-center justify-center">
+        <span aria-hidden="true" className="absolute h-24 w-24 rounded-full border border-white/60 transition-transform duration-500 group-hover:scale-110" />
+        <span className="relative flex h-[4.25rem] w-[4.25rem] items-center justify-center rounded-full bg-[var(--hl)] text-brand-ink shadow-lg transition-transform duration-300 group-hover:scale-105">
+          <Play aria-hidden="true" className="ml-1 h-7 w-7 fill-current" />
+        </span>
+      </span>
+      <span className="sr-only">Play video: {title}</span>
+    </button>
+  );
+}
+
+export function WhyShowcase({ items, interval = 4500 }: { items: WhyItem[]; interval?: number }) {
   const [active, setActive] = useState(0);
   const [hold, setHold] = useState(false);
+  const [videoOn, setVideoOn] = useState(false);
   const reduce = useReducedMotion();
   const n = items.length;
+  const pick = (i: number) => {
+    if (i !== active) setVideoOn(false);
+    setActive(i);
+  };
   useEffect(() => {
-    if (hold || reduce || n < 2) return;
+    if (hold || videoOn || reduce || n < 2) return;
     const t = window.setTimeout(() => setActive((a) => (a + 1) % n), interval);
     return () => window.clearTimeout(t);
-  }, [active, hold, reduce, n, interval]);
+  }, [active, hold, videoOn, reduce, n, interval]);
   const cur = items[active];
   if (!cur) return null;
 
@@ -368,8 +486,8 @@ export function WhyShowcase({ items, interval = 4500 }: { items: { title: string
             <li key={it.title}>
               <button
                 type="button"
-                onClick={() => setActive(i)}
-                onMouseEnter={() => setActive(i)}
+                onClick={() => pick(i)}
+                onMouseEnter={() => pick(i)}
                 aria-pressed={on}
                 className={`group relative flex h-full min-h-[4.75rem] w-full cursor-pointer items-center gap-3 overflow-hidden rounded-2xl border p-3 text-left transition-[background-color,border-color,color,box-shadow] duration-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[var(--hl)] sm:min-h-[5.5rem] sm:gap-4 sm:p-4 ${
                   on ? "border-transparent bg-gradient-to-br from-brand to-[var(--brand-deep)] text-white shadow-[0_18px_36px_-22px_rgba(60,10,20,0.7)]" : "border-line bg-white text-ink hover:border-[var(--hl)]"
@@ -382,7 +500,7 @@ export function WhyShowcase({ items, interval = 4500 }: { items: { title: string
                   <span className={`block font-display text-xs font-semibold tracking-[0.12em] ${on ? "text-[var(--hl)]" : "text-brand/60"}`}>{String(i + 1).padStart(2, "0")}</span>
                   <span className="block text-[0.8125rem] font-semibold leading-snug sm:text-[0.95rem]">{it.title}</span>
                 </span>
-                {on && !reduce && !hold && (
+                {on && !reduce && !hold && !videoOn && (
                   <motion.span
                     key={`p${active}`}
                     aria-hidden="true"
@@ -402,25 +520,44 @@ export function WhyShowcase({ items, interval = 4500 }: { items: { title: string
       <div className="relative order-1 aspect-[4/3] overflow-hidden rounded-3xl bg-brand-soft shadow-[0_40px_80px_-50px_rgba(60,10,20,0.7)] lg:order-2 lg:aspect-auto lg:min-h-[24rem]">
         <AnimatePresence initial={false}>
           <motion.div
-            key={cur.image.src}
+            key={cur.image?.src ?? cur.videoUrl ?? cur.title}
             className="absolute inset-0"
             initial={reduce ? { opacity: 0 } : { opacity: 0, scale: 1.06 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: reduce ? 0.15 : 0.7, ease: [0.16, 1, 0.3, 1] }}
           >
-            <Image src={cur.image.src} alt={cur.image.alt} fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
+            {cur.image ? (
+              <Image src={cur.image.src} alt={cur.image.alt} fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
+            ) : cur.videoUrl ? (
+              <WhyVideo url={cur.videoUrl} title={cur.title} onPlay={() => setVideoOn(true)} />
+            ) : (
+              <WhyPlaceholder title={cur.title} />
+            )}
           </motion.div>
         </AnimatePresence>
-        <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--brand-deep)]/85 via-transparent to-transparent" />
-        <span aria-hidden="true" className="pointer-events-none absolute inset-y-6 left-0 w-1.5 rounded-r-full bg-[var(--hl)]" />
-        <div className="absolute inset-x-5 bottom-5 text-white" aria-live="polite">
+        {!videoOn && (
+          <>
+            <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--brand-deep)]/85 via-transparent to-transparent" />
+            <span aria-hidden="true" className="pointer-events-none absolute inset-y-6 left-0 w-1.5 rounded-r-full bg-[var(--hl)]" />
+          </>
+        )}
+        <div className={`pointer-events-none absolute inset-x-5 bottom-5 text-white transition-opacity ${videoOn ? "opacity-0" : ""}`} aria-live="polite">
           <p className="font-display text-sm font-semibold tracking-[0.14em] text-[var(--hl)]">
             {String(active + 1).padStart(2, "0")} / {String(n).padStart(2, "0")}
           </p>
           <p className="mt-1 font-display text-xl font-semibold leading-snug sm:text-2xl">{cur.title}</p>
         </div>
       </div>
+    </div>
+  );
+}
+
+/** Branded stand-in for a reason whose photo has not been supplied yet. */
+function WhyPlaceholder({ title }: { title: string }) {
+  return (
+    <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-brand to-[var(--brand-deep)]">
+      {createElement(WHY_ICON(title), { "aria-hidden": true, className: "h-28 w-28 text-[var(--hl)]/80", strokeWidth: 1.25 })}
     </div>
   );
 }

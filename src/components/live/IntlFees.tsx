@@ -9,7 +9,7 @@
 
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
-import { BadgeCheck, BedDouble, Dumbbell, Globe2, GraduationCap, Headset, House, IndianRupee, MapPin, ReceiptText, Shirt, Soup, Trophy, Users, Wallet, type LucideIcon } from "lucide-react";
+import { BadgeCheck, BedDouble, ScrollText, Dumbbell, Globe2, GraduationCap, Headset, House, IndianRupee, MapPin, ReceiptText, Shirt, Soup, Trophy, Users, Wallet, type LucideIcon } from "lucide-react";
 import type { LiveInternational } from "./types";
 import { facultyLabel, splitTitle, type LiveCourse, type UgEligibility } from "./LiveCourses";
 import { Heading } from "./parts";
@@ -74,16 +74,17 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
 }
 
 export function IntlFees({ data, items }: { data: LiveInternational; items: LiveCourse[] }) {
-  const [tab, setTab] = useState<FeeTab>("domestic");
+  const tabs = FEE_TABS.filter((t) => !data.tabs || data.tabs.includes(t.id));
+  const [tab, setTab] = useState<FeeTab>(tabs[0]?.id ?? "domestic");
 
   useEffect(() => {
     const fromHash = () => {
       const m = location.hash.match(/^#fees-(\w+)/);
-      if (m && FEE_TABS.some((t) => t.id === m[1])) setTab(m[1] as FeeTab);
+      if (m && tabs.some((t) => t.id === m[1])) setTab(m[1] as FeeTab);
     };
     const onEvent = (e: Event) => {
       const id = (e as CustomEvent<string>).detail;
-      if (FEE_TABS.some((t) => t.id === id)) setTab(id as FeeTab);
+      if (tabs.some((t) => t.id === id)) setTab(id as FeeTab);
     };
     fromHash();
     window.addEventListener("hashchange", fromHash);
@@ -92,19 +93,21 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
       window.removeEventListener("hashchange", fromHash);
       window.removeEventListener(FEES_TAB_EVENT, onEvent);
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- tabs come from static page data
   }, []);
 
   const c = data.concessions;
   return (
-    <section id="fees" className="scroll-mt-10 bg-surface-alt pb-12 lg:pb-16">
+    <section id="fees" className={`scroll-mt-10 bg-surface-alt pb-12 lg:pb-16 ${data.heading ? "" : "pt-2"}`}>
         {/* ---------- international admissions intro: content + student photo, reasons row ---------- */}
+        {data.heading && (
         <div className="relative isolate overflow-hidden bg-brand-ink text-white">
           <span aria-hidden="true" className="absolute inset-x-0 bottom-0 z-10 h-1.5 bg-[var(--hl)]" />
           <div className="grid lg:grid-cols-[1.25fr_1fr]">
             {/* photo first on mobile, right column on desktop */}
             {data.photo && (
               <div className="relative order-first aspect-[4/3] sm:aspect-[16/10] lg:order-last lg:aspect-auto lg:min-h-[36rem]">
-                <Image src={data.photo.src} alt={data.photo.alt} fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover object-[50%_22%]" />
+                <Image src={data.photo.src} alt={data.photo.alt} fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" style={{ objectPosition: data.photoPosition ?? "50% 22%" }} />
                 <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-brand-ink to-transparent lg:hidden" />
               </div>
             )}
@@ -121,12 +124,14 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
               <p className="mt-4 flex items-start gap-2 text-sm text-white/80 sm:text-base">
                 <MapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[var(--hl)]" /> {data.campus}
               </p>
+              {data.rank && (
               <p className="mt-4 inline-flex items-start gap-2.5 rounded-xl bg-white/10 px-3.5 py-2.5 text-sm font-semibold text-white">
                 <Trophy aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[var(--hl)]" /> {data.rank}
               </p>
+              )}
               <p className="mt-6 text-sm leading-relaxed text-white/85 sm:text-base">{data.lead}</p>
               <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
-                {data.audiences.map((a) => (
+                {(data.audiences ?? []).map((a) => (
                   <li key={a} className="flex items-center gap-2.5 rounded-xl border border-white/15 bg-white/[0.06] px-3.5 py-3 text-sm font-semibold">
                     <BadgeCheck aria-hidden="true" className="h-5 w-5 shrink-0 text-[var(--hl)]" /> {a}
                   </li>
@@ -139,7 +144,7 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
             <div className="container-x">
             <h3 className="font-display text-lg text-white">{data.whyHeading}</h3>
             <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-              {data.why.map((w, i) => {
+              {(data.why ?? []).map((w, i) => {
                 const Icon = WHY_ICONS[i % WHY_ICONS.length];
                 return (
                   <li key={w} className="flex items-start gap-3 rounded-xl bg-white p-4 text-sm font-medium leading-snug text-ink lg:flex-col">
@@ -154,6 +159,7 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
             </div>
           </div>
         </div>
+        )}
 
       <div className="container-x">
         {/* ---------- fee structure tabs ---------- */}
@@ -162,7 +168,7 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
             Fee Structure 2027–28
           </Heading>
           <div role="tablist" aria-label="Fee structure" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:justify-center">
-            {FEE_TABS.map((t) => {
+            {tabs.map((t) => {
               const on = t.id === tab;
               return (
                 <button
@@ -188,7 +194,7 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
                 items={items}
                 pick={(x) => x.feesForeign}
                 valueHead="Fees (USD, all-inclusive)"
-                note={`Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}`}
+                note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined}
               />
             )}
             {tab === "hostel" && (
@@ -196,11 +202,13 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
                 <div>
                   <h3 className="font-display text-xl text-ink">{data.hostel.heading}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{data.hostel.text}</p>
+                  {data.hostel.price && (
                   <div className="mt-5 rounded-2xl bg-brand-ink p-5 text-white">
                     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--hl)]">{data.hostel.priceLabel}</p>
                     <p className="mt-1 font-display text-3xl">{data.hostel.price}</p>
                     <p className="mt-1 text-sm text-white/80">{data.hostel.priceNote}</p>
                   </div>
+                  )}
                 </div>
                 <ul className="grid gap-3 sm:grid-cols-2">
                   {data.hostel.amenities.map((a, i) => {
@@ -221,12 +229,14 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
               <div>
                 <h3 className="font-display text-xl text-ink">{c.heading}</h3>
                 {c.subheading && <p className="mt-1 text-sm text-muted">{c.subheading}</p>}
+                {c.rows?.length ? (
+                <>
                 <div className="mt-4 overflow-x-auto rounded-xl border border-line">
                   <table className="w-full min-w-[40rem] text-center text-sm">
                     <thead className="bg-brand text-white">
                       <tr>
                         <th scope="col" className="sticky left-0 z-10 bg-brand px-4 py-3 text-left font-semibold">Particulars</th>
-                        {c.columns.map((h) => (
+                        {(c.columns ?? []).map((h) => (
                           <th key={h} scope="col" className="px-3 py-3 font-semibold">{h}</th>
                         ))}
                       </tr>
@@ -244,10 +254,13 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
                   </table>
                 </div>
                 <p className="mt-2 text-xs text-muted sm:hidden">Swipe the table sideways to see all categories.</p>
+                </>
+                ) : null}
+                {c.benefits?.length ? (
                 <div className="mt-5 grid gap-3 sm:grid-cols-2">
                   {c.benefits.map((b) => (
                     <div key={b.title} className="flex items-center gap-4 rounded-xl border border-line bg-surface-alt/60 p-4">
-                      <p className="font-display text-3xl font-bold text-emerald-700">{b.value}</p>
+                      {b.value && <p className="font-display text-3xl font-bold text-emerald-700">{b.value}</p>}
                       <div>
                         <p className="font-semibold text-ink">{b.title}</p>
                         <p className="text-sm text-muted">{b.text}</p>
@@ -255,15 +268,20 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
                     </div>
                   ))}
                 </div>
+                ) : null}
+                {c.payment && (
                 <p className="mt-5 text-sm text-ink">
                   <span className="font-semibold text-brand">Payment flexibility: </span>
                   {c.payment}
                 </p>
+                )}
+                {c.conditions?.length ? (
                 <ul className="mt-3 space-y-1.5 text-sm text-muted">
                   {c.conditions.map((x) => (
                     <li key={x}>{x}</li>
                   ))}
                 </ul>
+                ) : null}
               </div>
             )}
           </div>
@@ -274,16 +292,66 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
 }
 
 /** Eligibility at a glance: Indian (regular), international applicants and lateral entry. */
-export function EligibilityBlock({ ug, lateral, intl }: { ug?: UgEligibility; lateral?: { eligibility: string }; intl?: LiveInternational }) {
+type LevelEligibility = { label: string; text: string; levels: string[]; degrees: string[] };
+
+/** One eligibility rule (a level or levels sharing the same wording): icon header, rule, degrees it covers. */
+function LevelCard({ l, index }: { l: LevelEligibility; index: number }) {
+  const Icon = l.levels.includes("UG") ? GraduationCap : ScrollText;
+  return (
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-[0_24px_48px_-36px_rgba(60,10,20,0.55)] transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:border-[var(--hl)] hover:shadow-[0_28px_56px_-34px_rgba(60,10,20,0.6)]">
+      <div className="relative flex items-center gap-4 overflow-hidden bg-gradient-to-br from-brand to-[var(--brand-deep)] px-5 py-5 text-white sm:px-6">
+        <span aria-hidden="true" className="absolute -right-8 -top-10 h-32 w-32 rounded-full bg-white/[0.07]" />
+        <span aria-hidden="true" className="absolute -bottom-12 right-14 h-24 w-24 rounded-full bg-white/[0.05]" />
+        <span className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[var(--hl)] text-brand-ink shadow-[0_10px_20px_-10px_rgba(0,0,0,0.5)]">
+          <Icon aria-hidden="true" className="h-6 w-6" />
+        </span>
+        <div className="relative min-w-0">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--hl)]">{String(index + 1).padStart(2, "0")} · {l.levels.join(" / ").replace("PhD", "Ph.D.")}</p>
+          <h3 className="mt-0.5 font-display text-xl leading-snug text-white sm:text-[1.35rem]">{l.label} eligibility</h3>
+        </div>
+      </div>
+      <div className="flex flex-1 flex-col px-5 py-5 sm:px-6">
+        <p className="flex gap-3 text-[0.95rem] leading-relaxed text-ink/85">
+          <BadgeCheck aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-brand" />
+          <span>{l.text}</span>
+        </p>
+        {l.degrees.length ? (
+          <div className="mt-auto pt-5">
+            <p className="border-t border-line pt-4 text-xs font-semibold uppercase tracking-wider text-muted">Applies to</p>
+            <ul className="mt-2.5 flex flex-wrap gap-2" aria-label={`${l.label} degrees`}>
+              {l.degrees.map((d) => (
+                <li key={d} className="rounded-full bg-[var(--hl-soft)] px-3 py-1 text-sm font-semibold text-[var(--hl-ink)] ring-1 ring-[var(--hl)]/40">
+                  {d}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
+      </div>
+    </article>
+  );
+}
+
+export function EligibilityBlock({ ug, lateral, intl, levels = [] }: { ug?: UgEligibility; lateral?: { eligibility: string }; intl?: LiveInternational; levels?: LevelEligibility[] }) {
   const noteLine = ug?.text.find((t) => /^Note:/i.test(t)) ?? intl?.applicantNote;
   const regular = ug?.text.filter((t) => t !== noteLine) ?? [];
+  const showIntl = Boolean(noteLine || intl?.concessions.payment);
   return (
     <section id="eligibility" className="scroll-mt-10 bg-white py-12 lg:py-16">
       <div className="container-x">
         <Heading eyebrow="Eligibility" Icon={GraduationCap} intro="Programme-wise eligibility is listed under View details for every programme.">
           Eligibility Criteria
         </Heading>
-        <div className="grid gap-4 lg:grid-cols-3">
+        {!ug && levels.length ? (
+          <ul className={`mx-auto grid gap-5 sm:gap-6 ${levels.length === 1 ? "max-w-2xl" : levels.length === 2 ? "max-w-5xl md:grid-cols-2" : "md:grid-cols-2 lg:grid-cols-3"}`}>
+            {levels.map((l, i) => (
+              <li key={l.text}>
+                <LevelCard l={l} index={i} />
+              </li>
+            ))}
+          </ul>
+        ) : null}
+        <div className={`grid gap-4 lg:grid-cols-3 ${!ug && !showIntl && !lateral?.eligibility ? "hidden" : !ug && levels.length ? "mt-6" : ""}`}>
           {ug && (
             <article className="rounded-[var(--radius-card)] border border-line bg-white p-5 lg:col-span-2">
               <h3 className="font-display text-lg text-brand">Undergraduate eligibility – B.Tech</h3>
@@ -304,13 +372,13 @@ export function EligibilityBlock({ ug, lateral, intl }: { ug?: UgEligibility; la
             </article>
           )}
           <div className="grid content-start gap-4">
-            {(noteLine || intl) && (
+            {showIntl && (
               <article className="rounded-[var(--radius-card)] bg-brand-ink p-5 text-white">
                 <h3 className="flex items-center gap-2 font-display text-lg">
                   <Globe2 aria-hidden="true" className="h-5 w-5 text-[var(--hl)]" /> International applicants
                 </h3>
                 {noteLine && <p className="mt-2 text-sm leading-relaxed text-white/85">{noteLine}</p>}
-                {intl && <p className="mt-2 text-sm text-white/85">{intl.concessions.payment}</p>}
+                {intl?.concessions.payment && <p className="mt-2 text-sm text-white/85">{intl.concessions.payment}</p>}
               </article>
             )}
             {lateral?.eligibility && (

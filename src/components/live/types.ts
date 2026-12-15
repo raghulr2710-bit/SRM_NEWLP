@@ -71,6 +71,8 @@ export interface LiveData {
     heading: string;
     ugEligibility?: unknown; // see UgEligibility in LiveCourses.tsx (optional)
     flabsUgNote?: string;
+    /** document behind each card's "Explore" button (opens in a popup); replaces "View eligibility" */
+    explore?: { url: string; title: string };
     lateralEntry?: {
       eligibility: string;
       programmes: string[];
@@ -104,8 +106,15 @@ export interface LiveData {
   /** heading/intro default to "Steps to follow"; icons = names from STEP_ICON_SET in LiveMotion.tsx */
   steps?: { items: string[]; heading?: string; intro?: string; icons?: string[] };
   madeSimple?: { heading: string; subheading: string; items: string[] }; // "Title – detail"
-  why?: { heading: string; intro?: string; items: { title: string; image: LiveImg | null }[] };
-  collaborations?: { heading: string; intro?: string; items: { name: string; logo: LiveImg | null }[] };
+  /** videoUrl (YouTube) is shown in place of the photo where a site supports it (Easwari). */
+  why?: { heading: string; intro?: string; items: { title: string; image: LiveImg | null; videoUrl?: string }[] };
+  /** groups = further partner logos by category, shown as tabs under the cards. */
+  collaborations?: {
+    heading: string;
+    intro?: string;
+    items: { name: string; logo: LiveImg | null }[];
+    groups?: { title: string; items: { name: string; logo: LiveImg }[] }[];
+  };
   placements?: {
     heading: string;
     cards?: { title: string; text: string }[];
@@ -156,25 +165,31 @@ export interface LiveData {
 }
 
 export interface LiveInternational {
+  /** Fee tabs to show (and list in the menu dropdown), in this order. Default: all four. */
+  tabs?: ("domestic" | "international" | "hostel" | "scholarships")[];
   /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */
   applicantNote?: string;
   photo?: LiveImg;
-  eyebrow: string;
-  heading: string;
-  campus: string;
-  rank: string;
-  lead: string;
-  audiences: string[];
-  whyHeading: string;
-  why: string[];
-  hostel: { heading: string; text: string; price: string; priceLabel: string; priceNote: string; amenities: string[] };
+  /** CSS object-position for the photo crop (default "50% 22%") */
+  photoPosition?: string;
+  /** The international-admissions intro band is shown only when heading is set. */
+  eyebrow?: string;
+  heading?: string;
+  campus?: string;
+  rank?: string;
+  lead?: string;
+  audiences?: string[];
+  whyHeading?: string;
+  why?: string[];
+  /** price fields optional: content-only until a campus confirms its hostel fee */
+  hostel: { heading: string; text: string; price?: string; priceLabel?: string; priceNote?: string; amenities: string[] };
   concessions: {
     heading: string;
     subheading?: string;
-    columns: string[];
-    rows: { label: string; values: string[]; highlight?: boolean }[];
-    benefits: { value: string; title: string; text: string }[];
-    payment: string;
-    conditions: string[];
+    columns?: string[];
+    rows?: { label: string; values: string[]; highlight?: boolean }[];
+    benefits?: { value?: string; title: string; text: string }[];
+    payment?: string;
+    conditions?: string[];
   };
 }

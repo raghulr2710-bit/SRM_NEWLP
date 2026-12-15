@@ -29,8 +29,8 @@ import { btn } from "@/components/common/buttons";
 import { PromoVideo } from "../PromoVideo";
 import { LogoMarquee } from "../LiveMotion";
 import { Heading, Pic, PromoHeading, Value, type Img } from "../parts";
-import type { LiveData, LiveImg } from "../types";
-import { FocusGallery, SpotlightCard, TiltCard, TimelineRail, QuoteSlider, WhyShowcase } from "./easwari.client";
+import type { LiveData } from "../types";
+import { CampusTabs, PartnerLogoTabs, SpotlightCard, TiltCard, TimelineRail, QuoteSlider, WhyShowcase } from "./easwari.client";
 import type { SectionProps, SectionSet } from "./types";
 
 /**
@@ -72,7 +72,8 @@ function EasPromo({ live }: SectionProps) {
 /** Why: Motion Studio aceternity-components-direction-aware-hover — uniform photo grid. */
 function EasWhy({ live }: SectionProps) {
   if (!live.why) return null;
-  const items = live.why.items.filter((w): w is { title: string; image: LiveImg } => Boolean(w.image));
+  // Items without a photo still show (video, or a branded placeholder until the photo arrives).
+  const items = live.why.items;
   if (!items.length) return null;
   return (
     <section id="why" className="scroll-mt-10 bg-white py-12 lg:py-16">
@@ -217,6 +218,7 @@ function EasCollaborations({ live }: SectionProps) {
             </Reveal>
           ))}
         </ul>
+        {live.collaborations.groups?.length ? <PartnerLogoTabs groups={live.collaborations.groups} /> : null}
       </div>
     </section>
   );
@@ -357,7 +359,7 @@ function EasTestimonials({ live }: SectionProps) {
   );
 }
 
-/** Campus: focus-cards gallery (hover one, others blur/dim). */
+/** Campus: student life tabs (NSS, YRC, Rotaract, Sports, Campus Life) over a focus-cards grid. */
 function EasCampus({ live }: SectionProps) {
   if (!live.campus) return null;
   return (
@@ -367,7 +369,7 @@ function EasCampus({ live }: SectionProps) {
           {live.campus.heading}
         </Heading>
         <Reveal>
-          <FocusGallery items={live.campus.items} />
+          <CampusTabs items={live.campus.items} />
         </Reveal>
       </div>
     </section>
