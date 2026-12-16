@@ -101,7 +101,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
     why: whyItems.length > 2,
     placements: !!(live.placements?.cards?.length || live.placements?.profiles?.length),
     recruiters: !!live.recruiters?.logos.length,
-    collaborations: !!live.collaborations?.items.length,
+    collaborations: !!(live.collaborations?.items.length || live.collaborations?.groups?.length),
     rankings: !!live.rankings?.items.length,
     testimonials: !!live.testimonials?.items.length,
     campus: !!live.campus?.items.length,
@@ -385,7 +385,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
           </section>
 
           {live.international && <IntlFees data={live.international} items={live.programmes.items as LiveCourse[]} />}
-          {intlMenu && <EligibilityBlock ug={ug} lateral={lateral} intl={live.international} levels={levelEligibility} />}
+          {intlMenu && <EligibilityBlock ug={ug} lateral={lateral} intl={live.international} levels={levelEligibility} intro={site.courseOverviewOnly ? undefined : "Programme-wise eligibility is listed under View details for every programme."} />}
 
           {live.stats1?.length ? <S.stats1 {...sp} /> : null}
           {has.placements && <S.placements {...sp} />}

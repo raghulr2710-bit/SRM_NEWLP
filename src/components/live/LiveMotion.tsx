@@ -55,6 +55,17 @@ export function SectionTabs({
   /** While a tab-click jump is in flight, ignore scroll-spy so the highlight doesn't flicker through sections. */
   const jumping = useRef<number | null>(null);
   const [menu, setMenu] = useState<{ id: string; left: number; top: number } | null>(null);
+  // phones: fade the tab row at an edge only while more tabs sit past it
+  const [edge, setEdge] = useState({ start: true, end: true });
+  const measure = useCallback(() => {
+    const b = bar.current;
+    if (b) setEdge({ start: b.scrollLeft < 4, end: b.scrollLeft + b.clientWidth > b.scrollWidth - 4 });
+  }, []);
+  useEffect(() => {
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, [measure]);
 
   useEffect(() => {
     if (!menu) return;
@@ -111,13 +122,19 @@ export function SectionTabs({
     const el = b?.querySelector<HTMLElement>(`[data-tab="${active}"]`);
     // instant (not smooth): a second smooth scroll would cancel the page's smooth scroll in Chromium
     if (b && el) b.scrollLeft = el.offsetLeft - b.clientWidth / 2 + el.offsetWidth / 2;
-  }, [active]);
+    measure();
+  }, [active, measure]);
 
   return (
     <div ref={wrap} className={`sticky top-0 z-40 shadow-[0_10px_30px_-18px_rgba(8,15,40,0.6)] ${hl ? "bg-[var(--hl)]" : "bg-brand"}`}>
       <LayoutGroup>
         <div className="container-x flex items-center gap-3">
-        <div ref={bar} className="no-scrollbar flex min-w-0 flex-1 gap-1 overflow-x-auto py-2">
+        <div
+          ref={bar}
+          onScroll={measure}
+          style={{ maskImage: edge.start && edge.end ? undefined : `linear-gradient(90deg, ${edge.start ? "#000" : "transparent"}, #000 20px, #000 calc(100% - 20px), ${edge.end ? "#000" : "transparent"})` }}
+          className="no-scrollbar -mx-5 flex min-w-0 flex-1 gap-1 overflow-x-auto px-5 py-2 sm:mx-0 sm:px-0"
+        >
           {items.map(({ id, label, icon, children, cta }) => {
             const on = active === id;
             const Icon = TAB_ICONS[icon] ?? Sparkles;
@@ -130,9 +147,9 @@ export function SectionTabs({
                   onClick={(e) => {
                     if (jump(id, active)) e.preventDefault();
                   }}
-                  className={`inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full px-4 text-sm font-bold transition-colors ${hl ? "bg-brand text-white hover:bg-brand-ink" : "bg-[var(--hl)] text-brand-ink hover:bg-[var(--hl-deep)]"}`}
+                  className={`inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm font-bold sm:gap-2 sm:px-4 transition-colors ${hl ? "bg-brand text-white hover:bg-brand-ink" : "bg-[var(--hl)] text-brand-ink hover:bg-[var(--hl-deep)]"}`}
                 >
-                  <Icon aria-hidden="true" className="h-4 w-4" />
+                  <Icon aria-hidden="true" className="hidden h-4 w-4 sm:block" />
                   {label}
                 </a>
               );
@@ -149,10 +166,10 @@ export function SectionTabs({
                     const rc = e.currentTarget.getBoundingClientRect();
                     setMenu({ id, left: Math.max(8, Math.min(rc.left, window.innerWidth - 288)), top: rc.bottom + 6 });
                   }}
-                  className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full px-4 text-sm font-semibold transition-colors ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
+                  className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm font-semibold sm:gap-2 sm:px-4 transition-colors ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
                 >
                   {on && <motion.span layoutId="section-tab" className={`absolute inset-0 -z-10 rounded-full ${hl ? "bg-brand" : "bg-[var(--hl)]"}`} transition={{ type: "spring", stiffness: 420, damping: 36 }} />}
-                  <Icon aria-hidden="true" className={`h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
+                  <Icon aria-hidden="true" className={`${id === "top" ? "" : "hidden sm:block "}h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
                   {label}
                   <ChevronDown aria-hidden="true" className={`h-4 w-4 transition-transform ${menu?.id === id ? "rotate-180" : ""}`} />
                 </button>
@@ -167,11 +184,11 @@ export function SectionTabs({
                   // land exactly under this tab bar (the only sticky band once scrolled)
                   if (jump(id, id)) e.preventDefault();
                 }}
-                className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full px-4 text-sm font-semibold transition-colors ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
+                className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm font-semibold sm:gap-2 sm:px-4 transition-colors ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
               >
                 {on && <motion.span layoutId="section-tab" className={`absolute inset-0 -z-10 rounded-full ${hl ? "bg-brand" : "bg-[var(--hl)]"}`} transition={{ type: "spring", stiffness: 420, damping: 36 }} />}
-                <Icon aria-hidden="true" className={`h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
-                {label}
+                <Icon aria-hidden="true" className={`${id === "top" ? "" : "hidden sm:block "}h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
+                {id === "top" ? <span className="sr-only sm:not-sr-only">{label}</span> : label}
               </a>
             );
           })}

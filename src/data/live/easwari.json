@@ -18,11 +18,11 @@
       "items": [
         {
           "value": "40%",
-          "title": "Chairman – Merit Scholarship",
-          "text": "For NRI/OCI/PIO students, based on Grade 12th marks. Eligibility: Score 70% and above in PCM."
+          "title": "Founders Merit Scholarship",
+          "text": "For NRI/OCI/PIO students, based on Grade 12 marks. Eligibility: Score 70% and above in PCM / PCB."
         },
         {
-          "value": "75%",
+          "value": "65%",
           "title": "Economic Scholarship",
           "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
         },
@@ -31,7 +31,7 @@
           "text": "For students from Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE)."
         },
         {
-          "value": "1500+",
+          "value": "2000+",
           "title": "Students every year",
           "text": "avail themselves of various scholarships."
         }
@@ -360,7 +360,12 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "profile": {
+          "overview": "The MBA program emphasizes Strategic Management, Leadership, and Entrepreneurship. Students study Marketing Analytics, Financial Management, and Global Business Practices. The curriculum integrates Digital Marketing, Data-Driven Decision-Making, and Business Ethics for industry-ready professionals.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "POSTGRADUATE",
@@ -369,7 +374,12 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "profile": {
+          "overview": "The MCA program focuses on Advanced Programming, Software Development, and Cloud Technologies. Students gain expertise in Application Design, Database Management, and Cybersecurity. The curriculum also includes AI Integration, Software Testing, and Project Management for IT and software industries.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "POSTGRADUATE",
@@ -378,7 +388,12 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "profile": {
+          "overview": "The M.E. in Communication Systems focuses on Wireless and Mobile Communication, RF and Microwave Engineering, and Advanced Signal Processing. Students gain expertise in Antenna Design, Optical Networks, and 5G Technologies. The curriculum also covers Satellite Communication, IoT Networks, and Communication System Design for research and industry roles.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "POSTGRADUATE",
@@ -387,7 +402,12 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "profile": {
+          "overview": "The M.E. in Computer Science and Engineering focuses on Advanced Algorithms, Distributed Systems, and Machine Learning. Students gain expertise in Cloud Computing, Big Data Analytics, and Cyber Security. The curriculum also includes Software Architecture, Research Methodology, and Emerging Technologies for careers in research, academia and the software industry.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "POSTGRADUATE",
@@ -396,7 +416,12 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "profile": {
+          "overview": "The M.E. in Embedded System Technologies focuses on Microcontroller and Processor Architectures, Real-Time Operating Systems, and Embedded Programming. Students gain expertise in IoT System Design, VLSI for Embedded Systems, and Hardware-Software Co-Design. The curriculum also covers Automotive Electronics, Sensor Networks, and Smart Device Development.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "POSTGRADUATE",
@@ -405,7 +430,12 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "profile": {
+          "overview": "The M.E. in Engineering Design focuses on Product Design and Development, Computer-Aided Design, and Finite Element Analysis. Students gain expertise in Design Optimization, Mechanical Vibrations, and Advanced Materials. The curriculum also includes Additive Manufacturing, Simulation Tools, and Design for Manufacture for careers in design and R&D.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "POSTGRADUATE",
@@ -414,7 +444,12 @@
         "eligibility": "As per AICTE and Anna University norms",
         "lateralEntry": false,
         "partTime": false,
-        "level": "PG"
+        "level": "PG",
+        "profile": {
+          "overview": "The M.E. in Structural Engineering focuses on Advanced Structural Analysis, Design of Concrete and Steel Structures, and Earthquake-Resistant Design. Students gain expertise in Finite Element Methods, Prestressed Concrete, and Structural Dynamics. The curriculum also covers Bridge Engineering, Repair and Rehabilitation of Structures, and Sustainable Construction.",
+          "careers": [],
+          "higherStudies": []
+        }
       },
       {
         "faculty": "Ph.D.",
@@ -424,7 +459,12 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PhD",
-        "hideActions": true
+        "hideActions": true,
+        "profile": {
+          "overview": "Ph.D. Programs are available across all disciplines at Easwari Engineering College.",
+          "careers": [],
+          "higherStudies": []
+        }
       }
     ]
   },
@@ -522,58 +562,57 @@
   },
   "collaborations": {
     "heading": "Global Academic Collaboration",
-    "items": [
-      {
-        "name": "Harvard Medical School",
-        "logo": {
-          "src": "/assets/easwari/events/harvard-medical-school.png",
-          "alt": "Harvard Medical School",
-          "width": 449,
-          "height": 153
-        }
-      },
-      {
-        "name": "National Taipei University of Technology (Taipei Tech)",
-        "logo": {
-          "src": "/assets/easwari/events/taipei-tech.png",
-          "alt": "National Taipei University of Technology (Taipei Tech)",
-          "width": 449,
-          "height": 153
-        }
-      },
-      {
-        "name": "UC Davis",
-        "logo": {
-          "src": "/assets/easwari/events/uc-davis.png",
-          "alt": "UC Davis",
-          "width": 449,
-          "height": 153
-        }
-      },
-      {
-        "name": "La Trobe University",
-        "logo": {
-          "src": "/assets/easwari/events/la-trobe-university.png",
-          "alt": "La Trobe University",
-          "width": 449,
-          "height": 153
-        }
-      },
-      {
-        "name": "Illinois Tech",
-        "logo": {
-          "src": "/assets/easwari/events/illinois-tech.png",
-          "alt": "Illinois Tech",
-          "width": 449,
-          "height": 153
-        }
-      }
-    ],
+    "items": [],
     "intro": "104 national and industry MoUs and 21 international MoUs – with partners such as the University of Liverpool (UK), University of Windsor (Canada), Northern Illinois University (USA) and RWTH Aachen University (Germany).",
     "groups": [
       {
         "title": "Global Academic & Research Partnerships",
         "items": [
+          {
+            "name": "Harvard Medical School",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-harvard-medical-school.webp",
+              "alt": "Harvard Medical School logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "National Taipei University of Technology (Taipei Tech)",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-taipei-tech.webp",
+              "alt": "National Taipei University of Technology (Taipei Tech) logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "UC Davis",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-uc-davis.webp",
+              "alt": "UC Davis logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "La Trobe University",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-la-trobe-university.webp",
+              "alt": "La Trobe University logo",
+              "width": 480,
+              "height": 200
+            }
+          },
+          {
+            "name": "Illinois Tech",
+            "logo": {
+              "src": "/assets/easwari/collaborations/partnerships-illinois-tech.webp",
+              "alt": "Illinois Tech logo",
+              "width": 480,
+              "height": 200
+            }
+          },
           {
             "name": "Nan Kai University of Science and Technology",
             "logo": {
@@ -1666,10 +1705,10 @@
       },
       {
         "src": "/assets/easwari/student-life/campus-life-dance.webp",
-        "alt": "Students performing a classical dance on stage",
+        "alt": "Students performing a dance on stage at the Onam celebrations",
         "width": 672,
         "height": 448,
-        "title": "Cultural Dance",
+        "title": "Onam Celebrations",
         "tag": "Campus Life"
       },
       {
@@ -1859,7 +1898,11 @@
     "international (Dec 2026): Fee Structure section with only the Hostel & Mess and Scholarships & Concessions tabs (client). Hostel text and amenities reused from Ramapuram as placeholder content, NO fee shown; scholarships = the Easwari client doc \"Scholarships intl\". Replace with Easwari hostel/fee details when the client shares them.",
     "international intro band (Dec 2026): same layout and headline as Ramapuram (client). Campus, rank (from rankings: NIRF 101–150, NAAC A, autonomous), why points and photo are Easwari-specific; no fee or concession claims.",
     "Fee Structure section and menu item removed (client, Dec 2026): international.tabs is empty. Hostel/scholarship content kept in the data for when fees are shared; the International Admissions band stays.",
-    "programmes profile.overview (Dec 2026): UG overviews verbatim from the client brochure (Easwari Engineering College, pages 7–9), shown under \"Explore\" on each card (site option courseOverviewOnly). PG programmes have no brochure overview, so Explore shows eligibility."
+    "programmes profile.overview (Dec 2026): UG overviews verbatim from the client brochure (Easwari Engineering College, pages 7–9), shown under \"Explore\" on each card (site option courseOverviewOnly). PG programmes have no brochure overview, so Explore shows eligibility.",
+    "Client update (Dec 2026): MBA, MCA and Ph.D. overviews added from the SRM Easwari 2026 brochure (Post Graduate section, verbatim). The brochure lists the five M.E. programmes by name only.",
+    "Dec 2026: M.E. overviews (5) written by us in the brochure style, at the user's request (brochure lists them by name only).",
+    "Dec 2026: the 5 featured partner logos (Harvard Medical School, Taipei Tech, UC Davis, La Trobe, Illinois Tech) moved from the separate row into the first partner tab (Global Academic & Research Partnerships), on 480x200 canvases like the rest.",
+    "Dec 2026 client update (scholarship card image): 40% Founders Merit Scholarship (PCM / PCB), 65% Economic Scholarship, 2000+ students every year. Hero, concessions cards and international why line updated. Special (Gulf) scholarship kept."
   ],
   "factsHeading": {
     "eyebrow": "Research",
@@ -1961,7 +2004,7 @@
     ],
     "whyHeading": "Why choose SRM Easwari, Chennai?",
     "why": [
-      "Scholarships of up to 75% for deserving international students",
+      "Scholarships of up to 65% for deserving international students",
       "Engineering, technology, management and computer applications programmes",
       "Semester abroad and international internship opportunities",
       "A safe, green campus within Chennai city",
@@ -1992,11 +2035,11 @@
       "benefits": [
         {
           "value": "40%",
-          "title": "Chairman – Merit Scholarship",
-          "text": "For NRI/OCI/PIO students, based on Grade 12th marks. Eligibility: Score 70% and above in PCM."
+          "title": "Founders Merit Scholarship",
+          "text": "For NRI/OCI/PIO students, based on Grade 12 marks. Eligibility: Score 70% and above in PCM / PCB."
         },
         {
-          "value": "75%",
+          "value": "65%",
           "title": "Economic Scholarship",
           "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
         },
@@ -2005,7 +2048,7 @@
           "text": "For students from Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates (UAE)."
         },
         {
-          "value": "1500+",
+          "value": "2000+",
           "title": "Students every year",
           "text": "avail themselves of various scholarships."
         }

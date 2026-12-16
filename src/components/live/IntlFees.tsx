@@ -334,14 +334,14 @@ function LevelCard({ l, index }: { l: LevelEligibility; index: number }) {
   );
 }
 
-export function EligibilityBlock({ ug, lateral, intl, levels = [] }: { ug?: UgEligibility; lateral?: { eligibility: string }; intl?: LiveInternational; levels?: LevelEligibility[] }) {
+export function EligibilityBlock({ ug, lateral, intl, levels = [], intro }: { ug?: UgEligibility; lateral?: { eligibility: string }; intl?: LiveInternational; levels?: LevelEligibility[]; intro?: string }) {
   const noteLine = ug?.text.find((t) => /^Note:/i.test(t)) ?? intl?.applicantNote;
   const regular = ug?.text.filter((t) => t !== noteLine) ?? [];
   const showIntl = Boolean(noteLine || intl?.concessions.payment);
   return (
     <section id="eligibility" className="scroll-mt-10 bg-white py-12 lg:py-16">
       <div className="container-x">
-        <Heading eyebrow="Eligibility" Icon={GraduationCap} intro="Programme-wise eligibility is listed under View details for every programme.">
+        <Heading eyebrow="Eligibility" Icon={GraduationCap} intro={intro}>
           Eligibility Criteria
         </Heading>
         {!ug && levels.length ? (

@@ -205,6 +205,7 @@ function EasCollaborations({ live }: SectionProps) {
         <Heading intro={live.collaborations.intro}>
           {live.collaborations.heading}
         </Heading>
+        {live.collaborations.items.length > 0 && (
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
           {live.collaborations.items.map((c, i) => (
             <Reveal as="li" key={c.name} delay={0.05 * i} className="last:odd:col-span-2 sm:last:odd:col-span-1">
@@ -218,6 +219,7 @@ function EasCollaborations({ live }: SectionProps) {
             </Reveal>
           ))}
         </ul>
+        )}
         {live.collaborations.groups?.length ? <PartnerLogoTabs groups={live.collaborations.groups} /> : null}
       </div>
     </section>

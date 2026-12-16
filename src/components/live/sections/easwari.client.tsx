@@ -50,7 +50,7 @@ export function DirectionTile({ image, title, index }: { image: LiveImg; title: 
         src={image.src}
         alt={image.alt}
         fill
-        sizes="(min-width:1024px) 22vw, (min-width:640px) 30vw, 46vw"
+        sizes="(min-width:1024px) 40vw, (min-width:640px) 55vw, 85vw"
         className="object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-[1.06]"
       />
       <span aria-hidden="true" className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 font-display text-xs font-semibold text-brand backdrop-blur-sm">
@@ -123,16 +123,48 @@ export function TiltCard({ children, className = "" }: { children: ReactNode; cl
 }
 
 /** Pill tabs shared by the partner logos and the student life gallery. */
-function PillTabs({ tabs, active, onPick, label, counts }: { tabs: string[]; active: string; onPick: (t: string) => void; label: string; counts?: number[] }) {
+function PillTabs({ tabs, active, onPick, label }: { tabs: string[]; active: string; onPick: (t: string) => void; label: string }) {
+  const row = useRef<HTMLDivElement>(null);
+  const first = useRef(true);
+  // phones: is there more row past either edge? (drives the fades and the "more" arrow)
+  const [edge, setEdge] = useState({ start: true, end: true });
+  const measure = () => {
+    const el = row.current;
+    if (el) setEdge({ start: el.scrollLeft < 8, end: el.scrollLeft + el.clientWidth > el.scrollWidth - 8 });
+  };
+  useEffect(() => {
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, []);
+  // bring the picked tab to the front of the row (horizontal only, never the page)
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    const el = row.current;
+    const btn = el?.querySelector<HTMLElement>(`[data-pill="${CSS.escape(active)}"]`);
+    if (!el || !btn || el.scrollWidth <= el.clientWidth) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollTo({ left: Math.max(0, btn.offsetLeft - el.offsetLeft - 4), behavior: reduce ? "auto" : "smooth" });
+  }, [active]);
+  const more = () => {
+    const el = row.current;
+    if (el) el.scrollBy({ left: el.clientWidth * 0.7, behavior: "smooth" });
+  };
+  const fade = edge.start && edge.end ? undefined : `linear-gradient(90deg, ${edge.start ? "#000" : "transparent"}, #000 24px, #000 calc(100% - 56px), ${edge.end ? "#000" : "transparent"})`;
   return (
-    <div role="tablist" aria-label={label} className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 sm:flex-wrap sm:justify-center">
-      {tabs.map((t, i) => {
+    <div className="relative min-w-0 max-w-full">
+    <div ref={row} onScroll={measure} role="tablist" aria-label={label} style={{ maskImage: fade, WebkitMaskImage: fade }} className="no-scrollbar relative -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 sm:flex-wrap sm:justify-center">
+      {tabs.map((t) => {
         const on = t === active;
         return (
           <button
             key={t}
             type="button"
             role="tab"
+            data-pill={t}
             aria-selected={on}
             onClick={() => onPick(t)}
             className={`inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[var(--hl)] ${
@@ -140,10 +172,20 @@ function PillTabs({ tabs, active, onPick, label, counts }: { tabs: string[]; act
             }`}
           >
             {t}
-            {counts && <span className={`rounded-full px-1.5 text-xs tabular-nums ${on ? "bg-[var(--hl)] text-brand-ink" : "bg-brand-soft text-brand"}`}>{counts[i]}</span>}
           </button>
         );
       })}
+    </div>
+      {!edge.end && (
+        <button
+          type="button"
+          onClick={more}
+          aria-label={`More ${label.toLowerCase()}`}
+          className="absolute right-0 top-1/2 flex h-9 w-9 -translate-y-[calc(50%+2px)] items-center justify-center rounded-full bg-brand text-white shadow-[0_6px_16px_-6px_rgba(60,10,20,0.6)] sm:hidden"
+        >
+          <ArrowRight aria-hidden="true" className="h-4 w-4" />
+        </button>
+      )}
     </div>
   );
 }
@@ -160,7 +202,7 @@ export function PartnerLogoTabs({ groups }: { groups: { title: string; items: { 
   return (
     <div className="mt-10 lg:mt-12">
       <div className="flex justify-center">
-        <PillTabs tabs={groups.map((g) => g.title)} active={cur.title} onPick={setTab} label="Partner categories" counts={groups.map((g) => g.items.length)} />
+        <PillTabs tabs={groups.map((g) => g.title)} active={cur.title} onPick={setTab} label="Partner categories" />
       </div>
       <ul role="tabpanel" aria-label={cur.title} className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-6">
         {cur.items.map((p, i) => (
@@ -188,7 +230,7 @@ type GalleryItem = LiveImg & { title: string; tag?: string };
 function GalleryCard({ it }: { it: GalleryItem }) {
   return (
     <figure className="group relative h-60 overflow-hidden rounded-2xl bg-brand-soft shadow-[0_18px_36px_-26px_rgba(60,10,20,0.6)] sm:h-72 lg:h-80" style={{ aspectRatio: `${Math.min(Math.max(it.width / it.height, 0.75), 1.6)}` }}>
-      <Image src={it.src} alt={it.alt} fill sizes="(min-width:1024px) 520px, 80vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
+      <Image src={it.src} alt={it.alt} fill sizes="(min-width:1024px) 560px, 440px" className="object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
       <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--brand-deep)]/80 via-transparent to-transparent" />
       <figcaption className="absolute inset-x-0 bottom-0 flex flex-col items-start gap-1.5 p-4">
         {it.tag && <span className="rounded-full bg-[var(--hl)] px-2.5 py-0.5 text-xs font-semibold text-brand-ink">{it.tag}</span>}
@@ -210,13 +252,14 @@ export function CampusTabs({ items }: { items: GalleryItem[] }) {
   const shown = tab === ALL ? items : items.filter((it) => (it.tag ?? "Campus") === tab);
   return (
     <div>
-      <PillTabs tabs={tags} active={tab} onPick={setTab} label="Student life categories" counts={tags.map((t) => (t === ALL ? items.length : items.filter((it) => (it.tag ?? "Campus") === t).length))} />
+      <PillTabs tabs={tags} active={tab} onPick={setTab} label="Student life categories" />
       <div role="tabpanel" aria-label={tab} className="mt-4 sm:mt-5">
-        {shown.length >= 4 ? (
+        {shown.length > 1 ? (
+          // every category glides like "All"; small ones (NSS, YRC…) are repeated so the loop stays wider than a desktop screen
           <AutoScrollRow key={tab} label={`${tab} photos`}>
-            {shown.map((it) => (
-              <GalleryCard key={it.src} it={it} />
-            ))}
+            {Array.from({ length: Math.max(1, Math.ceil(6 / shown.length)) }, (_, r) =>
+              shown.map((it) => <GalleryCard key={`${r}-${it.src}`} it={it} />),
+            ).flat()}
           </AutoScrollRow>
         ) : (
           <ul key={tab} className="no-scrollbar flex gap-5 overflow-x-auto py-3 sm:justify-center">
@@ -471,7 +514,8 @@ function WhyCard({ item, index, total, onPlay }: { item: WhyItem; index: number;
           src={item.image.src}
           alt={item.image.alt}
           fill
-          sizes="(min-width:640px) 19rem, 16.5rem"
+          // tall 4:5 card cropping wide photos: the drawn width is the card height × the photo ratio, not the card width
+          sizes="(min-width:640px) 900px, 800px"
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
         />
       ) : item.videoUrl ? (
