@@ -510,10 +510,10 @@
       {
         "title": "Foreign Language Program",
         "image": {
-          "src": "/assets/easwari/hero/hero-bg.webp",
-          "alt": "Easwari student studying at a library desk",
-          "width": 1000,
-          "height": 521
+          "src": "/assets/easwari/client/foreign-language-cultural-programme.webp",
+          "alt": "Easwari students in Japanese kimonos and Bharatanatyam costumes at a foreign language and culture programme",
+          "width": 1600,
+          "height": 1054
         }
       },
       {
@@ -1902,7 +1902,8 @@
     "Client update (Dec 2026): MBA, MCA and Ph.D. overviews added from the SRM Easwari 2026 brochure (Post Graduate section, verbatim). The brochure lists the five M.E. programmes by name only.",
     "Dec 2026: M.E. overviews (5) written by us in the brochure style, at the user's request (brochure lists them by name only).",
     "Dec 2026: the 5 featured partner logos (Harvard Medical School, Taipei Tech, UC Davis, La Trobe, Illinois Tech) moved from the separate row into the first partner tab (Global Academic & Research Partnerships), on 480x200 canvases like the rest.",
-    "Dec 2026 client update (scholarship card image): 40% Founders Merit Scholarship (PCM / PCB), 65% Economic Scholarship, 2000+ students every year. Hero, concessions cards and international why line updated. Special (Gulf) scholarship kept."
+    "Dec 2026 client update (scholarship card image): 40% Founders Merit Scholarship (PCM / PCB), 65% Economic Scholarship, 2000+ students every year. Hero, concessions cards and international why line updated. Special (Gulf) scholarship kept.",
+    "Dec 2026: Why \"Foreign Language Program\" photo replaced with the client photo (students in kimonos and Bharatanatyam costumes)."
   ],
   "factsHeading": {
     "eyebrow": "Research",
