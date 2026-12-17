@@ -22,7 +22,7 @@
           "text": "For NRI/OCI/PIO students, based on Grade 12 marks. Eligibility: Score 70% and above in PCM."
         },
         {
-          "value": "65%",
+          "value": "75%",
           "title": "Economic Scholarship",
           "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
         },
@@ -1904,7 +1904,8 @@
     "Dec 2026: the 5 featured partner logos (Harvard Medical School, Taipei Tech, UC Davis, La Trobe, Illinois Tech) moved from the separate row into the first partner tab (Global Academic & Research Partnerships), on 480x200 canvases like the rest.",
     "Dec 2026 client update (scholarship card image): 40% Founders Merit Scholarship (PCM / PCB), 65% Economic Scholarship, 2000+ students every year. Hero, concessions cards and international why line updated. Special (Gulf) scholarship kept.",
     "Dec 2026: Why \"Foreign Language Program\" photo replaced with the client photo (students in kimonos and Bharatanatyam costumes).",
-    "Dec 2026: \"/ PCB\" removed from the Founders Merit Scholarship cards at the user's request (PCM only)."
+    "Dec 2026: \"/ PCB\" removed from the Founders Merit Scholarship cards at the user's request (PCM only).",
+    "Dec 2026: Economic Scholarship back to 75% at the user's request (hero, concessions card, international why line)."
   ],
   "factsHeading": {
     "eyebrow": "Research",
@@ -2006,7 +2007,7 @@
     ],
     "whyHeading": "Why choose SRM Easwari, Chennai?",
     "why": [
-      "Scholarships of up to 65% for deserving international students",
+      "Scholarships of up to 75% for deserving international students",
       "Engineering, technology, management and computer applications programmes",
       "Semester abroad and international internship opportunities",
       "A safe, green campus within Chennai city",
@@ -2041,7 +2042,7 @@
           "text": "For NRI/OCI/PIO students, based on Grade 12 marks. Eligibility: Score 70% and above in PCM."
         },
         {
-          "value": "65%",
+          "value": "75%",
           "title": "Economic Scholarship",
           "text": "For all international students based on Grade 12 / A level / baccalaureate examination (SAARC / Africa)."
         },
