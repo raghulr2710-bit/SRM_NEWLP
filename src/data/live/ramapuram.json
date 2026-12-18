@@ -1806,7 +1806,7 @@
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Com* - Information Systems and Management",
+        "title": "B.Com* - Information System and Management",
         "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
@@ -2400,13 +2400,13 @@
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Sc* - Computer Science with Specialization in Agentic AI",
-        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%.\nMandatory subjects: At least one of Mathematics / Business Mathematics / Statistics / Allied Mathematics",
+        "title": "B.Sc* - Computer Science with Specialization in Agentic Artificial Intelligence",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or) A pass in Diploma in Engineering (10+3 or 10+2+2 Pattern) from a recognized government or competent authority with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The B.Sc. Computer Science with Specialization in Agentic AI is an undergraduate programme designed to develop expertise in computer science, artificial intelligence, and autonomous intelligent systems. The programme focuses on AI agents, machine learning, deep learning, natural language processing, generative AI, and intelligent automation. Students gain hands-on experience in designing, developing, and deploying AI-powered applications that can reason, make decisions, and perform tasks autonomously. The curriculum prepares graduates to become innovative technology professionals capable of addressing real-world challenges through intelligent and AI-driven solutions.",
+          "overview": "The B.Sc. Computer Science with Specialization in Agentic Artificial Intelligence is an undergraduate programme designed to develop expertise in computer science, artificial intelligence, and autonomous intelligent systems. The programme focuses on AI agents, machine learning, deep learning, natural language processing, generative AI, and intelligent automation. Students gain hands-on experience in designing, developing, and deploying AI-powered applications that can reason, make decisions, and perform tasks autonomously. The curriculum prepares graduates to become innovative technology professionals capable of addressing real-world challenges through intelligent and AI-driven solutions.",
           "careers": [
             "Agentic AI Developer",
             "Artificial Intelligence Engineer",
@@ -2552,13 +2552,13 @@
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Sc* - Visual Communication with Specialization in Artificial Intelligence",
+        "title": "B.Sc* - Visual Communication with Specialization in Generative Artificial Intelligence",
         "eligibility": "10 + 2 (Higher Secondary) Any group (or) 10+3 Year Diploma. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The B.Sc. Visual Communication with Artificial Intelligence is an interdisciplinary undergraduate programme that integrates creative media, visual storytelling, digital design, and emerging AI technologies. The programme focuses on graphic designing, photography, filmmaking, animation, visual effects, digital media production, and AI-powered content creation. Students gain practical expertise in Generative AI, AI-assisted media production, intelligent design tools, interactive media, digital marketing, and multimedia technologies. The curriculum prepares graduates to combine creativity with artificial intelligence to develop innovative visual content and transform the future of media, entertainment, advertising, and digital communication.",
+          "overview": "The B.Sc. Visual Communication with Specialization in Generative Artificial Intelligence is an interdisciplinary undergraduate programme that integrates creative media, visual storytelling, digital design, and emerging AI technologies. The programme focuses on graphic designing, photography, filmmaking, animation, visual effects, digital media production, and AI-powered content creation. Students gain practical expertise in Generative AI, AI-assisted media production, intelligent design tools, interactive media, digital marketing, and multimedia technologies. The curriculum prepares graduates to combine creativity with artificial intelligence to develop innovative visual content and transform the future of media, entertainment, advertising, and digital communication.",
           "careers": [
             "AI Content Creator",
             "Graphic Designer",
@@ -2588,13 +2588,13 @@
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.Sc* - Artificial Intelligence and Animation",
+        "title": "B.Sc* - Visual Communication with Specialization in Animation and Artificial Intelligence",
         "eligibility": "10 + 2 (Higher Secondary) Any group (or) 10+3 Year Diploma. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
         "profile": {
-          "overview": "The B.Sc. Artificial Intelligence and Animation is an interdisciplinary undergraduate programme that combines artificial intelligence, animation, digital art, and creative media technologies. The programme focuses on 2D and 3D animation, character design, modelling, visual effects, motion graphics, Generative AI, and AI-powered animation tools. Students gain practical expertise in intelligent content creation, computer-generated imagery (CGI), game design, virtual production, and AI-assisted animation techniques. The curriculum prepares graduates to create innovative digital content and pursue careers in animation, gaming, visual effects, film production, and emerging AI-driven creative industries.",
+          "overview": "The B.Sc. Visual Communication with Specialization in Animation and Artificial Intelligence is an interdisciplinary undergraduate programme that combines artificial intelligence, animation, digital art, and creative media technologies. The programme focuses on 2D and 3D animation, character design, modelling, visual effects, motion graphics, Generative AI, and AI-powered animation tools. Students gain practical expertise in intelligent content creation, computer-generated imagery (CGI), game design, virtual production, and AI-assisted animation techniques. The curriculum prepares graduates to create innovative digital content and pursue careers in animation, gaming, visual effects, film production, and emerging AI-driven creative industries.",
           "careers": [
             "AI Animation Specialist",
             "2D Animation Artist",
@@ -2624,7 +2624,7 @@
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
         "title": "B.Sc* - Hotel and Hospitality Administration",
-        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "For Regular Students - A pass in 10 + 2 (Higher Secondary) Any Group. (Minimum aggregate of 35%).\nFor Lateral Entry Students - A Pass in Diploma in Hotel Management.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2647,7 +2647,7 @@
         },
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
-        "fees": "₹1,00,000"
+        "fees": "₹60,000"
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2891,7 +2891,7 @@
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Biotechnology",
-        "eligibility": "A pass in one of B.Sc. Biotechnology (or) B.Sc. Biology (or) B.Sc. Microbiology (or) B.Sc. Biochemistry (or) B.Sc Medical Lab Technology (or) B.Sc. Agriculture (or) B.Sc. Physics (or) B.Sc. Botany (or) B.Sc. Zoology (or) B.Sc. Chemistry (or) B.Tech. Biotech (or) MBBS (or) BDS (or) BVSC (or) Genetics (or) any UG course with Biotechnology as one of the subjects.\nA minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in one of B.Sc. Biotechnology (or) B.Sc. Biology (or) B.Sc. Microbiology (or) B.Sc. Biochemistry (or) B.Sc Medical Lab Technology (or) B.Sc. Agriculture (or) B.Sc. Physics (or) B.Sc. Botany (or) B.Sc. Zoology (or) B.Sc. Chemistry (or) B.Sc. Nanoscience and Technology (or) B.Sc. Biomedical Science (or) B.Sc. Plant Biology and Biotechnology (or) B.Tech. Biotech (or) MBBS (or) BDS (or) BVSC (or) Genetics (or) any UG course with Biotechnology as one of the subjects.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -2947,7 +2947,7 @@
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
         "title": "M.Sc - Applied Data Science",
-        "eligibility": "A pass in B.Sc Computer Science / BCA / B.Sc IT / B.Sc Mathematics / B.Sc Statistics/ B.Sc Physics/ B.Sc Electronics / B.Voc Data Science and Analytics/ B.Sc Computer System and Design/ B.Sc Triple major subjects with Computer Science as one of the Major subjects / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU\nA minimum aggregate of 50% in UG.",
+        "eligibility": "A pass in B.Sc Computer Science / BCA / B.Sc IT / B.Sc Mathematics / B.Sc Statistics/ B.Sc Physics/ B.Sc Electronics / B.Sc. Data Science / B.Voc Data Science and Analytics/ B.Sc Computer System and Design/ B.Sc Triple major subjects with Computer Science as one of the Major subjects / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -4608,7 +4608,8 @@
     "Client corrections (srmrmp Flabs and Management corrections.docx, Dec 2026): removed Diploma in Hotel Management and Catering Science; B.Sc Digital Film Technology renamed (formerly Film Technology); Agentic AI eligibility adds the mandatory-subject line; B.Sc Hotel and Hospitality Administration gets overview, 3 years + NEP note, Rs 1,00,000 and 50% eligibility; Executive PG Diplomas in Practical English and Life Skills (Postgraduate, 1 Year, Rs 90,000), Deep Tech and Leadership and AI Based Healthcare Management (Postgraduate Diploma, 1 Year, Rs 1,00,000) get overview, level, duration, fees and two-line eligibility.",
     "Client update (Foreign National-Fees (USD).xlsx, Dec 2026): feesForeign (USD, all-inclusive) added for 80 programmes, shown in View details. Not in the sheet, so no USD fee: B.Tech Biomedical Engineering w/s Machine Intelligence, B.Tech Mechanical w/s AI & ML, M.Tech Data Science, M.Tech Cyber Security, B.Sc Hotel and Hospitality Administration, and the Working Professional (part-time) courses.",
     "Client update (WhatsApp, Dec 2026): international admissions block (intro, audiences, why choose, hostel & mess package, category-wise concession table) added as international; Ramapuram menu replaced with Home / Programmes / Fee Structure (Domestic, International, Hostel & Mess, Scholarships & Concessions) / Eligibility / Apply Now. Trichy hostel price (Rs 1,00,000 / year) from the same message not shown on the Ramapuram page.",
-    "hero.scholarships (Dec 2026): from client brochure SRM IST 6 pages – 40% Founders Merit, 65% Economic, 2000+ students."
+    "hero.scholarships (Dec 2026): from client brochure SRM IST 6 pages – 40% Founders Merit, 65% Economic, 2000+ students.",
+    "Client corrections (Flabs Correctiions 16.12.26 (1).docx, Dec 2026): B.Sc Hotel and Hospitality Administration eligibility (regular + lateral) and fee Rs 60,000; renames: B.Com Information System and Management, B.Sc CS with Specialization in Agentic Artificial Intelligence (doc says \"B.S\"; kept B.Sc), B.Sc Visual Communication with Specialization in Generative Artificial Intelligence, B.Sc Visual Communication with Specialization in Animation and Artificial Intelligence (was AI and Animation); Agentic eligibility replaced; M.Sc Biotechnology and Applied Data Science eligibility lists extended. Item 8 (fsh.srmrmp.edu.in apply link) is on the college website, not this page."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
