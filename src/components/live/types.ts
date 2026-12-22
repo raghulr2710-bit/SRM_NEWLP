@@ -185,6 +185,8 @@ export interface LiveInternational {
   tabs?: ("domestic" | "international" | "hostel" | "scholarships")[];
   /** Fee panel tabs without the trailing "Fee Structure" (Domestic / International / Hostel & Mess); the header menu keeps the full names */
   shortTabLabels?: boolean;
+  /** full tab names that differ on this site (fee panel and header menu), e.g. international: "Foreign Nationals Fee Structure" */
+  tabLabels?: Partial<Record<"domestic" | "international" | "hostel" | "scholarships", string>>;
   /** International tab: full fee table instead of the single USD column */
   feeTable?: IntlFeeTable;
   /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */

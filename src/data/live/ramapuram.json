@@ -3787,6 +3787,7 @@
       },
       {
         "name": "Priya Dharshini K",
+        "batch": "2026-2027 BATCH",
         "department": "IOT",
         "ctc": "CTC: 55 LPA",
         "company": "Microsoft",
@@ -3824,6 +3825,7 @@
       },
       {
         "name": "V. Karl Arvindraj",
+        "batch": "2026-2027 BATCH",
         "department": "CSE",
         "ctc": "CTC: 48 LPA",
         "company": "Amazon",
@@ -3842,6 +3844,7 @@
       },
       {
         "name": "Vaishali A",
+        "batch": "2026-2027 BATCH",
         "department": "CSE",
         "ctc": "CTC: 48 LPA",
         "company": "Amazon",
@@ -3860,6 +3863,7 @@
       },
       {
         "name": "MD Shamirul Huda",
+        "batch": "2026-2027 BATCH",
         "department": "CSE",
         "ctc": "CTC: 48 LPA",
         "company": "Amazon",
@@ -3878,6 +3882,7 @@
       },
       {
         "name": "M. S. Hariharran",
+        "batch": "2026-2027 BATCH",
         "department": "ECE",
         "ctc": "CTC: 48 LPA",
         "company": "Amazon",
@@ -3896,6 +3901,7 @@
       },
       {
         "name": "Nilay Pravin Sabnis",
+        "batch": "2026-2027 BATCH",
         "department": "CSE",
         "ctc": "CTC: 35.58 LPA",
         "company": "Visa",
@@ -3990,6 +3996,7 @@
       },
       {
         "name": "Kishan Bharghav V",
+        "batch": "2026-2027 BATCH",
         "department": "BDA",
         "ctc": "CTC: 24 LPA",
         "company": "Digital Refuge",
@@ -4027,6 +4034,7 @@
       },
       {
         "name": "Nimal V Sundar",
+        "batch": "2026-2027 BATCH",
         "department": "CSE",
         "ctc": "CTC: 22 LPA",
         "company": "ValueLabs",
@@ -4045,6 +4053,7 @@
       },
       {
         "name": "Shruthi D",
+        "batch": "2026-2027 BATCH",
         "department": "CSE",
         "ctc": "CTC: 22 LPA",
         "company": "ValueLabs",
@@ -4116,6 +4125,139 @@
           "alt": "JPMorgan Chase",
           "width": 137,
           "height": 83
+        }
+      },
+      {
+        "name": "Ajay K M",
+        "batch": "2026 BATCH",
+        "department": "MCA",
+        "ctc": "CTC: 11.71 LPA",
+        "company": "Adobe",
+        "photo": {
+          "src": "/assets/ramapuram/placements/ajay-k-m.jpg",
+          "alt": "Ajay K M",
+          "width": 287,
+          "height": 423
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-adobe.png",
+          "alt": "Adobe",
+          "width": 109,
+          "height": 42
+        }
+      },
+      {
+        "name": "Komma Sumanvi",
+        "batch": "2027 BATCH",
+        "department": "MCA GenAI",
+        "ctc": "CTC: 7.6 LPA",
+        "company": "Deloitte",
+        "photo": {
+          "src": "/assets/ramapuram/placements/komma-sumanvi.png",
+          "alt": "Komma Sumanvi",
+          "width": 98,
+          "height": 84
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-deloitte.png",
+          "alt": "Deloitte",
+          "width": 104,
+          "height": 24
+        }
+      },
+      {
+        "name": "D Surendar",
+        "batch": "2026 BATCH",
+        "department": "M.Sc. Applied Data Science",
+        "ctc": "CTC: 5-7 LPA",
+        "company": "Launched",
+        "photo": {
+          "src": "/assets/ramapuram/placements/d-surendar.png",
+          "alt": "D Surendar",
+          "width": 91,
+          "height": 108
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-launched.png",
+          "alt": "Launched",
+          "width": 134,
+          "height": 40
+        }
+      },
+      {
+        "name": "S Sanjay",
+        "batch": "2026 BATCH",
+        "department": "BCA Data Science",
+        "ctc": "CTC: 5-7 LPA",
+        "company": "Launched",
+        "photo": {
+          "src": "/assets/ramapuram/placements/s-sanjay.png",
+          "alt": "S Sanjay",
+          "width": 178,
+          "height": 209
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-launched-2.png",
+          "alt": "Launched",
+          "width": 301,
+          "height": 75
+        }
+      },
+      {
+        "name": "G V S Maneesh",
+        "batch": "2026 BATCH",
+        "department": "MCA",
+        "ctc": "CTC: 6.5 LPA",
+        "company": "Philips",
+        "photo": {
+          "src": "/assets/ramapuram/placements/g-v-s-maneesh.png",
+          "alt": "G V S Maneesh",
+          "width": 145,
+          "height": 143
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-philips.png",
+          "alt": "Philips",
+          "width": 100,
+          "height": 30
+        }
+      },
+      {
+        "name": "S Rishpalakshmi",
+        "batch": "2026 BATCH",
+        "department": "BCA",
+        "ctc": "CTC: 4 LPA",
+        "company": "Corizo",
+        "photo": {
+          "src": "/assets/ramapuram/placements/s-rishpalakshmi.png",
+          "alt": "S Rishpalakshmi",
+          "width": 180,
+          "height": 179
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-corizo.png",
+          "alt": "Corizo",
+          "width": 231,
+          "height": 75
+        }
+      },
+      {
+        "name": "Yogeshwaran Paranthaman",
+        "batch": "2026 BATCH",
+        "department": "B.Com. A&F",
+        "ctc": "CTC: 4 LPA",
+        "company": "Savera National Trust",
+        "photo": {
+          "src": "/assets/ramapuram/placements/yogeshwaran-paranthaman.png",
+          "alt": "Yogeshwaran Paranthaman",
+          "width": 60,
+          "height": 72
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-savera.png",
+          "alt": "Savera National Trust",
+          "width": 108,
+          "height": 30
         }
       }
     ],
@@ -4686,7 +4828,12 @@
     "Client update (Dec 2026): Minor Degree Program note (client text verbatim) added as programmes.notice – info box under the course list on every faculty tab.",
     "Client feedback (Dec 2026): fee panel tabs read Domestic / International / Hostel & Mess (no 'Fee Structure'), via international.shortTabLabels; the header Fee Structure menu keeps the full names.",
     "Client update (22 Dec 2026): Minor Degree Program box now ends with \"For more details, please visit: www.srmrmp.edu.in\" (programmes.notice.link).",
-    "Client update (22 Dec 2026): placement cards below 20 LPA removed (Ajay K M, G V S Maneesh, Komma Sumanvi, D Surendar, S Rishpalakshmi, Yogeshwaran Paranthaman, S Sanjay); 9 students added from the client images (photos and Visa / ValueLabs / Digital Refuge logos cropped from them; batch not given, so not shown). Sorted by CTC."
+    "Client update (22 Dec 2026): placement cards below 20 LPA removed (Ajay K M, G V S Maneesh, Komma Sumanvi, D Surendar, S Rishpalakshmi, Yogeshwaran Paranthaman, S Sanjay); 9 students added from the client images (photos and Visa / ValueLabs / Digital Refuge logos cropped from them; batch not given, so not shown). Sorted by CTC.",
+    "Client feedback (22 Dec 2026): fee tab International renamed to Foreign Nationals (header menu: Foreign Nationals Fee Structure), via international.tabLabels.",
+    "Client feedback (22 Dec 2026): Lateral Entry and Working Professional courses show the fee label without \"for Domestic / NRI / PIO / OCI (INR)\" (plainFeeLabel in LiveCourses.tsx).",
+    "Client update (22 Dec 2026): batch 2026-2027 added to the 9 new placement cards.",
+    "Client update (22 Dec 2026): the 7 placement cards below 20 LPA were put back (Ajay K M, Komma Sumanvi, D Surendar, S Sanjay, G V S Maneesh, S Rishpalakshmi, Yogeshwaran Paranthaman); 26 cards in total, still sorted by CTC.",
+    "Client feedback (22 Dec 2026): fee tab Domestic renamed to Domestic / NRI / PIO / OCI (header menu: with Fee Structure), via international.tabLabels."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
@@ -4716,6 +4863,10 @@
   "international": {
     "eyebrow": "International Admissions 2027–28",
     "shortTabLabels": true,
+    "tabLabels": {
+      "domestic": "Domestic / NRI / PIO / OCI Fee Structure",
+      "international": "Foreign Nationals Fee Structure"
+    },
     "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
     "campus": "SRM Institute of Science and Technology – Ramapuram Campus, Chennai, India",
     "rank": "Ranked 11th among universities in India – NIRF 2025 (SRMIST).",

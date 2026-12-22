@@ -11,7 +11,7 @@ import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import { BadgeCheck, BedDouble, ScrollText, Dumbbell, Globe2, GraduationCap, Headset, House, IndianRupee, MapPin, ReceiptText, Shirt, Soup, Trophy, Users, Wallet, type LucideIcon } from "lucide-react";
 import type { IntlFeeTable, LiveInternational } from "./types";
-import { facultyLabel, splitFeeLabel, splitTitle, type FeeLabels, type LiveCourse, type UgEligibility } from "./LiveCourses";
+import { facultyLabel, plainFeeLabel, splitFeeLabel, splitTitle, type FeeLabels, type LiveCourse, type UgEligibility } from "./LiveCourses";
 import { Heading } from "./parts";
 import { FEE_TABS, FEES_TAB_EVENT, type FeeTab } from "./feeTabs";
 
@@ -50,7 +50,7 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
               <th scope="col" className="px-4 py-3 font-semibold">Programme</th>
               <th scope="col" className="w-[38%] px-4 py-3 text-right font-semibold sm:w-56">
                 {splitFeeLabel(valueHead)[0]}
-                {splitFeeLabel(valueHead)[1] && <span className="mt-0.5 block text-xs font-medium leading-snug text-white/80 sm:whitespace-nowrap">{splitFeeLabel(valueHead)[1]}</span>}
+                {splitFeeLabel(valueHead)[1] && !(shown[0] && plainFeeLabel(shown[0].faculty)) && <span className="mt-0.5 block text-xs font-medium leading-snug text-white/80 sm:whitespace-nowrap">{splitFeeLabel(valueHead)[1]}</span>}
               </th>
             </tr>
           </thead>
@@ -143,7 +143,7 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
 }
 
 export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; items: LiveCourse[]; feeLabels?: FeeLabels }) {
-  const tabs = FEE_TABS.filter((t) => !data.tabs || data.tabs.includes(t.id));
+  const tabs = FEE_TABS.filter((t) => !data.tabs || data.tabs.includes(t.id)).map((t) => ({ id: t.id, label: data.tabLabels?.[t.id] ?? t.label }));
   const [tab, setTab] = useState<FeeTab>(tabs[0]?.id ?? "domestic");
 
   useEffect(() => {

@@ -126,6 +126,8 @@ const LEVEL_OF = (c: LiveCourse) => (/DIPLOMA/i.test(c.section ?? "") ? "Diploma
 /** Fee labels: domestic = INR card tile + domestic table head; foreign = USD card tile + international table head. */
 export type FeeLabels = { domestic?: string; foreign?: string };
 /** "Annual Fee for Foreign Nationals (…)" → ["Annual Fee", "for Foreign Nationals (…)"]: the qualifier is shown smaller on its own line */
+/** Lateral Entry and Working Professional courses: domestic fee label without its "for Domestic / NRI / PIO / OCI (INR)" line (client, Dec 2026) */
+export const plainFeeLabel = (faculty: string) => /^(LATERAL ENTRY|WORKING PROFESSIONAL)/.test(faculty);
 export const splitFeeLabel = (s: string): [string, string | undefined] => {
   const i = s.indexOf(" for ");
   return i < 0 ? [s, undefined] : [s.slice(0, i), s.slice(i + 1)];
@@ -453,11 +455,11 @@ export function LiveCourses({
                               {isOpen && (
                                 <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
                                   {(c.duration || c.fees || c.feesForeign) && (
-                                    <dl className={`mt-3 grid gap-2.5 ${feeLabels && !c.fees !== !c.feesForeign ? "sm:grid-cols-2 lg:grid-cols-[auto_auto_minmax(0,1fr)]" /* long label, one fee tile (TRP): it takes the room the short tiles do not need */ : [c.duration, c.fees, c.feesForeign].filter(Boolean).length >= 3 ? "sm:grid-cols-2 lg:grid-cols-4" : [c.duration, c.fees, c.feesForeign].filter(Boolean).length === 1 ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
+                                    <dl className={`mt-3 grid gap-2.5 ${feeLabels && !c.fees !== !c.feesForeign && !plainFeeLabel(c.faculty) ? "sm:grid-cols-2 lg:grid-cols-[auto_auto_minmax(0,1fr)]" /* long label, one fee tile (TRP): it takes the room the short tiles do not need */ : [c.duration, c.fees, c.feesForeign].filter(Boolean).length >= 3 ? "sm:grid-cols-2 lg:grid-cols-4" : [c.duration, c.fees, c.feesForeign].filter(Boolean).length === 1 ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
                                       {[
                                         { t: "Degree Level", v: c.levelLabel ?? LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
                                         { t: "Duration", v: c.duration, Icon: Clock },
-                                        { t: feeLabels?.domestic ?? "Fees", v: c.fees, Icon: IndianRupee },
+                                        { t: feeLabels?.domestic ? (plainFeeLabel(c.faculty) ? splitFeeLabel(feeLabels.domestic)[0] : feeLabels.domestic) : "Fees", v: c.fees, Icon: IndianRupee },
                                         { t: feeLabels?.foreign ?? "Foreign Nationals", v: c.feesForeign, note: common || feeLabels?.foreign ? undefined : "All-inclusive", Icon: Globe2 },
                                       ]
                                         .filter((m) => m.v)
