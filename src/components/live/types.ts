@@ -183,7 +183,7 @@ export interface IntlFeeTable {
 export interface LiveInternational {
   /** Fee tabs to show (and list in the menu dropdown), in this order. Default: all four. */
   tabs?: ("domestic" | "international" | "hostel" | "scholarships")[];
-  /** Fee panel tabs without the trailing "Fee Structure" (Domestic / International / Hostel & Mess); the header menu keeps the full names */
+  /** Fee panel tabs without the trailing "Fee Structure" (Domestic / International / Hostel & Mess), in the panel and the header menu */
   shortTabLabels?: boolean;
   /** full tab names that differ on this site (fee panel and header menu), e.g. international: "Foreign Nationals Fee Structure" */
   tabLabels?: Partial<Record<"domestic" | "international" | "hostel" | "scholarships", string>>;

@@ -133,7 +133,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
     // no Fee Structure item when the site lists no fee tabs (international.tabs: [])
     ...(live.international?.tabs?.length === 0
       ? []
-      : [{ id: "fees", label: "Fee Structure", icon: "Wallet", children: FEE_TABS.filter((t) => !live.international?.tabs || live.international.tabs.includes(t.id)).map((t) => ({ id: `fees-${t.id}`, label: live.international?.tabLabels?.[t.id] ?? t.label, target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })) } as TabItem]),
+      : [{ id: "fees", label: "Fee Structure", icon: "Wallet", children: FEE_TABS.filter((t) => !live.international?.tabs || live.international.tabs.includes(t.id)).map((t) => ({ id: `fees-${t.id}`, label: (live.international?.tabLabels?.[t.id] ?? t.label).replace(live.international?.shortTabLabels ? / Fee Structure$/ : /$^/, ""), target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })) } as TabItem]),
     { id: "eligibility", label: "Eligibility", icon: "ClipboardCheck" },
     { id: ENQUIRY_ANCHOR, label: "Apply Now", icon: "Send", cta: true },
   ];

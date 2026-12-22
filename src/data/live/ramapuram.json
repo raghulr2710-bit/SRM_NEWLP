@@ -4833,7 +4833,8 @@
     "Client feedback (22 Dec 2026): Lateral Entry and Working Professional courses show the fee label without \"for Domestic / NRI / PIO / OCI (INR)\" (plainFeeLabel in LiveCourses.tsx).",
     "Client update (22 Dec 2026): batch 2026-2027 added to the 9 new placement cards.",
     "Client update (22 Dec 2026): the 7 placement cards below 20 LPA were put back (Ajay K M, Komma Sumanvi, D Surendar, S Sanjay, G V S Maneesh, S Rishpalakshmi, Yogeshwaran Paranthaman); 26 cards in total, still sorted by CTC.",
-    "Client feedback (22 Dec 2026): fee tab Domestic renamed to Domestic / NRI / PIO / OCI (header menu: with Fee Structure), via international.tabLabels."
+    "Client feedback (22 Dec 2026): fee tab Domestic renamed to Domestic / NRI / PIO / OCI (header menu: with Fee Structure), via international.tabLabels.",
+    "Client feedback (22 Dec 2026): header Fee Structure menu items also drop \"Fee Structure\" (international.shortTabLabels now covers the menu too)."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
