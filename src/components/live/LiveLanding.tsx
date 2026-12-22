@@ -18,6 +18,7 @@ import { defaultSections } from "./sections/default";
 import type { SectionSet } from "./sections/types";
 import { ScrollProgress, SectionTabs, type TabItem } from "./LiveMotion";
 import { EligibilityBlock, IntlFees } from "./IntlFees";
+import type { FeeLabels } from "./LiveCourses";
 import { FEE_TABS, FEES_TAB_EVENT } from "./feeTabs";
 
 
@@ -67,6 +68,8 @@ export interface LiveSiteConfig {
   compactCourseCards?: boolean;
   /** programme cards: "Explore" opens the overview alone (no eligibility box when an overview exists) */
   courseOverviewOnly?: boolean;
+  /** Fee labels on course cards and fee-table headers (default: "Fees" / "Foreign Nationals", "Fees (INR)" / "Fees (USD, all-inclusive)"). */
+  feeLabels?: FeeLabels;
   /** Replace the section tab bar with the client's menu: Home / Programmes / Fee Structure ▾ / Eligibility / Apply Now. */
   intlMenu?: boolean;
   /** Section tab bar colour (default: brand). */
@@ -380,12 +383,12 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                 {live.programmes.heading}
               </Heading>
               <div>
-                <LiveCourses items={live.programmes.items as LiveCourse[]} ugEligibility={ug} flabsUgNote={live.programmes.flabsUgNote} flabsStats={live.placements?.facultyStats} wording={site.courseWording} commonEligibility={live.programmes.commonEligibility} compactCards={site.compactCourseCards} lateral={lateral} overviewOnly={site.courseOverviewOnly} />
+                <LiveCourses items={live.programmes.items as LiveCourse[]} ugEligibility={ug} flabsUgNote={live.programmes.flabsUgNote} flabsStats={live.placements?.facultyStats} wording={site.courseWording} commonEligibility={live.programmes.commonEligibility} compactCards={site.compactCourseCards} lateral={lateral} overviewOnly={site.courseOverviewOnly} feeLabels={site.feeLabels} notice={live.programmes.notice} />
               </div>
             </div>
           </section>
 
-          {live.international && <IntlFees data={live.international} items={live.programmes.items as LiveCourse[]} />}
+          {live.international && <IntlFees data={live.international} items={live.programmes.items as LiveCourse[]} feeLabels={site.feeLabels} />}
           {intlMenu && <EligibilityBlock ug={ug} lateral={lateral} intl={live.international} levels={levelEligibility} intro={site.courseOverviewOnly ? undefined : "Programme-wise eligibility is listed under View details for every programme."} />}
 
           {live.stats1?.length ? <S.stats1 {...sp} /> : null}

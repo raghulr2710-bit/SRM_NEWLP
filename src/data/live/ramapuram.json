@@ -82,37 +82,70 @@
         "body": "NIRF 2025"
       },
       {
-        "title": null,
-        "text": "SRMIST is regularly gets ranked by world ranking agencies like QS (UK) and Times Higher Education (UK)",
-        "badge": {
-          "src": "/assets/ramapuram/accreditation/times-higher-education.png",
-          "alt": "Ranking badge",
-          "width": 195,
-          "height": 105
-        },
-        "body": "Times Higher Education"
-      },
-      {
-        "title": null,
-        "text": "World ranking 1 among 46 Indian universities.",
+        "title": "(2027) World Ranking",
+        "text": "SRMIST is one among 52 Indian universities in the QS World University Rankings 2027.",
         "badge": {
           "src": "/assets/ramapuram/accreditation/qs.png",
-          "alt": "Ranking badge",
+          "alt": "QS World University Rankings logo",
           "width": 101,
           "height": 96
         },
         "body": "QS World University Rankings"
       },
       {
-        "title": null,
-        "text": "SHANGAI Ranking – 2026 World ranking 1 among 15 Indian Universities",
+        "title": "Very Good – QS 4 Star Overall",
+        "text": "SRMIST is QS 4 Star rated globally, with an overall rating of Very Good.",
+        "badge": {
+          "src": "/assets/ramapuram/accreditation/qs-4-star-overall.png",
+          "alt": "QS Stars 4 Star Overall rating logo",
+          "width": 334,
+          "height": 140
+        },
+        "body": "QS Stars Rating"
+      },
+      {
+        "title": "(2027) World Ranking",
+        "text": "SRMIST is one among 143 Indian universities in the Times Higher Education World University Rankings 2027.",
+        "badge": {
+          "src": "/assets/ramapuram/accreditation/times-higher-education.png",
+          "alt": "Times Higher Education World University Rankings logo",
+          "width": 195,
+          "height": 105
+        },
+        "body": "THE World University Rankings"
+      },
+      {
+        "title": "(2027) World Ranking",
+        "text": "SRMIST is one among 4 Indian universities in the 2027 world ranking of the THE Interdisciplinary Science Forum.",
+        "badge": {
+          "src": "/assets/ramapuram/accreditation/the-interdisciplinary-science-forum.png",
+          "alt": "THE Interdisciplinary Science Forum logo",
+          "width": 487,
+          "height": 129
+        },
+        "body": "THE Interdisciplinary Science"
+      },
+      {
+        "title": "Ranked 13–15 in India",
+        "text": "SRMIST is ranked 13–15 among Indian universities in the Shanghai Ranking 2026.",
         "badge": {
           "src": "/assets/ramapuram/accreditation/shanghai-ranking.png",
-          "alt": "Ranking badge",
+          "alt": "Shanghai Ranking logo",
           "width": 220,
           "height": 70
         },
         "body": "Shanghai Ranking 2026"
+      },
+      {
+        "title": "(2026) World Ranking",
+        "text": "SRMIST is one among 3 Indian universities in the UI GreenMetric World University Rankings 2026.",
+        "badge": {
+          "src": "/assets/ramapuram/accreditation/ui-greenmetric.png",
+          "alt": "UI GreenMetric World University Rankings logo",
+          "width": 191,
+          "height": 140
+        },
+        "body": "UI GreenMetric"
       }
     ]
   },
@@ -675,6 +708,11 @@
           }
         }
       }
+    },
+    "notice": {
+      "heading": "Minor Degree Program",
+      "subheading": "About the Program",
+      "text": "Students have the option to pursue a Minor Degree alongside their regular programme. Enrolment in the Minor Degree Program is optional and not mandatory."
     },
     "items": [
       {
@@ -4609,7 +4647,9 @@
     "Client update (Foreign National-Fees (USD).xlsx, Dec 2026): feesForeign (USD, all-inclusive) added for 80 programmes, shown in View details. Not in the sheet, so no USD fee: B.Tech Biomedical Engineering w/s Machine Intelligence, B.Tech Mechanical w/s AI & ML, M.Tech Data Science, M.Tech Cyber Security, B.Sc Hotel and Hospitality Administration, and the Working Professional (part-time) courses.",
     "Client update (WhatsApp, Dec 2026): international admissions block (intro, audiences, why choose, hostel & mess package, category-wise concession table) added as international; Ramapuram menu replaced with Home / Programmes / Fee Structure (Domestic, International, Hostel & Mess, Scholarships & Concessions) / Eligibility / Apply Now. Trichy hostel price (Rs 1,00,000 / year) from the same message not shown on the Ramapuram page.",
     "hero.scholarships (Dec 2026): from client brochure SRM IST 6 pages – 40% Founders Merit, 65% Economic, 2000+ students.",
-    "Client corrections (Flabs Correctiions 16.12.26 (1).docx, Dec 2026): B.Sc Hotel and Hospitality Administration eligibility (regular + lateral) and fee Rs 60,000; renames: B.Com Information System and Management, B.Sc CS with Specialization in Agentic Artificial Intelligence (doc says \"B.S\"; kept B.Sc), B.Sc Visual Communication with Specialization in Generative Artificial Intelligence, B.Sc Visual Communication with Specialization in Animation and Artificial Intelligence (was AI and Animation); Agentic eligibility replaced; M.Sc Biotechnology and Applied Data Science eligibility lists extended. Item 8 (fsh.srmrmp.edu.in apply link) is on the college website, not this page."
+    "Client corrections (Flabs Correctiions 16.12.26 (1).docx, Dec 2026): B.Sc Hotel and Hospitality Administration eligibility (regular + lateral) and fee Rs 60,000; renames: B.Com Information System and Management, B.Sc CS with Specialization in Agentic Artificial Intelligence (doc says \"B.S\"; kept B.Sc), B.Sc Visual Communication with Specialization in Generative Artificial Intelligence, B.Sc Visual Communication with Specialization in Animation and Artificial Intelligence (was AI and Animation); Agentic eligibility replaced; M.Sc Biotechnology and Applied Data Science eligibility lists extended. Item 8 (fsh.srmrmp.edu.in apply link) is on the college website, not this page.",
+    "Client update (Ranking Ribbon 2026.pdf, Dec 2026): rankings now follow the ribbon – QS 2027 (one among 52), THE WUR 2027 (one among 143), Shanghai 2026 (ranked 13–15 in India); added QS 4 Star Overall, THE Interdisciplinary Science Forum 2027 (one among 4) and UI GreenMetric 2026 (one among 3). New logos cropped from the ribbon PDF.",
+    "Client update (Dec 2026): Minor Degree Program note (client text verbatim) added as programmes.notice – info box under the course list on every faculty tab."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",

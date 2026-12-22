@@ -11,7 +11,7 @@ import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import { BadgeCheck, BedDouble, ScrollText, Dumbbell, Globe2, GraduationCap, Headset, House, IndianRupee, MapPin, ReceiptText, Shirt, Soup, Trophy, Users, Wallet, type LucideIcon } from "lucide-react";
 import type { LiveInternational } from "./types";
-import { facultyLabel, splitTitle, type LiveCourse, type UgEligibility } from "./LiveCourses";
+import { facultyLabel, splitFeeLabel, splitTitle, type FeeLabels, type LiveCourse, type UgEligibility } from "./LiveCourses";
 import { Heading } from "./parts";
 import { FEE_TABS, FEES_TAB_EVENT, type FeeTab } from "./feeTabs";
 
@@ -48,7 +48,10 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
           <thead className="bg-brand text-white">
             <tr>
               <th scope="col" className="px-4 py-3 font-semibold">Programme</th>
-              <th scope="col" className="w-[38%] px-4 py-3 text-right font-semibold sm:w-56">{valueHead}</th>
+              <th scope="col" className="w-[38%] px-4 py-3 text-right font-semibold sm:w-56">
+                {splitFeeLabel(valueHead)[0]}
+                {splitFeeLabel(valueHead)[1] && <span className="mt-0.5 block text-xs font-medium leading-snug text-white/80 sm:whitespace-nowrap">{splitFeeLabel(valueHead)[1]}</span>}
+              </th>
             </tr>
           </thead>
           <tbody>
@@ -73,7 +76,7 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
   );
 }
 
-export function IntlFees({ data, items }: { data: LiveInternational; items: LiveCourse[] }) {
+export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; items: LiveCourse[]; feeLabels?: FeeLabels }) {
   const tabs = FEE_TABS.filter((t) => !data.tabs || data.tabs.includes(t.id));
   const [tab, setTab] = useState<FeeTab>(tabs[0]?.id ?? "domestic");
 
@@ -189,12 +192,12 @@ export function IntlFees({ data, items }: { data: LiveInternational; items: Live
           </div>
 
           <div id={`fees-panel-${tab}`} role="tabpanel" aria-labelledby={`fees-tab-${tab}`} className="mt-6 rounded-[var(--radius-card)] border border-line bg-white p-4 sm:p-6">
-            {tab === "domestic" && <FeeTable items={items} pick={(x) => x.fees} valueHead="Fees (INR)" note="Course-wise eligibility and details are under View details in Programmes." />}
+            {tab === "domestic" && <FeeTable items={items} pick={(x) => x.fees} valueHead={feeLabels?.domestic ?? "Fees (INR)"} note="Course-wise eligibility and details are under View details in Programmes." />}
             {tab === "international" && (
               <FeeTable
                 items={items}
                 pick={(x) => x.feesForeign}
-                valueHead="Fees (USD, all-inclusive)"
+                valueHead={feeLabels?.foreign ?? "Fees (USD, all-inclusive)"}
                 note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined}
               />
             )}

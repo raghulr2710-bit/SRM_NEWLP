@@ -23,6 +23,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { useEnquiry } from "@/components/common/EnquiryContext";
+import type { ProgrammeNotice } from "./types";
 
 export interface LiveCourse {
   faculty: string;
@@ -122,6 +123,14 @@ const LEVEL_OF = (c: LiveCourse) => (/DIPLOMA/i.test(c.section ?? "") ? "Diploma
  * eligibility shown verbatim. Desktop: faculty sidebar + filterable course cards.
  * Mobile: faculty chips + the same cards in one column.
  */
+/** Fee labels: domestic = INR card tile + domestic table head; foreign = USD card tile + international table head. */
+export type FeeLabels = { domestic: string; foreign: string };
+/** "Annual Fee for Foreign Nationals (…)" → ["Annual Fee", "for Foreign Nationals (…)"]: the qualifier is shown smaller on its own line */
+export const splitFeeLabel = (s: string): [string, string | undefined] => {
+  const i = s.indexOf(" for ");
+  return i < 0 ? [s, undefined] : [s.slice(0, i), s.slice(i + 1)];
+};
+
 export function LiveCourses({
   items,
   ugEligibility,
@@ -132,6 +141,8 @@ export function LiveCourses({
   compactCards = false,
   lateral,
   overviewOnly = false,
+  feeLabels,
+  notice,
 }: {
   items: LiveCourse[];
   ugEligibility?: UgEligibility;
@@ -144,6 +155,10 @@ export function LiveCourses({
   lateral?: { eligibility: string; programmes: string[]; degreeLabel?: string; profiles?: Record<string, Pick<LiveCourse, "duration" | "fees" | "profile">> };
   /** "Explore" toggle that opens the programme overview alone (eligibility only when there is no overview) */
   overviewOnly?: boolean;
+  /** per-site fee labels (Ramapuram); the foreign label then carries "all-inclusive" itself */
+  feeLabels?: FeeLabels;
+  /** info box under the course list, shown on every faculty tab */
+  notice?: ProgrammeNotice;
 }) {
   const { openEnquiry } = useEnquiry();
   const W = wording ?? { one: "course", many: "courses", group: "Faculty" };
@@ -442,8 +457,8 @@ export function LiveCourses({
                                       {[
                                         { t: "Degree Level", v: c.levelLabel ?? LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
                                         { t: "Duration", v: c.duration, Icon: Clock },
-                                        { t: "Fees", v: c.fees, Icon: IndianRupee },
-                                        { t: "Foreign Nationals", v: c.feesForeign, note: common ? undefined : "All-inclusive", Icon: Globe2 },
+                                        { t: feeLabels?.domestic ?? "Fees", v: c.fees, Icon: IndianRupee },
+                                        { t: feeLabels?.foreign ?? "Foreign Nationals", v: c.feesForeign, note: common || feeLabels ? undefined : "All-inclusive", Icon: Globe2 },
                                       ]
                                         .filter((m) => m.v)
                                         .map(({ t, v, Icon, note }: { t: string; v?: string; Icon: LucideIcon; note?: string }) => (
@@ -452,7 +467,10 @@ export function LiveCourses({
                                               <Icon aria-hidden="true" className="h-[1.125rem] w-[1.125rem]" />
                                             </span>
                                             <span className="min-w-0">
-                                              <dt className="font-display text-sm font-semibold text-brand">{t}</dt>
+                                              <dt className="font-display text-sm font-semibold text-brand">
+                                                {splitFeeLabel(t)[0]}
+                                                {splitFeeLabel(t)[1] && <span className="mt-0.5 block font-sans text-xs font-medium leading-snug text-muted">{splitFeeLabel(t)[1]}</span>}
+                                              </dt>
                                               <dd className="mt-0.5 text-sm font-medium capitalize text-ink">{v}</dd>
                                               {note && <dd className="text-xs text-muted">{note}</dd>}
                                             </span>
@@ -556,6 +574,18 @@ export function LiveCourses({
               </div>
             )}
             {!query && /^(LIBERAL|FLABS)/.test(tab) && flabsUgNote && <p className="text-sm text-muted">{flabsUgNote}</p>}
+            {!query && notice && (
+              <div className="flex items-start gap-4 rounded-2xl border border-brand/15 bg-brand-soft/50 p-5 sm:p-6">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--hl)] text-brand-ink">
+                  <GraduationCap aria-hidden="true" className="h-5 w-5" />
+                </span>
+                <div className="min-w-0">
+                  <h3 className="font-display text-base font-semibold text-ink sm:text-lg">{notice.heading}</h3>
+                  {notice.subheading && <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-brand">{notice.subheading}</p>}
+                  <p className="mt-1.5 text-sm leading-relaxed text-ink/80">{notice.text}</p>
+                </div>
+              </div>
+            )}
             {!query && /^(LIBERAL|FLABS)/.test(tab) && flabsStats?.items.length ? (
               <div className="on-dark relative mt-2 overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-brand to-[var(--brand-deep)] px-6 py-8 text-white sm:px-10">
                 <span aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.14)_1px,transparent_1px)] [background-size:14px_14px] [mask-image:linear-gradient(to_right,black,transparent_70%)]" />

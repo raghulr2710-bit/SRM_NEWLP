@@ -70,7 +70,9 @@ export interface LiveData {
   programmes: {
     heading: string;
     ugEligibility?: unknown; // see UgEligibility in LiveCourses.tsx (optional)
-    flabsUgNote?: string;
+    flabsUgNote?: string;
+    /** info box under the course list on every faculty tab (e.g. Ramapuram's Minor Degree Program) */
+    notice?: ProgrammeNotice;
     lateralEntry?: {
       eligibility: string;
       programmes: string[];
@@ -160,6 +162,13 @@ export interface LiveData {
   };
   /** Anything written by us (not on the live site) – listed for review, never rendered. */
   _notes?: string[];
+}
+
+/** Info box under the course list: heading, optional sub-heading, verbatim text. */
+export interface ProgrammeNotice {
+  heading: string;
+  subheading?: string;
+  text: string;
 }
 
 export interface LiveInternational {

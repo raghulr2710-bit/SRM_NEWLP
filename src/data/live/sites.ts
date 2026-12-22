@@ -20,6 +20,11 @@ export const ramapuramSite: LiveSiteConfig = {
   inst: ramapuram,
   data: ramapuramData as unknown as LiveData,
   intlMenu: true,
+  // client correction req (Dec 2026): fee labels for all programmes
+  feeLabels: {
+    domestic: "Annual Tuition Fee for Domestic / NRI / PIO / OCI (INR)",
+    foreign: "Annual Fee for Foreign Nationals (USD, All-Inclusive)",
+  },
   palette: {
     brand: "#0b4fa0",
     brandInk: "#0a1b3d",
