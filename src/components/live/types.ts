@@ -171,9 +171,18 @@ export interface ProgrammeNotice {
   text: string;
 }
 
+/** Multi-column international fee table (TRP client sheet): one row per programme, values in column order. */
+export interface IntlFeeTable {
+  columns: { label: string; sub?: string }[];
+  rows: { group: string; title: string; values: string[]; subs?: (string | null)[] }[];
+  notes?: string[];
+}
+
 export interface LiveInternational {
   /** Fee tabs to show (and list in the menu dropdown), in this order. Default: all four. */
   tabs?: ("domestic" | "international" | "hostel" | "scholarships")[];
+  /** International tab: full fee table instead of the single USD column */
+  feeTable?: IntlFeeTable;
   /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */
   applicantNote?: string;
   photo?: LiveImg;

@@ -10,7 +10,7 @@
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import { BadgeCheck, BedDouble, ScrollText, Dumbbell, Globe2, GraduationCap, Headset, House, IndianRupee, MapPin, ReceiptText, Shirt, Soup, Trophy, Users, Wallet, type LucideIcon } from "lucide-react";
-import type { LiveInternational } from "./types";
+import type { IntlFeeTable, LiveInternational } from "./types";
 import { facultyLabel, splitFeeLabel, splitTitle, type FeeLabels, type LiveCourse, type UgEligibility } from "./LiveCourses";
 import { Heading } from "./parts";
 import { FEE_TABS, FEES_TAB_EVENT, type FeeTab } from "./feeTabs";
@@ -71,6 +71,72 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
           </tbody>
         </table>
       </div>
+      {note && <p className="mt-3 text-sm text-muted">{note}</p>}
+    </div>
+  );
+}
+
+/** International tab with several fee columns: faculty chips, horizontal scroll on phones with the programme column pinned. */
+function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
+  const groups = useMemo(() => [...new Set(table.rows.map((r) => r.group))], [table]);
+  const [group, setGroup] = useState(groups[0]);
+  const shown = table.rows.filter((r) => r.group === group);
+  return (
+    <div>
+      {groups.length > 1 && (
+        <div role="group" aria-label="Faculty" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
+          {groups.map((g) => {
+            const on = g === group;
+            return (
+              <button
+                key={g}
+                type="button"
+                aria-pressed={on}
+                onClick={() => setGroup(g)}
+                className={`min-h-10 shrink-0 rounded-full border px-4 text-sm font-semibold transition-colors ${on ? "border-brand bg-brand text-white" : "border-line bg-white text-ink hover:border-brand/40"}`}
+              >
+                {facultyLabel(g)}
+              </button>
+            );
+          })}
+        </div>
+      )}
+      <div className="mt-4 overflow-x-auto rounded-xl border border-line">
+        <table className="w-full min-w-[56rem] text-left text-sm">
+          <thead className="bg-brand text-white">
+            <tr>
+              <th scope="col" className="sticky left-0 z-10 w-[15rem] bg-brand px-4 py-3 align-bottom font-semibold">Programme</th>
+              {table.columns.map((col) => (
+                <th key={col.label} scope="col" className="px-3 py-3 text-right align-bottom font-semibold leading-snug">
+                  {col.label}
+                  {col.sub && <span className="mt-0.5 block text-xs font-medium text-white/80">{col.sub}</span>}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {shown.map((r, i) => {
+              const { degree, name } = splitTitle(r.title);
+              const bg = i % 2 ? "bg-surface-alt" : "bg-white";
+              return (
+                <tr key={r.title} className={bg}>
+                  <th scope="row" className={`sticky left-0 z-10 px-4 py-2.5 font-normal text-ink ${bg}`}>
+                    {degree && <span className="mr-1.5 font-semibold text-brand">{degree}</span>}
+                    {name}
+                  </th>
+                  {r.values.map((v, j) => (
+                    <td key={j} className="whitespace-nowrap px-3 py-2.5 text-right font-semibold text-ink">
+                      {v}
+                      {r.subs?.[j] && <span className="block text-xs font-medium text-muted">{r.subs[j]}</span>}
+                    </td>
+                  ))}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      {table.notes?.map((n) => <p key={n} className="mt-3 text-sm text-muted">{n}</p>)}
       {note && <p className="mt-3 text-sm text-muted">{note}</p>}
     </div>
   );
@@ -193,7 +259,10 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
 
           <div id={`fees-panel-${tab}`} role="tabpanel" aria-labelledby={`fees-tab-${tab}`} className="mt-6 rounded-[var(--radius-card)] border border-line bg-white p-4 sm:p-6">
             {tab === "domestic" && <FeeTable items={items} pick={(x) => x.fees} valueHead={feeLabels?.domestic ?? "Fees (INR)"} note="Course-wise eligibility and details are under View details in Programmes." />}
-            {tab === "international" && (
+            {tab === "international" && data.feeTable && (
+              <FeeMatrix table={data.feeTable} note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined} />
+            )}
+            {tab === "international" && !data.feeTable && (
               <FeeTable
                 items={items}
                 pick={(x) => x.feesForeign}

@@ -129,6 +129,7 @@ export const trpSite: LiveSiteConfig = {
   intlMenu: true, // client: menu like Ramapuram – Home / Programmes / Fee Structure (no Domestic tab) / Eligibility / Apply Now
   courseWording: { one: "programme", many: "programmes", group: "Programme" },
   compactCourseCards: true,
+  feeLabels: { foreign: "Annual Fee for Foreign Nationals (USD, All-Inclusive)" }, // same card label as Ramapuram (client, Dec 2026)
   inst: trp,
   data: trpData as unknown as LiveData,
   palette: {

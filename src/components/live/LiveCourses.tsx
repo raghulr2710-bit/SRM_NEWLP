@@ -124,7 +124,7 @@ const LEVEL_OF = (c: LiveCourse) => (/DIPLOMA/i.test(c.section ?? "") ? "Diploma
  * Mobile: faculty chips + the same cards in one column.
  */
 /** Fee labels: domestic = INR card tile + domestic table head; foreign = USD card tile + international table head. */
-export type FeeLabels = { domestic: string; foreign: string };
+export type FeeLabels = { domestic?: string; foreign?: string };
 /** "Annual Fee for Foreign Nationals (…)" → ["Annual Fee", "for Foreign Nationals (…)"]: the qualifier is shown smaller on its own line */
 export const splitFeeLabel = (s: string): [string, string | undefined] => {
   const i = s.indexOf(" for ");
@@ -458,7 +458,7 @@ export function LiveCourses({
                                         { t: "Degree Level", v: c.levelLabel ?? LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
                                         { t: "Duration", v: c.duration, Icon: Clock },
                                         { t: feeLabels?.domestic ?? "Fees", v: c.fees, Icon: IndianRupee },
-                                        { t: feeLabels?.foreign ?? "Foreign Nationals", v: c.feesForeign, note: common || feeLabels ? undefined : "All-inclusive", Icon: Globe2 },
+                                        { t: feeLabels?.foreign ?? "Foreign Nationals", v: c.feesForeign, note: common || feeLabels?.foreign ? undefined : "All-inclusive", Icon: Globe2 },
                                       ]
                                         .filter((m) => m.v)
                                         .map(({ t, v, Icon, note }: { t: string; v?: string; Icon: LucideIcon; note?: string }) => (

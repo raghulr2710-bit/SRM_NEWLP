@@ -128,7 +128,7 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,200",
+        "feesForeign": "USD 1,650",
         "profile": {
           "overview": "B.E. Civil Engineering program focuses on the planning, design, construction and maintenance of modern infrastructure, including buildings, roads, bridges, dams and smart transportation systems. It covers key areas such as structural, geotechnical, environmental and transportation engineering, supported by advanced technologies like Building Information Modelling (BIM), Artificial Intelligence (AI), drones, GIS, digital twins and 3D printing. The program emphasizes smart construction, innovative materials and sustainable engineering solutions to develop safe, efficient and future-ready infrastructure.",
           "careerPath": [
@@ -159,7 +159,7 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475",
+        "feesForeign": "USD 2,200",
         "profile": {
           "overview": "B.E. Computer Science and Engineering program focuses on the design, development and application of modern computing technologies and prepare industry-ready and globally competent professional. It covers key areas such as programming, software engineering, data science, cloud computing, cybersecurity, Artificial Intelligence (AI), Machine Learning (ML) and Internet of Things (IoT). The program integrates emerging technologies like Generative AI, blockchain, big data and intelligent automation to develop sustainable and innovative solutions for real-world challenges. It equips students with industry-ready skills and prepares them for careers as Software Engineers, Data Scientists, AI/ML Engineers, Cybersecurity Analysts, Cloud Engineers and System Architects.",
           "careerPath": [
@@ -190,7 +190,7 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475",
+        "feesForeign": "USD 2,200",
         "profile": {
           "overview": "B.E. Computer Science and Engineering (Artificial Intelligence and Machine Learning) program focuses on designing intelligent systems and developing future-ready digital solutions. It covers programming, data science, deep learning, Generative AI, Large Language Models (LLMs), Agentic AI, computer vision, robotics, cloud computing and cybersecurity. The program integrates emerging technologies such as autonomous AI agents, quantum computing, edge AI and intelligent automation to address real-world challenges. It equips students for future careers as AI Engineers, Machine Learning Specialists, Data Scientists, Robotics Engineers and AI Research Professionals.",
           "careerPath": [
@@ -221,7 +221,7 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,200",
+        "feesForeign": "USD 1,950",
         "profile": {
           "overview": "B.E. Electrical and Electronics Engineering (EEE) program focuses on modern power systems, smart energy technologies and advanced electrical applications. It covers electrical machines, power electronics, smart grids, renewable energy, EV technology, battery management systems, industrial automation and embedded systems. The program integrates future technologies such as AI-powered energy management, smart grids, vehicle-to-grid (V2G), green hydrogen and microgrids to develop sustainable energy solutions. It prepares students for careers in electric mobility, renewable energy, power systems, robotics, automation and smart industries.",
           "careerPath": [
@@ -252,7 +252,7 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475",
+        "feesForeign": "USD 1,950",
         "profile": {
           "overview": "B.E. Electronics and Communication Engineering (ECE) program focuses on designing and developing next-generation electronic and communication technologies. It covers VLSI design, semiconductor technology, embedded systems, 5G/6G communication, IoT, signal processing, robotics and wireless networks. The curriculum integrates emerging technologies such as AI-powered electronics, chip design, autonomous systems, edge computing and satellite communication. Through practical learning and industry-oriented projects, students develop innovative solutions for real-world challenges and prepare for careers in semiconductor industries, telecommunications, embedded systems, robotics, aerospace and advanced electronics.",
           "careerPath": [
@@ -286,7 +286,7 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,200",
+        "feesForeign": "USD 1,950",
         "profile": {
           "overview": "B.E. Mechanical Engineering program focuses on the design, development and manufacturing of advanced mechanical systems and smart technologies. It covers key areas such as robotics, automation, thermodynamics, advanced materials, CAD/CAM, additive manufacturing, mechatronics and industrial engineering. The curriculum integrates emerging technologies like AI-driven manufacturing, digital twins, 3D printing, autonomous robotics, electric mobility and smart manufacturing. Through hands-on training, industry interaction, internships and innovative projects, students develop technical expertise, problem-solving abilities and industry-ready skills. Graduates are equipped for diverse career opportunities in the Automotive, Aerospace, Robotics, Renewable Energy, Manufacturing and other advanced technology sectors.",
           "careerPath": [
@@ -317,7 +317,7 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475",
+        "feesForeign": "USD 2,200",
         "profile": {
           "overview": "The B.Tech. Artificial Intelligence and Data Science (AI&DS) programme empowers students to design, develop and deploy intelligent, data-driven solutions to address real-world challenges. The programme provides a strong foundation in programming, data analytics, machine learning, deep learning, big data technologies, Generative AI, Large Language Models (LLMs) and data visualization. With a future-focused curriculum encompassing Agentic AI, Predictive Analytics, Cloud AI, Edge Computing and Autonomous Systems, students gain expertise in emerging technologies that are transforming industries worldwide. Through experiential learning, hands-on projects, industry collaborations, innovation-driven activities and research-oriented practices, the programme nurtures technically proficient, creative and industry-ready professionals. Graduates are equipped for exciting career opportunities such as AI Engineers, Data Scientists, Machine Learning Engineers, Generative AI Developers, AI Full-Stack Developers, Data Analysts and AI Research Professionals.",
           "careerPath": [
@@ -348,7 +348,7 @@
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
-        "feesForeign": "USD 2,475",
+        "feesForeign": "USD 2,200",
         "profile": {
           "overview": "The B.Tech. Information Technology programme aims to develop skilled, innovative and industry-ready professionals equipped to meet the challenges of the evolving digital landscape. The curriculum covers software development, cloud computing, cybersecurity, data science, database management, computer networks and web technologies, with exposure to emerging areas such as Generative AI, Agentic AI, blockchain, IoT, edge computing and DevOps. Through hands-on learning, industry-oriented projects, internships and practical training, students develop strong technical, analytical and problem-solving skills. The programme prepares graduates for diverse career opportunities as Software Developers, Cloud Engineers, Cybersecurity Specialists, Data Engineers, AI Developers and IT Solutions Architects, enabling them to contribute effectively to technological innovation and digital transformation.",
           "careerPath": [
@@ -379,7 +379,7 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "feesForeign": "USD 1,700",
+        "feesForeign": "USD 2,200",
         "profile": {
           "overview": "The MBA programme at SRM offers a transformative, industry-focused learning experience that bridges management principles with emerging technologies and contemporary industry practices. Branded as Practical MBA, designed around an activity-oriented and industry-integrated approach, the programme combines academic excellence with experiential learning to develop competent, confident and future-ready business leaders. The curriculum encompasses key management domains, including Leadership, Finance, Marketing, Human Resource Management and Entrepreneurship while integrating emerging areas such as Artificial Intelligence (AI), Business Analytics, FinTech and Data-Driven Decision-Making. Through industry interactions, real-world case studies, live projects, collaborative activities, simulations and hands-on learning experiences, students gain practical insights to excel in managerial, entrepreneurial and leadership roles.",
           "careerPath": [],
@@ -404,7 +404,7 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "feesForeign": "USD 1,750",
+        "feesForeign": "USD 2,000",
         "profile": {
           "overview": "M.E. Thermal Engineering program focuses on advanced energy systems, thermal management and sustainable technologies. It covers computational fluid dynamics (CFD), heat transfer, advanced thermodynamics, IC engines, refrigeration, HVAC and renewable energy. The curriculum integrates emerging technologies such as AI-based thermal simulation, hydrogen energy, electric vehicle thermal management, waste heat recovery and smart energy systems. Through research and practical projects, students develop expertise for careers in energy industries, automotive, aerospace, research and higher education.",
           "careerPath": [
@@ -434,7 +434,7 @@
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
-        "feesForeign": "USD 1,750",
+        "feesForeign": "USD 2,000",
         "profile": {
           "overview": "M.E. VLSI Design program focuses on advanced semiconductor technologies and next-generation chip design. It covers RTL design, CMOS technology, ASIC design, FPGA prototyping, verification, physical design and low-power VLSI. The curriculum integrates emerging technologies such as AI-driven chip design, 3D ICs, chiplet architecture, advanced semiconductor packaging and RISC-V processors. Through hands-on projects using industry-standard EDA tools, students prepare for careers in semiconductor design, chip verification, embedded systems, research and advanced electronics.",
           "careerPath": [
@@ -1155,7 +1155,8 @@
     "UG/PG profile, duration and eligibility added Dec 2026: overview and career boxes reused from matching Ramapuram courses (B.Tech -> B.E wording), new content for AI & DS, M.E Thermal, M.E VLSI. Eligibility from the common TRP eligibility text.",
     "international (Dec 2026, client: menu like Ramapuram, no Domestic tab): all content from TRP only – tabs International (programmes.feesForeign), Hostel & Mess and Scholarships & Concessions (both copied from Tiruchirappalli, see the next note). eyebrow/heading/lead are the shared SRM international-band wording; campus from contact.address; rank line from the rankings badges (NAAC A+, NBA, Anna University autonomy) – TRP has no NIRF line; why points written by us from TRP fees, scholarships and the Malaysia internship.",
     "international.hostel + international.concessions (15 Dec 2026, client): same content as the Tiruchirappalli tabs, only the name changed (priceLabel \"International hostel package – SRM TRP\"). Replaces the earlier TRP banner-scholarship cards in this tab; the banner strip itself is unchanged.",
-    "Dec 2026: UG/PG overviews replaced with the client doc \"TRP - LP Course wise content (1).docx\" (verbatim; MBA keeps its two paragraphs)."
+    "Dec 2026: UG/PG overviews replaced with the client doc \"TRP - LP Course wise content (1).docx\" (verbatim; MBA keeps its two paragraphs).",
+    "Client update (SRM TRP - International Fee (1).xlsx, Dec 2026): international tab now shows the full sheet (fee before waiver, 40% waiver, NRI/OCI without / with hostel after waiver, Foreign National all-inclusive, Nepal & Bhutan INR/year with 4-year package for UG) and the ₹18,000 one-time registration fee; card feesForeign updated to the sheet's Foreign National all-inclusive column."
   ],
   "steps": {
     "heading": "Your admission, step by step",
@@ -1553,6 +1554,235 @@
       "hostel",
       "scholarships"
     ],
+    "feeTable": {
+      "columns": [
+        {
+          "label": "Fee before waiver",
+          "sub": "USD / year"
+        },
+        {
+          "label": "40% waiver",
+          "sub": "USD"
+        },
+        {
+          "label": "NRI / OCI without hostel",
+          "sub": "USD, after fee waiver"
+        },
+        {
+          "label": "NRI / OCI with hostel",
+          "sub": "USD, after fee waiver"
+        },
+        {
+          "label": "Foreign Nationals",
+          "sub": "USD, all-inclusive"
+        },
+        {
+          "label": "Nepal & Bhutan",
+          "sub": "INR / year"
+        }
+      ],
+      "rows": [
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E Civil Engineering",
+          "values": [
+            "2,750",
+            "1,100",
+            "1,650",
+            "2,750",
+            "1,650",
+            "₹1,75,000"
+          ],
+          "subs": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "₹7 lakh for 4 years"
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E Computer Science and Engineering",
+          "values": [
+            "3,850",
+            "1,540",
+            "2,300",
+            "3,400",
+            "2,200",
+            "₹2,25,000"
+          ],
+          "subs": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "₹9 lakh for 4 years"
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "values": [
+            "3,850",
+            "1,540",
+            "2,300",
+            "3,400",
+            "2,200",
+            "₹2,25,000"
+          ],
+          "subs": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "₹9 lakh for 4 years"
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E Electrical and Electronics Engineering",
+          "values": [
+            "2,750",
+            "1,100",
+            "1,650",
+            "2,750",
+            "1,950",
+            "₹2,00,000"
+          ],
+          "subs": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "₹8 lakh for 4 years"
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E Electronics and Communication Engineering",
+          "values": [
+            "3,850",
+            "1,540",
+            "2,300",
+            "3,400",
+            "1,950",
+            "₹2,00,000"
+          ],
+          "subs": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "₹8 lakh for 4 years"
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E Mechanical Engineering",
+          "values": [
+            "2,750",
+            "1,100",
+            "1,650",
+            "2,750",
+            "1,950",
+            "₹2,00,000"
+          ],
+          "subs": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "₹8 lakh for 4 years"
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.Tech Artificial Intelligence and Data Science",
+          "values": [
+            "3,850",
+            "1,540",
+            "2,300",
+            "3,400",
+            "2,200",
+            "₹2,25,000"
+          ],
+          "subs": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "₹9 lakh for 4 years"
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.Tech Information Technology",
+          "values": [
+            "3,850",
+            "1,540",
+            "2,300",
+            "3,400",
+            "2,200",
+            "₹2,25,000"
+          ],
+          "subs": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            "₹9 lakh for 4 years"
+          ]
+        },
+        {
+          "group": "POSTGRADUATE",
+          "title": "MBA – Master of Business Administration",
+          "values": [
+            "1,750",
+            "700",
+            "1,050",
+            "2,150",
+            "2,200",
+            "₹2,25,000"
+          ]
+        },
+        {
+          "group": "POSTGRADUATE",
+          "title": "M.E Thermal Engineering",
+          "values": [
+            "1,850",
+            "740",
+            "1,100",
+            "2,200",
+            "2,000",
+            "₹2,00,000"
+          ]
+        },
+        {
+          "group": "POSTGRADUATE",
+          "title": "M.E VLSI Design",
+          "values": [
+            "1,850",
+            "740",
+            "1,100",
+            "2,200",
+            "2,000",
+            "₹2,00,000"
+          ]
+        }
+      ],
+      "notes": [
+        "Registration fee (one time): ₹18,000 for NRI, Foreign National, Nepal and Bhutan students."
+      ]
+    },
     "eyebrow": "International Admissions 2027–28",
     "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
     "campus": "SRM TRP Engineering College – Irungalur, Tiruchirappalli, Tamil Nadu, India",
