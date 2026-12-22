@@ -583,6 +583,14 @@ export function LiveCourses({
                   <h3 className="font-display text-base font-semibold text-ink sm:text-lg">{notice.heading}</h3>
                   {notice.subheading && <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-brand">{notice.subheading}</p>}
                   <p className="mt-1.5 text-sm leading-relaxed text-ink/80">{notice.text}</p>
+                  {notice.link && (
+                    <p className="mt-2 text-sm leading-relaxed text-ink/80">
+                      {notice.link.intro}{" "}
+                      <a href={notice.link.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand underline underline-offset-2">
+                        {notice.link.label}
+                      </a>
+                    </p>
+                  )}
                 </div>
               </div>
             )}

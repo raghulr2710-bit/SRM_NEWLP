@@ -712,7 +712,12 @@
     "notice": {
       "heading": "Minor Degree Program",
       "subheading": "About the Program",
-      "text": "Students have the option to pursue a Minor Degree alongside their regular programme. Enrolment in the Minor Degree Program is optional and not mandatory."
+      "text": "Students have the option to pursue a Minor Degree alongside their regular programme. Enrolment in the Minor Degree Program is optional and not mandatory.",
+      "link": {
+        "intro": "For more details, please visit:",
+        "label": "www.srmrmp.edu.in",
+        "href": "https://www.srmrmp.edu.in"
+      }
     },
     "items": [
       {
@@ -3781,6 +3786,24 @@
         }
       },
       {
+        "name": "Priya Dharshini K",
+        "department": "IOT",
+        "ctc": "CTC: 55 LPA",
+        "company": "Microsoft",
+        "photo": {
+          "src": "/assets/ramapuram/placements/priya-dharshini-k.webp",
+          "alt": "Priya Dharshini K",
+          "width": 218,
+          "height": 216
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/recruiters/microsoft.png",
+          "alt": "Microsoft",
+          "width": 110,
+          "height": 55
+        }
+      },
+      {
         "name": "Prajol D",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE",
@@ -3800,6 +3823,96 @@
         }
       },
       {
+        "name": "V. Karl Arvindraj",
+        "department": "CSE",
+        "ctc": "CTC: 48 LPA",
+        "company": "Amazon",
+        "photo": {
+          "src": "/assets/ramapuram/placements/v-karl-arvindraj.webp",
+          "alt": "V. Karl Arvindraj",
+          "width": 198,
+          "height": 198
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/recruiters/amazon.png",
+          "alt": "Amazon",
+          "width": 129,
+          "height": 40
+        }
+      },
+      {
+        "name": "Vaishali A",
+        "department": "CSE",
+        "ctc": "CTC: 48 LPA",
+        "company": "Amazon",
+        "photo": {
+          "src": "/assets/ramapuram/placements/vaishali-a.webp",
+          "alt": "Vaishali A",
+          "width": 198,
+          "height": 198
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/recruiters/amazon.png",
+          "alt": "Amazon",
+          "width": 129,
+          "height": 40
+        }
+      },
+      {
+        "name": "MD Shamirul Huda",
+        "department": "CSE",
+        "ctc": "CTC: 48 LPA",
+        "company": "Amazon",
+        "photo": {
+          "src": "/assets/ramapuram/placements/md-shamirul-huda.webp",
+          "alt": "MD Shamirul Huda",
+          "width": 198,
+          "height": 198
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/recruiters/amazon.png",
+          "alt": "Amazon",
+          "width": 129,
+          "height": 40
+        }
+      },
+      {
+        "name": "M. S. Hariharran",
+        "department": "ECE",
+        "ctc": "CTC: 48 LPA",
+        "company": "Amazon",
+        "photo": {
+          "src": "/assets/ramapuram/placements/m-s-hariharran.webp",
+          "alt": "M. S. Hariharran",
+          "width": 218,
+          "height": 216
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/recruiters/amazon.png",
+          "alt": "Amazon",
+          "width": 129,
+          "height": 40
+        }
+      },
+      {
+        "name": "Nilay Pravin Sabnis",
+        "department": "CSE",
+        "ctc": "CTC: 35.58 LPA",
+        "company": "Visa",
+        "photo": {
+          "src": "/assets/ramapuram/placements/nilay-pravin-sabnis.webp",
+          "alt": "Nilay Pravin Sabnis",
+          "width": 198,
+          "height": 198
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-visa.webp",
+          "alt": "Visa",
+          "width": 140,
+          "height": 57
+        }
+      },
+      {
         "name": "Shreya Pandey",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE(CS)",
@@ -3816,25 +3929,6 @@
           "alt": "Juspay",
           "width": 137,
           "height": 83
-        }
-      },
-      {
-        "name": "S Abirami",
-        "batch": "2026 BATCH",
-        "department": "B.TECH - CSE",
-        "ctc": "CTC: 25 LPA",
-        "company": "Morgan Stanley",
-        "photo": {
-          "src": "/assets/ramapuram/placements/s-abirami.png",
-          "alt": "S Abirami",
-          "width": 135,
-          "height": 135
-        },
-        "companyLogo": {
-          "src": "/assets/ramapuram/recruiters/morgan-stanley.png",
-          "alt": "Morgan Stanley",
-          "width": 151,
-          "height": 30
         }
       },
       {
@@ -3876,6 +3970,43 @@
         }
       },
       {
+        "name": "S Abirami",
+        "batch": "2026 BATCH",
+        "department": "B.TECH - CSE",
+        "ctc": "CTC: 25 LPA",
+        "company": "Morgan Stanley",
+        "photo": {
+          "src": "/assets/ramapuram/placements/s-abirami.png",
+          "alt": "S Abirami",
+          "width": 135,
+          "height": 135
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/recruiters/morgan-stanley.png",
+          "alt": "Morgan Stanley",
+          "width": 151,
+          "height": 30
+        }
+      },
+      {
+        "name": "Kishan Bharghav V",
+        "department": "BDA",
+        "ctc": "CTC: 24 LPA",
+        "company": "Digital Refuge",
+        "photo": {
+          "src": "/assets/ramapuram/placements/kishan-bharghav-v.webp",
+          "alt": "Kishan Bharghav V",
+          "width": 218,
+          "height": 216
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-digital-refuge.webp",
+          "alt": "Digital Refuge",
+          "width": 88,
+          "height": 62
+        }
+      },
+      {
         "name": "R Mohan",
         "batch": "2026 BATCH",
         "department": "B.TECH - CSE(AIML)",
@@ -3892,6 +4023,42 @@
           "alt": "Packy",
           "width": 137,
           "height": 83
+        }
+      },
+      {
+        "name": "Nimal V Sundar",
+        "department": "CSE",
+        "ctc": "CTC: 22 LPA",
+        "company": "ValueLabs",
+        "photo": {
+          "src": "/assets/ramapuram/placements/nimal-v-sundar.webp",
+          "alt": "Nimal V Sundar",
+          "width": 198,
+          "height": 198
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-valuelabs.webp",
+          "alt": "ValueLabs",
+          "width": 182,
+          "height": 42
+        }
+      },
+      {
+        "name": "Shruthi D",
+        "department": "CSE",
+        "ctc": "CTC: 22 LPA",
+        "company": "ValueLabs",
+        "photo": {
+          "src": "/assets/ramapuram/placements/shruthi-d.webp",
+          "alt": "Shruthi D",
+          "width": 218,
+          "height": 216
+        },
+        "companyLogo": {
+          "src": "/assets/ramapuram/placements/company-valuelabs.webp",
+          "alt": "ValueLabs",
+          "width": 182,
+          "height": 42
         }
       },
       {
@@ -3949,139 +4116,6 @@
           "alt": "JPMorgan Chase",
           "width": 137,
           "height": 83
-        }
-      },
-      {
-        "name": "Ajay K M",
-        "batch": "2026 BATCH",
-        "department": "MCA",
-        "ctc": "CTC: 11.71 LPA",
-        "company": "Adobe",
-        "photo": {
-          "src": "/assets/ramapuram/placements/ajay-k-m.jpg",
-          "alt": "Ajay K M",
-          "width": 287,
-          "height": 423
-        },
-        "companyLogo": {
-          "src": "/assets/ramapuram/placements/company-adobe.png",
-          "alt": "Adobe",
-          "width": 109,
-          "height": 42
-        }
-      },
-      {
-        "name": "G V S Maneesh",
-        "batch": "2026 BATCH",
-        "department": "MCA",
-        "ctc": "CTC: 6.5 LPA",
-        "company": "Philips",
-        "photo": {
-          "src": "/assets/ramapuram/placements/g-v-s-maneesh.png",
-          "alt": "G V S Maneesh",
-          "width": 145,
-          "height": 143
-        },
-        "companyLogo": {
-          "src": "/assets/ramapuram/placements/company-philips.png",
-          "alt": "Philips",
-          "width": 100,
-          "height": 30
-        }
-      },
-      {
-        "name": "Komma Sumanvi",
-        "batch": "2027 BATCH",
-        "department": "MCA GenAI",
-        "ctc": "CTC: 7.6 LPA",
-        "company": "Deloitte",
-        "photo": {
-          "src": "/assets/ramapuram/placements/komma-sumanvi.png",
-          "alt": "Komma Sumanvi",
-          "width": 98,
-          "height": 84
-        },
-        "companyLogo": {
-          "src": "/assets/ramapuram/placements/company-deloitte.png",
-          "alt": "Deloitte",
-          "width": 104,
-          "height": 24
-        }
-      },
-      {
-        "name": "D Surendar",
-        "batch": "2026 BATCH",
-        "department": "M.Sc. Applied Data Science",
-        "ctc": "CTC: 5-7 LPA",
-        "company": "Launched",
-        "photo": {
-          "src": "/assets/ramapuram/placements/d-surendar.png",
-          "alt": "D Surendar",
-          "width": 91,
-          "height": 108
-        },
-        "companyLogo": {
-          "src": "/assets/ramapuram/placements/company-launched.png",
-          "alt": "Launched",
-          "width": 134,
-          "height": 40
-        }
-      },
-      {
-        "name": "S Rishpalakshmi",
-        "batch": "2026 BATCH",
-        "department": "BCA",
-        "ctc": "CTC: 4 LPA",
-        "company": "Corizo",
-        "photo": {
-          "src": "/assets/ramapuram/placements/s-rishpalakshmi.png",
-          "alt": "S Rishpalakshmi",
-          "width": 180,
-          "height": 179
-        },
-        "companyLogo": {
-          "src": "/assets/ramapuram/placements/company-corizo.png",
-          "alt": "Corizo",
-          "width": 231,
-          "height": 75
-        }
-      },
-      {
-        "name": "Yogeshwaran Paranthaman",
-        "batch": "2026 BATCH",
-        "department": "B.Com. A&F",
-        "ctc": "CTC: 4 LPA",
-        "company": "Savera National Trust",
-        "photo": {
-          "src": "/assets/ramapuram/placements/yogeshwaran-paranthaman.png",
-          "alt": "Yogeshwaran Paranthaman",
-          "width": 60,
-          "height": 72
-        },
-        "companyLogo": {
-          "src": "/assets/ramapuram/placements/company-savera.png",
-          "alt": "Savera National Trust",
-          "width": 108,
-          "height": 30
-        }
-      },
-      {
-        "name": "S Sanjay",
-        "batch": "2026 BATCH",
-        "department": "BCA Data Science",
-        "ctc": "CTC: 5-7 LPA",
-        "company": "Launched",
-        "photo": {
-          "src": "/assets/ramapuram/placements/s-sanjay.png",
-          "alt": "S Sanjay",
-          "width": 178,
-          "height": 209
-        },
-        "companyLogo": {
-          "src": "/assets/ramapuram/placements/company-launched-2.png",
-          "alt": "Launched",
-          "width": 301,
-          "height": 75
         }
       }
     ],
@@ -4650,7 +4684,9 @@
     "Client corrections (Flabs Correctiions 16.12.26 (1).docx, Dec 2026): B.Sc Hotel and Hospitality Administration eligibility (regular + lateral) and fee Rs 60,000; renames: B.Com Information System and Management, B.Sc CS with Specialization in Agentic Artificial Intelligence (doc says \"B.S\"; kept B.Sc), B.Sc Visual Communication with Specialization in Generative Artificial Intelligence, B.Sc Visual Communication with Specialization in Animation and Artificial Intelligence (was AI and Animation); Agentic eligibility replaced; M.Sc Biotechnology and Applied Data Science eligibility lists extended. Item 8 (fsh.srmrmp.edu.in apply link) is on the college website, not this page.",
     "Client update (Ranking Ribbon 2026.pdf, Dec 2026): rankings now follow the ribbon – QS 2027 (one among 52), THE WUR 2027 (one among 143), Shanghai 2026 (ranked 13–15 in India); added QS 4 Star Overall, THE Interdisciplinary Science Forum 2027 (one among 4) and UI GreenMetric 2026 (one among 3). New logos cropped from the ribbon PDF.",
     "Client update (Dec 2026): Minor Degree Program note (client text verbatim) added as programmes.notice – info box under the course list on every faculty tab.",
-    "Client feedback (Dec 2026): fee panel tabs read Domestic / International / Hostel & Mess (no 'Fee Structure'), via international.shortTabLabels; the header Fee Structure menu keeps the full names."
+    "Client feedback (Dec 2026): fee panel tabs read Domestic / International / Hostel & Mess (no 'Fee Structure'), via international.shortTabLabels; the header Fee Structure menu keeps the full names.",
+    "Client update (22 Dec 2026): Minor Degree Program box now ends with \"For more details, please visit: www.srmrmp.edu.in\" (programmes.notice.link).",
+    "Client update (22 Dec 2026): placement cards below 20 LPA removed (Ajay K M, G V S Maneesh, Komma Sumanvi, D Surendar, S Rishpalakshmi, Yogeshwaran Paranthaman, S Sanjay); 9 students added from the client images (photos and Visa / ValueLabs / Digital Refuge logos cropped from them; batch not given, so not shown). Sorted by CTC."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",

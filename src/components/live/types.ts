@@ -169,6 +169,8 @@ export interface ProgrammeNotice {
   heading: string;
   subheading?: string;
   text: string;
+  /** closing line with a link, e.g. "For more details, please visit: www.srmrmp.edu.in" */
+  link?: { intro: string; label: string; href: string };
 }
 
 /** Multi-column international fee table (TRP client sheet): one row per programme, values in column order. */
