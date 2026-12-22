@@ -43,6 +43,8 @@ export interface LiveCourse {
   levelLabel?: string;
   /** fee for foreign nationals (e.g. "USD 3,000", all-inclusive) */
   feesForeign?: string;
+  /** replaces the line under the domestic fee label for this course only (e.g. "for Domestic") */
+  feesFor?: string;
   /** marked "New Course" in the client's course & fee list */
   isNew?: boolean;
   /** overrides the degree chip derived from the title (e.g. "B.Tech – Lateral Entry") */
@@ -455,11 +457,11 @@ export function LiveCourses({
                               {isOpen && (
                                 <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
                                   {(c.duration || c.fees || c.feesForeign) && (
-                                    <dl className={`mt-3 grid gap-2.5 ${feeLabels && !c.fees !== !c.feesForeign && !plainFeeLabel(c.faculty) ? "sm:grid-cols-2 lg:grid-cols-[auto_auto_minmax(0,1fr)]" /* long label, one fee tile (TRP): it takes the room the short tiles do not need */ : [c.duration, c.fees, c.feesForeign].filter(Boolean).length >= 3 ? "sm:grid-cols-2 lg:grid-cols-4" : [c.duration, c.fees, c.feesForeign].filter(Boolean).length === 1 ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
+                                    <dl className={`mt-3 grid gap-2.5 ${feeLabels && !c.fees !== !c.feesForeign && !plainFeeLabel(c.faculty) && !c.feesFor ? "sm:grid-cols-2 lg:grid-cols-[auto_auto_minmax(0,1fr)]" /* long label, one fee tile (TRP): it takes the room the short tiles do not need */ : [c.duration, c.fees, c.feesForeign].filter(Boolean).length >= 3 ? "sm:grid-cols-2 lg:grid-cols-4" : [c.duration, c.fees, c.feesForeign].filter(Boolean).length === 1 ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
                                       {[
                                         { t: "Degree Level", v: c.levelLabel ?? LEVEL_LABEL[LEVEL_OF(c)] ?? LEVEL_OF(c), Icon: GraduationCap },
                                         { t: "Duration", v: c.duration, Icon: Clock },
-                                        { t: feeLabels?.domestic ? (plainFeeLabel(c.faculty) ? splitFeeLabel(feeLabels.domestic)[0] : feeLabels.domestic) : "Fees", v: c.fees, Icon: IndianRupee },
+                                        { t: feeLabels?.domestic ? (plainFeeLabel(c.faculty) ? splitFeeLabel(feeLabels.domestic)[0] : c.feesFor ? `${splitFeeLabel(feeLabels.domestic)[0]} ${c.feesFor}` : feeLabels.domestic) : "Fees", v: c.fees, Icon: IndianRupee },
                                         { t: feeLabels?.foreign ?? "Foreign Nationals", v: c.feesForeign, note: common || feeLabels?.foreign ? undefined : "All-inclusive", Icon: Globe2 },
                                       ]
                                         .filter((m) => m.v)
