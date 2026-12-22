@@ -4649,7 +4649,8 @@
     "hero.scholarships (Dec 2026): from client brochure SRM IST 6 pages – 40% Founders Merit, 65% Economic, 2000+ students.",
     "Client corrections (Flabs Correctiions 16.12.26 (1).docx, Dec 2026): B.Sc Hotel and Hospitality Administration eligibility (regular + lateral) and fee Rs 60,000; renames: B.Com Information System and Management, B.Sc CS with Specialization in Agentic Artificial Intelligence (doc says \"B.S\"; kept B.Sc), B.Sc Visual Communication with Specialization in Generative Artificial Intelligence, B.Sc Visual Communication with Specialization in Animation and Artificial Intelligence (was AI and Animation); Agentic eligibility replaced; M.Sc Biotechnology and Applied Data Science eligibility lists extended. Item 8 (fsh.srmrmp.edu.in apply link) is on the college website, not this page.",
     "Client update (Ranking Ribbon 2026.pdf, Dec 2026): rankings now follow the ribbon – QS 2027 (one among 52), THE WUR 2027 (one among 143), Shanghai 2026 (ranked 13–15 in India); added QS 4 Star Overall, THE Interdisciplinary Science Forum 2027 (one among 4) and UI GreenMetric 2026 (one among 3). New logos cropped from the ribbon PDF.",
-    "Client update (Dec 2026): Minor Degree Program note (client text verbatim) added as programmes.notice – info box under the course list on every faculty tab."
+    "Client update (Dec 2026): Minor Degree Program note (client text verbatim) added as programmes.notice – info box under the course list on every faculty tab.",
+    "Client feedback (Dec 2026): fee panel tabs read Domestic / International / Hostel & Mess (no 'Fee Structure'), via international.shortTabLabels; the header Fee Structure menu keeps the full names."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
@@ -4678,6 +4679,7 @@
   },
   "international": {
     "eyebrow": "International Admissions 2027–28",
+    "shortTabLabels": true,
     "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
     "campus": "SRM Institute of Science and Technology – Ramapuram Campus, Chennai, India",
     "rank": "Ranked 11th among universities in India – NIRF 2025 (SRMIST).",

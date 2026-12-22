@@ -181,6 +181,8 @@ export interface IntlFeeTable {
 export interface LiveInternational {
   /** Fee tabs to show (and list in the menu dropdown), in this order. Default: all four. */
   tabs?: ("domestic" | "international" | "hostel" | "scholarships")[];
+  /** Fee panel tabs without the trailing "Fee Structure" (Domestic / International / Hostel & Mess); the header menu keeps the full names */
+  shortTabLabels?: boolean;
   /** International tab: full fee table instead of the single USD column */
   feeTable?: IntlFeeTable;
   /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */

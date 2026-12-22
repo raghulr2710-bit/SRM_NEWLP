@@ -251,7 +251,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
                   onClick={() => setTab(t.id)}
                   className={`min-h-11 shrink-0 rounded-xl px-4 text-sm font-semibold transition-colors sm:px-5 ${on ? "bg-[var(--hl)] text-brand-ink shadow-[0_10px_24px_-14px_rgba(8,15,40,0.6)]" : "bg-white text-ink ring-1 ring-line hover:ring-brand/40"}`}
                 >
-                  {t.label}
+                  {data.shortTabLabels ? t.label.replace(/ Fee Structure$/, "") : t.label}
                 </button>
               );
             })}
