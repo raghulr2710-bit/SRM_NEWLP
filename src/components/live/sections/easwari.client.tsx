@@ -450,7 +450,8 @@ type WhyItem = { title: string; image: LiveImg | null; videoUrl?: string };
 function WhyVideo({ url, title, onPlay }: { url: string; title: string; onPlay: () => void }) {
   const id = youTubeId(url);
   const [playing, setPlaying] = useState(false);
-  const [thumb, setThumb] = useState(id ? `https://i.ytimg.com/vi/${id}/maxresdefault.jpg` : "");
+  // not maxresdefault: this video has none (404), and Meritto refuses to save a Body with a broken image path
+  const [thumb, setThumb] = useState(id ? `https://i.ytimg.com/vi/${id}/sddefault.jpg` : "");
   const toHq = () => setThumb((t) => (t.includes("hqdefault") ? t : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`));
   if (!id) return null;
   if (playing)
@@ -479,7 +480,7 @@ function WhyVideo({ url, title, onPlay }: { url: string; title: string; onPlay: 
         loading="lazy"
         onLoad={(e) => e.currentTarget.naturalWidth < 200 && toHq()}
         onError={toHq}
-        className="absolute inset-0 h-full w-full scale-[1.02] object-cover transition-transform duration-700 group-hover:scale-[1.06]"
+        className="absolute inset-0 h-full w-full scale-[1.36] object-cover transition-transform duration-700 group-hover:scale-[1.4]"
       />
       <span className="absolute inset-0 z-10 flex items-center justify-center">
         <span aria-hidden="true" className="absolute h-24 w-24 rounded-full border border-white/60 transition-transform duration-500 group-hover:scale-110" />
