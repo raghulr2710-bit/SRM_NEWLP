@@ -27,6 +27,8 @@ function imageRuntime(names, referencePath) {
     JSON.stringify(map) +
     ";const merittoReferencePath=" +
     JSON.stringify(referencePath) +
+    ";const merittoBuildVersion=" +
+    JSON.stringify(Math.floor(Date.now() / 1000).toString()) +
     String.raw`;
 const merittoPublishedImages=Array.from(document.querySelectorAll('#lp-root img'));
 const merittoPathForImage=image=>{
@@ -42,6 +44,9 @@ const merittoPathForImage=image=>{
 const merittoReferenceImage=merittoPublishedImages.find(image=>merittoPathForImage(image));
 if(!merittoReferenceImage)throw new Error('Meritto page images are missing. Paste body.html before loading main-meritto.js.');
 const merittoScriptURL=document.currentScript&&document.currentScript.src;
+// Meritto's CDN answers a missing image with a blank GIF and caches it for 90 days, so an image requested before
+// its upload stays blank at that URL. Version every image like the script (new number on each Meritto publish).
+const merittoVersion=(merittoScriptURL&&new URL(merittoScriptURL).search)||'?'+merittoBuildVersion;
 let merittoImageBase;
 if(merittoScriptURL&&/\/js\/[^/]+\.js$/.test(new URL(merittoScriptURL).pathname)){
   merittoImageBase=new URL('../images/',merittoScriptURL);
@@ -66,7 +71,7 @@ const merittoResolveAsset=source=>{
   const expected=new URL(merittoAssetNames[key],merittoImageBase);
   if(/^(?:https?:)?\/\//.test(source)&&parsed.origin!==new URL(document.baseURI).origin&&parsed.origin!==expected.origin&&parsed.pathname!==expected.pathname)return source;
   const resolved=new URL(merittoAssetNames[key],merittoImageBase);
-  resolved.search=parsed.search;resolved.hash=parsed.hash;
+  resolved.search=merittoVersion;resolved.hash=parsed.hash;
   return resolved.href;
 };
 merittoPublishedImages.forEach(image=>{
