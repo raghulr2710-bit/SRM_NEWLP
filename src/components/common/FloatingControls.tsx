@@ -2,9 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { ArrowUp } from "lucide-react";
+import { ArrowUp, ArrowUpRight } from "lucide-react";
 import type { InstitutionKey } from "@/types/institution";
-import { ApplyButton, WhatsAppButton, WhatsAppIcon } from "./Cta";
+import { ApplyButton, EnquireButton, WhatsAppButton, WhatsAppIcon } from "./Cta";
 
 /**
  * Sticky mobile admission bar (Apply / WhatsApp) + back-to-top control.
@@ -13,12 +13,15 @@ import { ApplyButton, WhatsAppButton, WhatsAppIcon } from "./Cta";
  */
 export function FloatingControls({
   applyUrl,
+  applyToForm,
   whatsapp,
   institutionName,
   topClassName,
 }: {
   institution: InstitutionKey;
   applyUrl: string;
+  /** Apply Now scrolls to the form on this page. Live landing pages need this: applyUrl is the page itself once it is in Meritto, so the link only reloaded it. */
+  applyToForm?: boolean;
   whatsapp: string | null;
   institutionName: string;
   /** Optional style override for the back-to-top button. */
@@ -61,11 +64,21 @@ export function FloatingControls({
             className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface/95 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur md:hidden"
           >
             <div className="grid grid-cols-[1fr_auto] gap-3">
-              <ApplyButton
-                href={applyUrl}
-                location="mobile_sticky"
-                className="inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-[var(--radius-card)] bg-accent px-4 font-semibold text-on-accent"
-              />
+              {applyToForm ? (
+                <EnquireButton
+                  location="mobile_sticky"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-[var(--radius-card)] bg-accent px-4 font-semibold text-on-accent"
+                >
+                  Apply Now
+                  <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                </EnquireButton>
+              ) : (
+                <ApplyButton
+                  href={applyUrl}
+                  location="mobile_sticky"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-[var(--radius-card)] bg-accent px-4 font-semibold text-on-accent"
+                />
+              )}
               <WhatsAppButton
                 number={whatsapp}
                 message={`Hi, I'd like to know about admissions 2027–28 at ${institutionName}.`}

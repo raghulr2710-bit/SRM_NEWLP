@@ -434,7 +434,7 @@ function TrpContact({ live }: SectionProps) {
               <h3 className="mt-2 font-display text-2xl font-semibold leading-tight sm:text-[1.75rem]">{live.hero.formHeading}</h3>
             </div>
             <a
-              href="#top"
+              href="#enquire"
               className={`relative inline-flex min-h-12 items-center justify-center gap-2 self-start rounded-[var(--radius-card)] bg-[var(--hl)] px-6 text-[0.95rem] font-semibold text-brand-ink transition-[background-color,transform] duration-200 hover:bg-[var(--hl-deep)] active:translate-y-px focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/70`}
             >
               Register Now
@@ -460,7 +460,7 @@ function TrpCta({ live }: SectionProps) {
       <Reveal className="relative flex flex-col items-start gap-6 py-12 lg:py-16">
         <h2 className="type-h2 max-w-2xl text-balance font-display lg:max-w-[52%]">{live.ctaHeading}</h2>
         <a
-          href="#top"
+          href="#enquire"
           className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-[var(--radius-card)] bg-[var(--hl)] px-7 text-[0.95rem] font-semibold text-brand-ink shadow-[0_14px_30px_-16px_color-mix(in_srgb,var(--hl)_90%,transparent)] transition-[background-color,transform] duration-200 hover:bg-[var(--hl-deep)] active:translate-y-px focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/70"
         >
           Register Now

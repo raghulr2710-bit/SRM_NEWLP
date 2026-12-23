@@ -232,7 +232,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                   </PhoneLink>
                 </>
               )}
-              <a href="#top" className={`${btn.accent} !min-h-11 shrink-0 whitespace-nowrap text-sm sm:!px-5 ${site.headerBadge ? "!px-3" : "!px-4"}`}>
+              <a href="#enquire" className={`${btn.accent} !min-h-11 shrink-0 whitespace-nowrap text-sm sm:!px-5 ${site.headerBadge ? "!px-3" : "!px-4"}`}>
                 Register Now
               </a>
             </div>
@@ -363,7 +363,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                 )}
                 {!intlMenu && (
                 <a
-                  href="#top"
+                  href="#enquire"
                   className={`inline-flex min-h-10 items-center whitespace-nowrap rounded-[var(--btn-radius,var(--radius-card))] px-4 text-sm font-semibold transition-colors ${site.tabsTone === "hl" ? "bg-brand text-white hover:bg-brand-ink" : "bg-[var(--hl)] text-brand-ink hover:bg-[var(--hl-deep)]"}`}
                 >
                   Register Now
@@ -418,6 +418,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
         <FloatingControls
           institution={inst.key}
           applyUrl={inst.applyUrl}
+          applyToForm
           whatsapp={inst.contact.whatsapp}
           institutionName={inst.name}
           topClassName="fixed bottom-[5.5rem] right-[1.5625rem] z-40 hidden h-11 w-11 items-center justify-center rounded-full bg-brand text-[var(--hl)] shadow-[0_10px_24px_-10px_color-mix(in_srgb,var(--brand)_80%,transparent)] ring-4 ring-white/70 transition-colors hover:bg-brand-ink md:flex"

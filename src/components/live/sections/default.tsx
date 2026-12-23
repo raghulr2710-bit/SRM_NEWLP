@@ -351,7 +351,7 @@ export function AdmissionSection({ live }: SectionProps) {
                 );
               })}
             </ul>
-            <a href="#top" className={`${btn.accent} whitespace-nowrap`}>
+            <a href="#enquire" className={`${btn.accent} whitespace-nowrap`}>
               Register Now
             </a>
           </div>

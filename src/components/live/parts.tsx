@@ -109,7 +109,7 @@ export function CtaBand({ text, student }: { text: string; student?: { src: stri
         <Reveal className="relative flex flex-col items-start gap-6 py-12 sm:flex-row sm:items-center sm:justify-between lg:py-14">
           <h2 className={`type-h2 font-display ${student ? "lg:max-w-[52%]" : ""}`}>{text}</h2>
           <a
-            href="#top"
+            href="#enquire"
             className="group relative inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-[var(--btn-radius,var(--radius-card))] bg-brand px-6 text-[0.95rem] font-semibold text-white shadow-[0_12px_28px_-14px_color-mix(in_srgb,var(--brand)_90%,transparent)] transition-[background-color,transform] duration-200 hover:bg-brand-ink active:translate-y-px"
           >
             Register Now

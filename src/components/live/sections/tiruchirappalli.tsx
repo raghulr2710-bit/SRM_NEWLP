@@ -395,7 +395,7 @@ function AdmissionSection({ live }: SectionProps) {
                 })}
               </ul>
               <div className="border-t border-line bg-surface-alt px-5 py-4 sm:px-6">
-                <a href="#top" className={`${btn.brand} w-full`}>
+                <a href="#enquire" className={`${btn.brand} w-full`}>
                   Register Now
                 </a>
               </div>
@@ -529,7 +529,7 @@ function CtaSection({ live }: SectionProps) {
           )}
         </h2>
         <a
-          href="#top"
+          href="#enquire"
           className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-[var(--btn-radius,var(--radius-card))] bg-[var(--hl)] px-6 text-[0.95rem] font-semibold text-brand-ink transition-[background-color,transform] duration-200 hover:bg-[var(--hl-deep)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/60 active:translate-y-px"
         >
           Register Now

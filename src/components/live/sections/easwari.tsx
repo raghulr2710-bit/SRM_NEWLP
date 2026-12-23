@@ -412,7 +412,7 @@ function EasAdmission({ live }: SectionProps) {
           </TimelineRail>
         ) : null}
         <div className="mt-8 flex justify-center">
-          <a href="#top" className={`${btn.accent} whitespace-nowrap`}>
+          <a href="#enquire" className={`${btn.accent} whitespace-nowrap`}>
             Register Now
           </a>
         </div>
@@ -531,7 +531,7 @@ function EasCta({ live }: SectionProps) {
         <Reveal className="relative flex flex-col items-start gap-6 py-12 sm:flex-row sm:items-center sm:justify-between lg:py-14">
           <h2 className="type-h2 max-w-3xl font-display text-balance lg:max-w-[52%]">{live.ctaHeading}</h2>
           <a
-            href="#top"
+            href="#enquire"
             className="relative inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-[var(--radius-card)] bg-brand px-6 text-[0.95rem] font-semibold text-white shadow-[0_12px_28px_-14px_color-mix(in_srgb,var(--brand)_90%,transparent)] transition-[background-color,transform] duration-200 hover:bg-brand-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand active:translate-y-px"
           >
             Register Now
