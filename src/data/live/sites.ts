@@ -54,6 +54,11 @@ export const ramapuramSite: LiveSiteConfig = {
 export const tiruchirappalliSite: LiveSiteConfig = {
   intlMenu: true, // client: Home / Programmes / Fee Structure / Eligibility / Apply Now (same as Ramapuram)
   inst: tiruchirappalli,
+  // client: same fee labels as Ramapuram (Dec 2026); written out because the Meritto export reads each site on its own
+  feeLabels: {
+    domestic: "Annual Tuition Fee for Domestic / NRI / PIO / OCI (INR)",
+    foreign: "Annual Fee for Foreign Nationals (USD, All-Inclusive)",
+  },
   data: tiruchirappalliData as unknown as LiveData,
   palette: {
     brand: "#0c477f",

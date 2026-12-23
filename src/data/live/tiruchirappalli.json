@@ -5180,7 +5180,8 @@
     "hero.scholarships (Dec 2026): same as Ramapuram, from client brochure SRM IST 6 pages.",
     "Dec 2026: FLABS UG + BBA + Hotel Management diploma overview, career path (PDF 'placement opportunities' job roles) and higher studies from client PDF FLABS SRMIST_24_COURSES_MASTER_GUIDE; sector list (careers) kept. Lateral-entry profiles reuse the matching main B.Tech course profile, duration 3 years; no lateral fees published.",
     "Dec 2026: course overviews filled — reused from matching Ramapuram courses where the programme is the same, written new for the rest (allied health, VLSI, food tech, etc.). Lateral entry reuses the main course overview.",
-    "Dec 2026: duration added from section headings / course titles (CET UG 4 yrs, PG 2 yrs, FLABS UG 3 yrs, BBA 3, MBA 2, allied health from title)."
+    "Dec 2026: duration added from section headings / course titles (CET UG 4 yrs, PG 2 yrs, FLABS UG 3 yrs, BBA 3, MBA 2, allied health from title).",
+    "Client request (Dec 2026): fee tab names, fee menu and fee labels follow Ramapuram (\"Domestic / NRI / PIO / OCI\", \"Foreign Nationals\"). Labels only; no fee amount changed."
   ],
   "steps": {
     "items": [
@@ -5193,6 +5194,11 @@
   },
   "international": {
     "eyebrow": "International Admissions 2027–28",
+    "shortTabLabels": true,
+    "tabLabels": {
+      "domestic": "Domestic / NRI / PIO / OCI Fee Structure",
+      "international": "Foreign Nationals Fee Structure"
+    },
     "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
     "campus": "SRM Institute of Science and Technology – Tiruchirappalli Campus, Tamil Nadu, India",
     "rank": "Ranked 11th among universities in India – NIRF 2025 (SRMIST).",
