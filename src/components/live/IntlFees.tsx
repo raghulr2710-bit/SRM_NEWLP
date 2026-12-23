@@ -80,7 +80,7 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
 function FeeNotes({ notes }: { notes: string[] }) {
   if (!notes.length) return null;
   return (
-    <ul className="mt-4 grid gap-4 rounded-xl border border-[var(--hl-deep)] bg-[color-mix(in_srgb,var(--hl)_22%,white)] p-4 sm:p-5 lg:grid-cols-2 lg:gap-6">
+    <ul className={`mt-4 grid gap-4 rounded-xl border border-[var(--hl-deep)] bg-[color-mix(in_srgb,var(--hl)_22%,white)] p-4 sm:p-5 lg:gap-6 ${notes.length > 1 ? "lg:grid-cols-2" : ""}`}>
       {notes.map((n) => {
         const [, label, text] = n.match(/^([^:]+):\s*(.+)$/) ?? [null, null, n];
         const Icon = /^payment/i.test(n) ? Wallet : ReceiptText;
@@ -189,6 +189,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
   }, []);
 
   const c = data.concessions;
+  const registrationNote = (data.feeTable?.notes ?? []).filter((n) => /^registration fee/i.test(n));
   return (
     <section id="fees" className={`scroll-mt-10 bg-surface-alt ${tabs.length ? "pb-12 lg:pb-16" : ""} ${data.heading ? "" : "pt-2"}`}>
         {/* ---------- international admissions intro: content + student photo, reasons row ---------- */}
@@ -229,6 +230,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
                   </li>
                 ))}
               </ul>
+              <FeeNotes notes={registrationNote} />
             </div>
           </div>
           {/* why choose: one row of reasons */}
