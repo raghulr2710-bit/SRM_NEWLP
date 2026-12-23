@@ -76,6 +76,30 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
   );
 }
 
+/** Key fee facts under the matrix ("Label: text" lines), highlighted so they are not missed below the wide table. */
+function FeeNotes({ notes }: { notes: string[] }) {
+  if (!notes.length) return null;
+  return (
+    <ul className="mt-4 grid gap-4 rounded-xl border border-[var(--hl-deep)] bg-[color-mix(in_srgb,var(--hl)_22%,white)] p-4 sm:p-5 lg:grid-cols-2 lg:gap-6">
+      {notes.map((n) => {
+        const [, label, text] = n.match(/^([^:]+):\s*(.+)$/) ?? [null, null, n];
+        const Icon = /^payment/i.test(n) ? Wallet : ReceiptText;
+        return (
+          <li key={n} className="flex items-start gap-3">
+            <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand text-[var(--hl)]">
+              <Icon className="h-5 w-5" />
+            </span>
+            <p className="min-w-0 text-[0.95rem] leading-relaxed text-ink">
+              {label && <span className="block font-bold text-brand">{label}:</span>}
+              <span className="font-semibold">{text}</span>
+            </p>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
 /** International tab with several fee columns: faculty chips, horizontal scroll on phones with the programme column pinned. */
 function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
   const groups = useMemo(() => [...new Set(table.rows.map((r) => r.group))], [table]);
@@ -136,8 +160,7 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
           </tbody>
         </table>
       </div>
-      {table.notes?.map((n) => <p key={n} className="mt-3 text-sm text-muted">{n}</p>)}
-      {note && <p className="mt-3 text-sm text-muted">{note}</p>}
+      <FeeNotes notes={[...(table.notes ?? []), ...(note ? [note] : [])]} />
     </div>
   );
 }
