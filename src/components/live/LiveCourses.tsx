@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
-import { animate, AnimatePresence, LayoutGroup, motion } from "motion/react";
+import { useEffect, useMemo, useState } from "react";
+import { AnimatePresence, LayoutGroup, motion } from "motion/react";
 import {
   ArrowUpRight,
   BookOpen,
@@ -23,8 +23,9 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { useEnquiry } from "@/components/common/EnquiryContext";
+import { useCenterTab } from "./useCenterTab";
 import type { PgHighlightData, ProgrammeNotice } from "./types";
-import { PgHighlightCard } from "./PgHighlight";
+import { PG_OPEN_EVENT, PG_ROW_ID, PgHighlightCard } from "./PgHighlight";
 
 export interface LiveCourse {
   faculty: string;
@@ -204,22 +205,39 @@ export function LiveCourses({
   }
 
   /** horizontal faculty strip (mobile/tablet): bring the chosen tab to the centre */
-  const strip = useRef<HTMLUListElement>(null);
-  // runs after the tab change has rendered (a scroll started inside the click handler is cancelled by the re-render)
+  const strip = useCenterTab<HTMLUListElement>(tab);
+
+  // banner link: show the faculty that holds the row, then open it and scroll to it
+  const pgFaculty = pgHighlight && items.find((i) => i.section === pgHighlight.section)?.faculty;
   useEffect(() => {
-    const ul = strip.current;
-    const el = ul?.querySelector<HTMLElement>("[aria-selected=\"true\"]")?.parentElement;
-    if (!ul || !el || ul.scrollWidth <= ul.clientWidth) return; // desktop: vertical list, nothing to scroll
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const target = Math.max(0, Math.min(el.offsetLeft - (ul.clientWidth - el.offsetWidth) / 2, ul.scrollWidth - ul.clientWidth));
-    // animate scrollLeft directly: a native smooth scroll gets cancelled by the pill layout animation
-    if (reduce) {
-      ul.scrollLeft = target;
-      return;
-    }
-    const controls = animate(ul.scrollLeft, target, { duration: 0.45, ease: [0.22, 1, 0.36, 1], onUpdate: (v) => (ul.scrollLeft = v) });
-    return () => controls.stop();
-  }, [tab]);
+    if (!pgFaculty) return;
+    let timer = 0;
+    const show = () => {
+      setTab(pgFaculty);
+      setQ("");
+      setLevel("All");
+      setOpen(null);
+      window.clearTimeout(timer);
+      let tries = 0;
+      // the old tab fades out first, so wait until the row is on the page
+      const find = () => {
+        const row = document.getElementById(PG_ROW_ID) as HTMLDetailsElement | null;
+        if (!row) {
+          if (tries++ < 20) timer = window.setTimeout(find, 100);
+          return;
+        }
+        row.open = true;
+        row.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+        row.querySelector("summary")?.focus({ preventScroll: true });
+      };
+      timer = window.setTimeout(find, 50);
+    };
+    window.addEventListener(PG_OPEN_EVENT, show);
+    return () => {
+      window.removeEventListener(PG_OPEN_EVENT, show);
+      window.clearTimeout(timer);
+    };
+  }, [pgFaculty]);
 
   const choose = (f: string) => {
     setTab(f);

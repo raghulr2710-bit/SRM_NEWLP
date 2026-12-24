@@ -1,6 +1,7 @@
 "use client";
 
 import { Download, X } from "lucide-react";
+import { KeepYears } from "./parts";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
 /**
@@ -54,7 +55,7 @@ function PdfDialog({ driveId, title, onClose }: { driveId: string; title: string
     >
       <div className="flex h-full flex-col">
         <div className="flex items-center gap-2 bg-brand px-3 py-2.5 text-white sm:px-5">
-          <p className="min-w-0 flex-1 font-display text-sm font-semibold leading-snug sm:text-lg">{title}</p>
+          <p className="min-w-0 flex-1 font-display text-sm font-semibold leading-snug sm:text-lg"><KeepYears text={title} /></p>
           <a
             href={`https://drive.google.com/uc?export=download&id=${driveId}`}
             target="_blank"

@@ -13,7 +13,8 @@ import { BadgeCheck, BedDouble, ScrollText, Dumbbell, Globe2, GraduationCap, Hea
 import type { IntlFeeTable, LiveInternational, PgHighlightData } from "./types";
 import { PgEligibilityCard } from "./PgHighlight";
 import { facultyLabel, plainFeeLabel, splitFeeLabel, splitTitle, type FeeLabels, type LiveCourse, type UgEligibility } from "./LiveCourses";
-import { Heading } from "./parts";
+import { Heading, KeepYears } from "./parts";
+import { useCenterTab } from "./useCenterTab";
 import { FEE_TABS, FEES_TAB_EVENT, type FeeTab } from "./feeTabs";
 
 
@@ -25,10 +26,11 @@ function FeeTable({ items, pick, valueHead, note }: { items: LiveCourse[]; pick:
   const rows = items.filter((c) => pick(c));
   const groups = useMemo(() => [...new Set(rows.map((c) => c.faculty))], [rows]);
   const [group, setGroup] = useState(groups[0]);
+  const strip = useCenterTab<HTMLDivElement>(group);
   const shown = rows.filter((c) => c.faculty === (groups.includes(group) ? group : groups[0]));
   return (
     <div>
-      <div role="group" aria-label="Faculty" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
+      <div ref={strip} role="group" aria-label="Faculty" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
         {groups.map((g) => {
           const on = g === group;
           return (
@@ -105,11 +107,12 @@ function FeeNotes({ notes }: { notes: string[] }) {
 function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
   const groups = useMemo(() => [...new Set(table.rows.map((r) => r.group))], [table]);
   const [group, setGroup] = useState(groups[0]);
+  const strip = useCenterTab<HTMLDivElement>(group);
   const shown = table.rows.filter((r) => r.group === group);
   return (
     <div>
       {groups.length > 1 && (
-        <div role="group" aria-label="Faculty" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
+        <div ref={strip} role="group" aria-label="Faculty" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
           {groups.map((g) => {
             const on = g === group;
             return (
@@ -169,6 +172,7 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
 export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; items: LiveCourse[]; feeLabels?: FeeLabels }) {
   const tabs = FEE_TABS.filter((t) => !data.tabs || data.tabs.includes(t.id)).map((t) => ({ id: t.id, label: data.tabLabels?.[t.id] ?? t.label }));
   const [tab, setTab] = useState<FeeTab>(tabs[0]?.id ?? "domestic");
+  const strip = useCenterTab<HTMLDivElement>(tab);
 
   useEffect(() => {
     const fromHash = () => {
@@ -208,7 +212,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
             <div className="relative px-5 py-8 sm:p-8 lg:py-14 lg:pr-12 lg:pl-[max(2rem,calc((100vw-1440px)/2+2.5rem))]">
               <span aria-hidden="true" className="absolute -left-24 -top-24 -z-10 h-72 w-72 rounded-full bg-white/5" />
               <p className="inline-flex items-center gap-2 rounded-full bg-[var(--hl)] px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-ink">
-                <Globe2 aria-hidden="true" className="h-3.5 w-3.5" /> {data.eyebrow}
+                <Globe2 aria-hidden="true" className="h-3.5 w-3.5" /> <KeepYears text={data.eyebrow ?? ""} />
               </p>
               <h2 className="mt-5 font-display text-[1.75rem] leading-[1.15] text-white sm:text-4xl lg:text-[2.6rem]">
                 {data.heading.split(/(?<=\.)\s+/).map((part, i) => (
@@ -261,9 +265,9 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
         {/* ---------- fee structure tabs (none when data.tabs is empty) ---------- */}
         <div id="fee-tabs" className="mt-10 scroll-mt-24 lg:mt-12">
           <Heading eyebrow="Fee Structure" Icon={IndianRupee}>
-            Fee Structure 2027–28
+            <KeepYears text={`Fee Structure ${data.feeYear ?? "2027–28"}`} />
           </Heading>
-          <div role="tablist" aria-label="Fee structure" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:justify-center">
+          <div ref={strip} role="tablist" aria-label="Fee structure" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:justify-center">
             {tabs.map((t) => {
               const on = t.id === tab;
               return (

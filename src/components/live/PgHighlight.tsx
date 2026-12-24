@@ -1,6 +1,13 @@
-import { ChevronDown, FileDown, IndianRupee } from "lucide-react";
+"use client";
+
+import { ArrowDown, ChevronDown, FileDown, GraduationCap, IndianRupee } from "lucide-react";
+import { KeepYears } from "./parts";
 import { PdfPopupLink } from "./PdfPopup";
 import type { PgHighlightData } from "./types";
+
+export const PG_ROW_ID = "mtech-admissions";
+/** fired by the banner link, handled in LiveCourses */
+export const PG_OPEN_EVENT = "pg-highlight:open";
 
 /** Button that opens the admissions PDF popup (view + download). */
 function PdfButton({ pdf, className = "" }: { pdf: PgHighlightData["pdf"]; className?: string }) {
@@ -19,13 +26,13 @@ function PdfButton({ pdf, className = "" }: { pdf: PgHighlightData["pdf"]; class
 /** Admissions + stipend row above the postgraduate programme cards (Ramapuram M.Tech.); same look as the Undergraduate Eligibility row. */
 export function PgHighlightCard({ data }: { data: PgHighlightData }) {
   return (
-    <details id="mtech-admissions" className="group mb-4 scroll-mt-28 overflow-hidden rounded-2xl border border-brand/15 bg-brand-soft/50">
+    <details id={PG_ROW_ID} className="group mb-4 scroll-mt-28 overflow-hidden rounded-2xl border border-brand/15 bg-brand-soft/50">
       <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 px-5 py-3">
         <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand text-on-brand">
           <IndianRupee aria-hidden="true" className="h-4 w-4" />
         </span>
         <span className="flex-1">
-          <span className="block text-sm font-semibold uppercase text-ink">{data.heading}</span>
+          <span className="block text-sm font-semibold uppercase text-ink"><KeepYears text={data.heading} /></span>
           <span className="block text-xs text-muted">{data.summary}</span>
         </span>
         <ChevronDown aria-hidden="true" className="h-5 w-5 shrink-0 text-brand transition-transform group-open:rotate-180" />
@@ -61,18 +68,23 @@ export function PgEligibilityCard({ data }: { data: PgHighlightData }) {
   );
 }
 
-/** One-line link in the homepage banner. */
+/** One-line banner link: LiveCourses switches to the right faculty tab, opens the row and scrolls to it. */
 export function PgHeroLink({ data }: { data: PgHighlightData }) {
   return (
-    <PdfPopupLink
-      driveId={data.pdf.driveId}
-      title={data.pdf.title}
-      className="inline-flex min-h-11 items-center gap-2.5 rounded-xl border border-brand/25 bg-white px-3.5 py-2 text-sm leading-snug text-ink transition-colors hover:border-brand"
+    <a
+      href={`#${PG_ROW_ID}`}
+      onClick={(e) => {
+        e.preventDefault();
+        window.dispatchEvent(new Event(PG_OPEN_EVENT));
+      }}
+      className="group inline-flex min-h-11 items-center gap-2.5 rounded-xl border border-brand/25 bg-white px-3.5 py-2 text-sm leading-snug text-ink transition-colors hover:border-brand"
     >
-      <FileDown aria-hidden="true" className="h-5 w-5 shrink-0 text-brand" />
-      <span>
-        <span className="font-semibold text-brand underline underline-offset-4">{data.hero.title}</span> <span className="whitespace-nowrap">{data.hero.text}</span>
+      <GraduationCap aria-hidden="true" className="h-5 w-5 shrink-0 text-brand" />
+      <span className="font-semibold"><KeepYears text={data.hero.title} /></span>
+      <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap font-semibold text-brand underline underline-offset-4">
+        {data.hero.text}
+        <ArrowDown aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
       </span>
-    </PdfPopupLink>
+    </a>
   );
 }

@@ -217,6 +217,8 @@ export interface LiveInternational {
   photoPosition?: string;
   /** The international-admissions intro band is shown only when heading is set. */
   eyebrow?: string;
+  /** year in the "Fee Structure" heading (default "2027–28") */
+  feeYear?: string;
   heading?: string;
   campus?: string;
   rank?: string;

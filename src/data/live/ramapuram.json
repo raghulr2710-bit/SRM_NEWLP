@@ -3564,7 +3564,7 @@
     ],
     "pgHighlight": {
       "section": "POSTGRADUATE PROGRAMME – Full Time",
-      "heading": "M.Tech. Admissions 2027–28",
+      "heading": "M.Tech. Admissions 2027–2028",
       "summary": "Monthly stipend ₹12,400 (GATE) or ₹10,000 (SRMJEEE PG), eligibility and PDF",
       "stipendLabel": "Monthly stipend for eligible candidates",
       "stipends": [
@@ -3582,7 +3582,7 @@
       "note": "For full-time M.Tech. programmes, subject to the approved stipend policy. Second-year stipend conditions are in the PDF.",
       "pdf": {
         "driveId": "1io0GuIPiP6cuBu8175hO2fgCmkcNmVyY",
-        "title": "M.Tech. Admissions 2027–28",
+        "title": "M.Tech. Admissions 2027–2028",
         "label": "Download M.Tech. Admissions & Stipend Details"
       },
       "eligibility": {
@@ -3590,8 +3590,8 @@
         "text": "Candidates must hold a recognised qualifying degree in a discipline specified for the respective M.Tech. programme, or a qualification recognised as equivalent by SRMIST, with a minimum aggregate of 50% marks or equivalent CGPA, as prescribed by SRMIST."
       },
       "hero": {
-        "title": "M.Tech. Admissions 2027–28",
-        "text": "Stipend up to ₹12,400 a month"
+        "title": "M.Tech. Admissions 2027–2028",
+        "text": "View details"
       }
     }
   },
@@ -4906,7 +4906,8 @@
     ]
   },
   "international": {
-    "eyebrow": "International Admissions 2027–28",
+    "eyebrow": "International Admissions 2027–2028",
+    "feeYear": "2027–2028",
     "shortTabLabels": true,
     "tabLabels": {
       "domestic": "Domestic / NRI / PIO / OCI Fee Structure",

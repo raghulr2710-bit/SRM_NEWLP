@@ -27,13 +27,22 @@ export function Pic({ img, className = "", sizes, contain = false, priority = fa
   return <Image src={img.src} alt={img.alt} fill sizes={sizes} preload={priority} className={`${contain ? "object-contain" : "object-cover"} ${className}`} />;
 }
 
+/** Text with year ranges ("2027–2028") kept on one line. */
+export function KeepYears({ text }: { text: string }) {
+  return (
+    <span>
+      {text.split(/(\d{4}[–-]\d{2,4})/).map((t, i) => (i % 2 ? <span key={i} className="whitespace-nowrap">{t}</span> : t))}
+    </span>
+  );
+}
+
 export function Heading({ children, intro, eyebrow, Icon, light = false, wide = false, align = "center" }: { children: ReactNode; intro?: ReactNode; eyebrow?: string; Icon?: LucideIcon; light?: boolean; wide?: boolean; align?: "center" | "left" }) {
   return (
     <Reveal className={`mb-8 lg:mb-10 ${align === "left" ? "text-left" : "mx-auto text-center"} ${wide ? "max-w-5xl" : "max-w-3xl"}`}>
       {eyebrow && (
         <p className={`eyebrow mb-3 inline-flex items-center gap-2 ${light ? "text-white/75" : "text-accent-ink"}`}>
           {Icon && <Icon aria-hidden="true" className="h-4 w-4" />}
-          {eyebrow}
+          <KeepYears text={eyebrow} />
         </p>
       )}
       <h2 className={`type-h2 font-display text-balance ${light ? "text-white" : "text-ink"}`}>{children}</h2>
