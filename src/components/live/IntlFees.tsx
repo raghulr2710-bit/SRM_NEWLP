@@ -312,6 +312,12 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
                     <p className="mt-1 text-sm text-white/80">{data.hostel.priceNote}</p>
                   </div>
                   )}
+                  {data.hostel.domestic && (
+                  <div className="mt-3 rounded-2xl bg-brand-ink p-5 text-white">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-[var(--hl)]">{data.hostel.domestic.label}</p>
+                    <p className="mt-1 font-display text-xl sm:text-2xl">{data.hostel.domestic.text}</p>
+                  </div>
+                  )}
                 </div>
                 <ul className="grid gap-3 sm:grid-cols-2">
                   {data.hostel.amenities.map((a, i) => {

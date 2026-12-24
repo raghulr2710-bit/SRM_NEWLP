@@ -4844,7 +4844,8 @@
     "Client request (24 Dec 2026): placement banner reads \"2306+ Successful Placement Offers | Highest Package: ₹55 LPA\" (was \"Successful 2306+ Placement offers with above 50+LPA\").",
     "24 Dec 2026: Lateral Entry B.Tech Artificial Intelligence overview - \"a four-year\" removed (the lateral entry course is 3 years); the regular B.Tech is unchanged.",
     "24 Dec 2026: user confirmed the published Foreign Nationals fees (USD) are after scholarship; stated in the fee label and in a note above the fee table. No amount changed.",
-    "24 Dec 2026: hostel price label \"International Hostel Package\" changed to \"NRI / PIO / OCI Hostel Fee\" (client). Price unchanged."
+    "24 Dec 2026: hostel price label \"International Hostel Package\" changed to \"NRI / PIO / OCI Hostel Fee\" (client). Price unchanged.",
+    "24 Dec 2026: \"Domestic category – Based on type of hostel\" box added under the NRI / PIO / OCI hostel fee (client)."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
@@ -4909,7 +4910,11 @@
         "Gymnasium",
         "Separate Boys & Girls Hostels",
         "International Community"
-      ]
+      ],
+      "domestic": {
+        "label": "Domestic category",
+        "text": "Based on type of hostel"
+      }
     },
     "concessions": {
       "heading": "Scholarships & Concessions",
