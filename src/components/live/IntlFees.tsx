@@ -484,7 +484,8 @@ export function EligibilityBlock({ pg, ug, lateral, intl, levels = [], intro }: 
               )}
             </article>
           )}
-          <div className="grid content-start gap-4">
+          {/* with a PG card: it fills the right column and lateral entry runs full width below */}
+          <div className={pg ? "flex flex-col gap-4" : "grid content-start gap-4"}>
             {showIntl && noteLine && (
               <article className="rounded-[var(--radius-card)] bg-brand-ink p-5 text-white">
                 <h3 className="flex items-center gap-2 font-display text-lg">
@@ -494,14 +495,20 @@ export function EligibilityBlock({ pg, ug, lateral, intl, levels = [], intro }: 
                 {intl?.concessions.payment && <p className="mt-2 text-sm text-white/85">{intl.concessions.payment}</p>}
               </article>
             )}
-            {lateral?.eligibility && (
+            {pg && <PgEligibilityCard data={pg} />}
+            {!pg && lateral?.eligibility && (
               <article className="rounded-[var(--radius-card)] border border-line bg-surface-alt/60 p-5">
                 <h3 className="font-display text-lg text-brand">Lateral entry (B.Tech 2nd year)</h3>
                 <p className="mt-2 text-sm leading-relaxed text-ink/85">{lateral.eligibility.replace(/^Eligibility Criteria\s*-\s*/i, "")}</p>
               </article>
             )}
           </div>
-          {pg && <PgEligibilityCard data={pg} />}
+          {pg && lateral?.eligibility && (
+            <article className="rounded-[var(--radius-card)] border border-line bg-surface-alt/60 p-5 lg:col-span-3">
+              <h3 className="font-display text-lg text-brand">Lateral entry (B.Tech 2nd year)</h3>
+              <p className="mt-2 text-sm leading-relaxed text-ink/85">{lateral.eligibility.replace(/^Eligibility Criteria\s*-\s*/i, "")}</p>
+            </article>
+          )}
         </div>
       </div>
     </section>

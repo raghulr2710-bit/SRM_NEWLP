@@ -51,12 +51,12 @@ export function PgHighlightCard({ data }: { data: PgHighlightData }) {
 /** Postgraduate eligibility block in the Eligibility section, with the PDF link. */
 export function PgEligibilityCard({ data }: { data: PgHighlightData }) {
   return (
-    <article className="flex flex-col gap-4 rounded-[var(--radius-card)] border border-line bg-surface-alt/60 p-5 lg:col-span-3 lg:flex-row lg:items-center lg:gap-8">
-      <div className="flex-1">
+    <article className="flex flex-1 flex-col gap-4 rounded-[var(--radius-card)] border border-line bg-surface-alt/60 p-5">
+      <div>
         <h3 className="font-display text-lg text-brand">{data.eligibility.heading}</h3>
         <p className="mt-2 text-sm leading-relaxed text-ink/85">{data.eligibility.text}</p>
       </div>
-      <PdfButton pdf={data.pdf} className="lg:max-w-xs lg:shrink-0" />
+      <PdfButton pdf={data.pdf} className="mt-auto w-full" />
     </article>
   );
 }

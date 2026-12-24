@@ -267,7 +267,7 @@ export const ramapuram: Institution = {
     intro:
       "Every programme listed below appears on the official Ramapuram admissions page, with eligibility as published. Filter by level and faculty, or search by name.",
     footnote:
-      "B.Tech (regular stream): Resident Indian. Non-Resident Indian (NRI), holders of PIO or OCI card issued by Government of India should apply under International student application form only. Should have attained the age of 16 years and 6 months on the 31st July of the calendar year in which the 12th Board examination is to be held. Students with year gap of more than 3 years after 10+2 are not eligible for admission. Eligibility norms are as published on the official admissions page; approved intake is not shown until confirmed by the institution.",
+      "B.Tech (regular stream): Resident Indian. Non-Resident Indian (NRI), holders of PIO or OCI card issued by Government of India should apply under International student application form only. Should have attained the age of 16 years and 6 months on the 31st July of the calendar year in which the 12th Board examination is to be held. Students with year gap of more than 2 years after 10+2 are not eligible for admission. Eligibility norms are as published on the official admissions page; approved intake is not shown until confirmed by the institution.",
     items: [
       { name: "Biomedical Engineering", degree: "B.Tech", level: "UG", department: "Engineering", duration: "4 years", eligibility: ELIG_1, notes: [LAT, BIO].join(" "), lateralEntry: true, verified: true },
       { name: "Biomedical Engineering with Specialization in Machine Intelligence", degree: "B.Tech", level: "UG", department: "Engineering", duration: "4 years", eligibility: ELIG_1, notes: BIO, verified: true },
@@ -592,7 +592,7 @@ export const ramapuram: Institution = {
     },
     {
       q: "What is the eligibility for B.Tech?",
-      a: "Applicant should have passed in Higher secondary examination (10, +2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate (3 subjects) in Physics (mandatory), Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India, CBSE, ISCE, Matriculation, IB or NIOS. Should have attained the age of 16 years and 6 months on the 31st July of the calendar year in which the 12th Board examination is to be held. Students with year gap of more than 3 years after 10+2 are not eligible for admission.",
+      a: "Applicant should have passed in Higher secondary examination (10, +2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate (3 subjects) in Physics (mandatory), Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India, CBSE, ISCE, Matriculation, IB or NIOS. Should have attained the age of 16 years and 6 months on the 31st July of the calendar year in which the 12th Board examination is to be held. Students with year gap of more than 2 years after 10+2 are not eligible for admission.",
     },
     {
       q: "Can GCE A-level or IB students apply for B.Tech?",
