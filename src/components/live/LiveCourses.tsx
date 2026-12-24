@@ -23,7 +23,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { useEnquiry } from "@/components/common/EnquiryContext";
-import type { ProgrammeNotice } from "./types";
+import type { PgHighlightData, ProgrammeNotice } from "./types";
+import { PgHighlightCard } from "./PgHighlight";
 
 export interface LiveCourse {
   faculty: string;
@@ -147,6 +148,7 @@ export function LiveCourses({
   overviewOnly = false,
   feeLabels,
   notice,
+  pgHighlight,
 }: {
   items: LiveCourse[];
   ugEligibility?: UgEligibility;
@@ -163,6 +165,8 @@ export function LiveCourses({
   feeLabels?: FeeLabels;
   /** info box under the course list, shown on every faculty tab */
   notice?: ProgrammeNotice;
+  /** admissions + stipend card on top of one course section */
+  pgHighlight?: PgHighlightData;
 }) {
   const { openEnquiry } = useEnquiry();
   const W = wording ?? { one: "course", many: "courses", group: "Faculty" };
@@ -412,6 +416,7 @@ export function LiveCourses({
                     )}
                     <span className="ml-auto text-xs font-medium text-muted">{courses.length} {W.many}</span>
                   </div>
+                  {pgHighlight && !query && pgHighlight.section === section && <PgHighlightCard data={pgHighlight} />}
                   <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 xl:grid-cols-3">
                     {courses.map((c, i) => {
                       const id = `${c.faculty}-${c.title}-${i}`;

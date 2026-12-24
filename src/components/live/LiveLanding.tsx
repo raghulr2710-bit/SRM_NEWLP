@@ -18,6 +18,7 @@ import { defaultSections } from "./sections/default";
 import type { SectionSet } from "./sections/types";
 import { ScrollProgress, SectionTabs, type TabItem } from "./LiveMotion";
 import { EligibilityBlock, IntlFees } from "./IntlFees";
+import { PgHeroLink } from "./PgHighlight";
 import type { FeeLabels } from "./LiveCourses";
 import { FEE_TABS, FEES_TAB_EVENT } from "./feeTabs";
 
@@ -277,6 +278,11 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                     {site.courseWording ? `${site.courseWording.many.charAt(0).toUpperCase()}${site.courseWording.many.slice(1)} we offer` : "Courses we offer"}
                   </a>
                 </div>
+                {live.programmes.pgHighlight && (
+                  <div className="hero-rise mt-4" style={d(0.23)}>
+                    <PgHeroLink data={live.programmes.pgHighlight} />
+                  </div>
+                )}
                 {/* Looping international scholarship cards (pauses on hover/focus; static list for reduced motion) */}
                 {live.hero.scholarships?.items.length ? (
                   <div className="hero-rise mt-6 max-w-[34rem]" style={d(0.26)}>
@@ -383,13 +389,13 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                 {live.programmes.heading}
               </Heading>
               <div>
-                <LiveCourses items={live.programmes.items as LiveCourse[]} ugEligibility={ug} flabsUgNote={live.programmes.flabsUgNote} flabsStats={live.placements?.facultyStats} wording={site.courseWording} commonEligibility={live.programmes.commonEligibility} compactCards={site.compactCourseCards} lateral={lateral} overviewOnly={site.courseOverviewOnly} feeLabels={site.feeLabels} notice={live.programmes.notice} />
+                <LiveCourses items={live.programmes.items as LiveCourse[]} ugEligibility={ug} flabsUgNote={live.programmes.flabsUgNote} flabsStats={live.placements?.facultyStats} wording={site.courseWording} commonEligibility={live.programmes.commonEligibility} compactCards={site.compactCourseCards} lateral={lateral} overviewOnly={site.courseOverviewOnly} feeLabels={site.feeLabels} notice={live.programmes.notice} pgHighlight={live.programmes.pgHighlight} />
               </div>
             </div>
           </section>
 
           {live.international && <IntlFees data={live.international} items={live.programmes.items as LiveCourse[]} feeLabels={site.feeLabels} />}
-          {intlMenu && <EligibilityBlock ug={ug} lateral={lateral} intl={live.international} levels={levelEligibility} intro={site.courseOverviewOnly ? undefined : "Programme-wise eligibility is listed under View details for every programme."} />}
+          {intlMenu && <EligibilityBlock pg={live.programmes.pgHighlight} ug={ug} lateral={lateral} intl={live.international} levels={levelEligibility} intro={site.courseOverviewOnly ? undefined : "Programme-wise eligibility is listed under View details for every programme."} />}
 
           {live.stats1?.length ? <S.stats1 {...sp} /> : null}
           {has.placements && <S.placements {...sp} />}

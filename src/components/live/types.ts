@@ -19,6 +19,22 @@ export interface LiveStat {
   label: string;
 }
 
+/** Postgraduate admissions + stipend highlight with a PDF download (Ramapuram M.Tech.) */
+export interface PgHighlightData {
+  /** course section (programmes.items[].section) the card sits on top of */
+  section: string;
+  heading: string;
+  /** second line of the closed row */
+  summary: string;
+  stipendLabel: string;
+  stipends: { amount: string; label: string; text: string }[];
+  note: string;
+  /** public Google Drive file ("Anyone with the link"), opened in a popup */
+  pdf: { driveId: string; title: string; label: string };
+  eligibility: { heading: string; text: string };
+  hero: { title: string; text: string };
+}
+
 export interface LiveData {
   sourceUrl: string;
   meta: {
@@ -73,6 +89,7 @@ export interface LiveData {
     flabsUgNote?: string;
     /** info box under the course list on every faculty tab (e.g. Ramapuram's Minor Degree Program) */
     notice?: ProgrammeNotice;
+    pgHighlight?: PgHighlightData;
     lateralEntry?: {
       eligibility: string;
       programmes: string[];

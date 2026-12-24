@@ -10,7 +10,8 @@
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import { BadgeCheck, BedDouble, ScrollText, Dumbbell, Globe2, GraduationCap, Headset, House, IndianRupee, MapPin, ReceiptText, Shirt, Soup, Trophy, Users, Wallet, type LucideIcon } from "lucide-react";
-import type { IntlFeeTable, LiveInternational } from "./types";
+import type { IntlFeeTable, LiveInternational, PgHighlightData } from "./types";
+import { PgEligibilityCard } from "./PgHighlight";
 import { facultyLabel, plainFeeLabel, splitFeeLabel, splitTitle, type FeeLabels, type LiveCourse, type UgEligibility } from "./LiveCourses";
 import { Heading } from "./parts";
 import { FEE_TABS, FEES_TAB_EVENT, type FeeTab } from "./feeTabs";
@@ -444,7 +445,7 @@ function LevelCard({ l, index }: { l: LevelEligibility; index: number }) {
   );
 }
 
-export function EligibilityBlock({ ug, lateral, intl, levels = [], intro }: { ug?: UgEligibility; lateral?: { eligibility: string }; intl?: LiveInternational; levels?: LevelEligibility[]; intro?: string }) {
+export function EligibilityBlock({ pg, ug, lateral, intl, levels = [], intro }: { pg?: PgHighlightData; ug?: UgEligibility; lateral?: { eligibility: string }; intl?: LiveInternational; levels?: LevelEligibility[]; intro?: string }) {
   const noteLine = ug?.text.find((t) => /^Note:/i.test(t)) ?? intl?.applicantNote;
   const regular = ug?.text.filter((t) => t !== noteLine) ?? [];
   const showIntl = Boolean(noteLine || intl?.concessions.payment);
@@ -500,6 +501,7 @@ export function EligibilityBlock({ ug, lateral, intl, levels = [], intro }: { ug
               </article>
             )}
           </div>
+          {pg && <PgEligibilityCard data={pg} />}
         </div>
       </div>
     </section>
