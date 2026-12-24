@@ -287,6 +287,11 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
             {tab === "international" && data.feeTable && (
               <FeeMatrix table={data.feeTable} note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined} />
             )}
+            {tab === "international" && data.foreignFeeNote && (
+              <div className="-mt-4 mb-5">
+                <FeeNotes notes={[data.foreignFeeNote]} />
+              </div>
+            )}
             {tab === "international" && !data.feeTable && (
               <FeeTable
                 items={items}

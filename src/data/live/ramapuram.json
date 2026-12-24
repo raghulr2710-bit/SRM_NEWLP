@@ -374,7 +374,7 @@
           "duration": "3 years",
           "fees": "₹3,50,000",
           "profile": {
-            "overview": "B.Tech. in Artificial Intelligence, or Bachelor of Technology in Artificial Intelligence, is a four-year engineering undergraduate degree programme. Artificial Intelligence’s major purpose is to develop an inference engine and knowledge-based systems to solve problems as an expert. Students are taught various computer science languages through which they can communicate with computer machines for the above purposes. The B.Tech. in Artificial Intelligence is aimed at helping students get a strong foundation in Computer Science and artificial intelligence in the first two years of courses. The development of intelligent machines as AI products, intelligent software as computer software, or applications using a combination of machine learning and artificial intelligence techniques will be covered in the next two years of courses.",
+            "overview": "B.Tech. in Artificial Intelligence, or Bachelor of Technology in Artificial Intelligence, is an engineering undergraduate degree programme. Artificial Intelligence’s major purpose is to develop an inference engine and knowledge-based systems to solve problems as an expert. Students are taught various computer science languages through which they can communicate with computer machines for the above purposes. The B.Tech. in Artificial Intelligence is aimed at helping students get a strong foundation in Computer Science and artificial intelligence in the first two years of courses. The development of intelligent machines as AI products, intelligent software as computer software, or applications using a combination of machine learning and artificial intelligence techniques will be covered in the next two years of courses.",
             "careerPath": [
               "AI Engineer",
               "Machine Learning Engineer",
@@ -4772,19 +4772,20 @@
     {
       "parts": [
         {
-          "text": "Successful"
-        },
-        {
           "text": "2306+",
           "big": true,
           "value": 2306,
           "suffix": "+"
         },
         {
-          "text": "Placement offers with above"
+          "text": "Successful Placement Offers",
+          "accent": true
         },
         {
-          "text": "50+LPA",
+          "text": "Highest Package:"
+        },
+        {
+          "text": "₹55 LPA",
           "big": true
         }
       ],
@@ -4838,7 +4839,12 @@
     "Client feedback (22 Dec 2026): fee tab Domestic renamed to Domestic / NRI / PIO / OCI (header menu: with Fee Structure), via international.tabLabels.",
     "Client feedback (22 Dec 2026): header Fee Structure menu items also drop \"Fee Structure\" (international.shortTabLabels now covers the menu too).",
     "Client feedback (22 Dec 2026): B.Tech Biomedical (Machine Intelligence) and B.Tech Mechanical (AI & ML) cards show the fee as \"for Domestic\" only (feesFor).",
-    "Client feedback (22 Dec 2026): the 9 new placement cards now read 2027 BATCH (was 2026-2027)."
+    "Client feedback (22 Dec 2026): the 9 new placement cards now read 2027 BATCH (was 2026-2027).",
+    "Client request (24 Dec 2026): \"and subject to institutional approval\" removed from the scholarships note.",
+    "Client request (24 Dec 2026): placement banner reads \"2306+ Successful Placement Offers | Highest Package: ₹55 LPA\" (was \"Successful 2306+ Placement offers with above 50+LPA\").",
+    "24 Dec 2026: Lateral Entry B.Tech Artificial Intelligence overview - \"a four-year\" removed (the lateral entry course is 3 years); the regular B.Tech is unchanged.",
+    "24 Dec 2026: user confirmed the published Foreign Nationals fees (USD) are after scholarship; stated in the fee label and in a note above the fee table. No amount changed.",
+    "24 Dec 2026: hostel price label \"International Hostel Package\" changed to \"NRI / PIO / OCI Hostel Fee\" (client). Price unchanged."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
@@ -4894,7 +4900,7 @@
       "heading": "Hostel & Mess Fee Structure",
       "text": "Comfortable and affordable campus accommodation for students from across the world.",
       "price": "₹1,50,000 / year",
-      "priceLabel": "International hostel package – Ramapuram",
+      "priceLabel": "NRI / PIO / OCI Hostel Fee – Ramapuram",
       "priceNote": "Including accommodation, mess and applicable amenities.",
       "amenities": [
         "3 sharing Air Conditioned Attach Bath rooms",
@@ -4986,7 +4992,7 @@
       "payment": "NRI and OCI: INR or USD  |  Foreign Nationals: USD only.",
       "conditions": [
         "Hostel concessions apply only to room rent. Mess, deposits and other applicable charges are separate.",
-        "Scholarships and hostel concessions are proposed and subject to institutional approval.",
+        "Scholarships and hostel concessions are proposed.",
         "* NRI-sponsored details are provisional and require confirmation before publication."
       ]
     },
@@ -4995,6 +5001,7 @@
       "alt": "SRMIST Ramapuram student in front of international flags at the SRM Institute of Science and Technology lobby",
       "width": 1000,
       "height": 1331
-    }
+    },
+    "foreignFeeNote": "Fees after scholarship: The published fees for Foreign Nationals are the fees after scholarship."
   }
 }

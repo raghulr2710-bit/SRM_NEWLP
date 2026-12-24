@@ -102,6 +102,12 @@ const aliasPlugin = {
         .replace(/^import \{[^}]*\} from "@\/data\/institutions";/m, `import { ${inst} } from "@/data/institutions/${inst}";`);
       return { contents, loader: "ts", resolveDir: path.dirname(sitesFile) };
     });
+    // _notes are our internal change log: never ship them in the public main.js
+    b.onLoad({ filter: /[\\/]data[\\/]live[\\/][\w-]+\.json$/ }, (a) => {
+      const data = JSON.parse(fs.readFileSync(a.path, "utf8"));
+      delete data._notes;
+      return { contents: JSON.stringify(data), loader: "json" };
+    });
     b.onResolve({ filter: /^@\// }, async (a) => {
       const r = await b.resolve("./" + a.path.slice(2), { resolveDir: path.join(ROOT, "src"), kind: a.kind });
       return r.errors.length ? undefined : { path: r.path };

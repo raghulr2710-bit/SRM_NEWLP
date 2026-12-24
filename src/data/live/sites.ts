@@ -23,7 +23,7 @@ export const ramapuramSite: LiveSiteConfig = {
   // client correction req (Dec 2026): fee labels for all programmes
   feeLabels: {
     domestic: "Annual Tuition Fee for Domestic / NRI / PIO / OCI (INR)",
-    foreign: "Annual Fee for Foreign Nationals (USD, All-Inclusive)",
+    foreign: "Annual Fee for Foreign Nationals (USD, All-Inclusive, After Scholarship)",
   },
   palette: {
     brand: "#0b4fa0",
