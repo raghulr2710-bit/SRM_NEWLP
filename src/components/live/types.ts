@@ -191,7 +191,7 @@ export interface LiveInternational {
   feeTable?: IntlFeeTable;
   /** Admission / fee remittance guidelines under the International fee table ("Label: text" lines) */
   guidelines?: { heading: string; items: string[] };
-  /** "Label: text" line highlighted above the Foreign Nationals fee table */
+  /** "Label: text" line highlighted below the Foreign Nationals fee table */
   foreignFeeNote?: string;
   /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */
   applicantNote?: string;

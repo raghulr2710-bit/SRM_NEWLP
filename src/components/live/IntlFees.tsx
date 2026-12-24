@@ -287,11 +287,6 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
             {tab === "international" && data.feeTable && (
               <FeeMatrix table={data.feeTable} note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined} />
             )}
-            {tab === "international" && data.foreignFeeNote && (
-              <div className="-mt-4 mb-5">
-                <FeeNotes notes={[data.foreignFeeNote]} />
-              </div>
-            )}
             {tab === "international" && !data.feeTable && (
               <FeeTable
                 items={items}
@@ -300,6 +295,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
                 note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined}
               />
             )}
+            {tab === "international" && data.foreignFeeNote && <FeeNotes notes={[data.foreignFeeNote]} />}
             {tab === "international" && data.guidelines && (
               <div className="mt-8 border-t border-line pt-6">
                 <h3 className="font-display text-xl text-ink">{data.guidelines.heading}</h3>
@@ -307,7 +303,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
               </div>
             )}
             {tab === "hostel" && data.hostel && (
-              <div className="grid gap-6 lg:grid-cols-[1fr_1.2fr] lg:items-start">
+              <div className={`grid gap-6 lg:grid-cols-[1fr_1.2fr] ${data.hostel.domestic ? "" : "lg:items-start"}`}>
                 <div>
                   <h3 className="font-display text-xl text-ink">{data.hostel.heading}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{data.hostel.text}</p>
@@ -325,7 +321,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
                   </div>
                   )}
                 </div>
-                <ul className="grid gap-3 sm:grid-cols-2">
+                <ul className={`grid gap-3 sm:grid-cols-2 ${data.hostel.domestic ? "lg:auto-rows-fr" /* two fee boxes on the left: cards fill the same height */ : ""}`}>
                   {data.hostel.amenities.map((a, i) => {
                     const Icon = AMENITY_ICONS[i % AMENITY_ICONS.length];
                     return (
