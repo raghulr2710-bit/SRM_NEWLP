@@ -129,7 +129,7 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
         <table className="w-full min-w-[56rem] text-left text-sm">
           <thead className="bg-brand text-white">
             <tr>
-              <th scope="col" className="sticky left-0 z-10 w-[15rem] bg-brand px-4 py-3 align-bottom font-semibold">Programme</th>
+              <th scope="col" className="sticky left-0 z-10 w-[9rem] bg-brand px-3 py-3 sm:w-[15rem] sm:px-4 align-bottom font-semibold">Programme</th>
               {table.columns.map((col) => (
                 <th key={col.label} scope="col" className="px-3 py-3 text-right align-bottom font-semibold leading-snug">
                   {col.label}
@@ -144,7 +144,7 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
               const bg = i % 2 ? "bg-surface-alt" : "bg-white";
               return (
                 <tr key={r.title} className={bg}>
-                  <th scope="row" className={`sticky left-0 z-10 px-4 py-2.5 font-normal text-ink ${bg}`}>
+                  <th scope="row" className={`sticky left-0 z-10 px-3 py-2.5 font-normal text-ink sm:px-4 ${bg}`}>
                     {degree && <span className="mr-1.5 font-semibold text-brand">{degree}</span>}
                     {name}
                   </th>
@@ -299,6 +299,12 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
                 valueHead={feeLabels?.foreign ?? "Fees (USD, all-inclusive)"}
                 note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined}
               />
+            )}
+            {tab === "international" && data.guidelines && (
+              <div className="mt-8 border-t border-line pt-6">
+                <h3 className="font-display text-xl text-ink">{data.guidelines.heading}</h3>
+                <FeeNotes notes={data.guidelines.items} />
+              </div>
             )}
             {tab === "hostel" && data.hostel && (
               <div className="grid gap-6 lg:grid-cols-[1fr_1.2fr] lg:items-start">

@@ -189,6 +189,8 @@ export interface LiveInternational {
   tabLabels?: Partial<Record<"domestic" | "international" | "hostel" | "scholarships", string>>;
   /** International tab: full fee table instead of the single USD column */
   feeTable?: IntlFeeTable;
+  /** Admission / fee remittance guidelines under the International fee table ("Label: text" lines) */
+  guidelines?: { heading: string; items: string[] };
   /** "Label: text" line highlighted above the Foreign Nationals fee table */
   foreignFeeNote?: string;
   /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */

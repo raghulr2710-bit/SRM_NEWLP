@@ -28,6 +28,7 @@ import { PhoneLink } from "@/components/common/Cta";
 import { btn } from "@/components/common/buttons";
 import { PromoVideo } from "../PromoVideo";
 import { LogoMarquee } from "../LiveMotion";
+import { VideoGrid } from "../VideoGrid";
 import { Heading, Pic, PromoHeading, Value, type Img } from "../parts";
 import type { LiveData } from "../types";
 import { CampusTabs, PartnerLogoTabs, SpotlightCard, TiltCard, TimelineRail, QuoteSlider, WhyScroller } from "./easwari.client";
@@ -343,6 +344,21 @@ export function EasAchievements({ live }: SectionProps) {
   );
 }
 
+/** Video testimonials: international students' YouTube Shorts (client links), played in place. */
+function EasVideoTestimonials({ live }: SectionProps) {
+  if (!live.testimonials?.videos?.length) return null;
+  return (
+    <section id="video-testimonials" className="scroll-mt-10 bg-white py-12 lg:py-16">
+      <div className="container-x">
+        <Heading eyebrow="International students" Icon={PlayCircle}>
+          Video Testimonials
+        </Heading>
+        <VideoGrid videos={live.testimonials.videos} variant="reel" />
+      </div>
+    </section>
+  );
+}
+
 /** Testimonials: Motion Studio aceternity-components-animated-testimonials — one story at a time slider. */
 function EasTestimonials({ live }: SectionProps) {
   if (!live.testimonials) return null;
@@ -555,7 +571,12 @@ export const easwariSections: SectionSet = {
   rankings: EasRankings,
   highlights: EasHighlights,
   achievements: EasAchievements,
-  testimonials: EasTestimonials,
+  testimonials: (props) => (
+    <>
+      <EasVideoTestimonials {...props} />
+      <EasTestimonials {...props} />
+    </>
+  ),
   campus: EasCampus,
   admission: EasAdmission,
   faqs: EasFaqs,
