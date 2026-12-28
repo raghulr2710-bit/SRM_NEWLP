@@ -424,7 +424,8 @@
             "Teaching and academics"
           ]
         },
-        "duration": "2 Years"
+        "duration": "2 Years",
+        "qualifications": "Eligible B.E./B.Tech. qualifications: Mechanical Engineering and its specialisations; Manufacturing Engineering/Technology; Production Engineering/Technology; Industrial Engineering; Automobile/Automotive Engineering or Technology; Chemical Engineering/Technology; Aeronautical or Aerospace Engineering/Technology and their specialisations; Robotics and Automation, Robotic Process Automation, Automation and Robotics and related robotics specialisations; Mechatronics Engineering; Marine Engineering."
       },
       {
         "faculty": "POSTGRADUATE",
@@ -454,7 +455,8 @@
             "Teaching and academics"
           ]
         },
-        "duration": "2 Years"
+        "duration": "2 Years",
+        "qualifications": "Eligible B.E./B.Tech. qualifications: Electronics and Communication Engineering; Electronics Engineering and its specialisations; Electrical and Electronics Engineering; Electrical Engineering and its specialisations; computer-related engineering specialisations (including Computer Science and Engineering); Telecommunication Engineering; Artificial Intelligence and its specialisations."
       },
       {
         "faculty": "Ph.D. Programmes",
@@ -513,6 +515,44 @@
             "text": "As per AICTE and Anna University norms."
           }
         ]
+      }
+    },
+    "pgHighlight": {
+      "heading": "M.E. Admissions 2027–2028",
+      "stipendLabel": "Monthly stipend for eligible candidates",
+      "pdf": {
+        "driveId": "1Zt2znXRfXAzNXPozzltkioakpv4R0-jg",
+        "title": "M.E. Admissions 2027–2028",
+        "label": "Download M.E. Admissions & Stipend Details"
+      },
+      "hero": {
+        "title": "M.E. Admissions 2027–2028",
+        "text": "View details"
+      },
+      "section": null,
+      "faculty": "POSTGRADUATE",
+      "summary": "Monthly stipend ₹12,400, ₹10,000 or ₹8,000, eligibility and PDF",
+      "stipends": [
+        {
+          "amount": "₹12,400",
+          "label": "Category A – GATE",
+          "text": "Valid GATE score. Paid for 12 months a year."
+        },
+        {
+          "amount": "₹10,000",
+          "label": "Category B – CEETA-PG",
+          "text": "Non-GATE, CEETA-PG qualified, with CGPA 7.0 and above in the qualifying degree. Paid for 10 months a year."
+        },
+        {
+          "amount": "₹8,000",
+          "label": "Category C – Consortium Common Entrance Test",
+          "text": "Admitted through the test under the permitted admission procedure, with CGPA 7.0 and above in the qualifying degree. Paid for 10 months a year."
+        }
+      ],
+      "note": "For full-time M.E. programmes, subject to the approved college stipend policy and applicable AICTE conditions, where relevant. Second-year stipend conditions are in the PDF.",
+      "eligibility": {
+        "heading": "Postgraduate eligibility – M.E.",
+        "text": "Candidates must have passed a recognised B.E./B.Tech. degree or an equivalent qualification in the relevant discipline with at least 50% marks in the qualifying degree examination (45% for eligible BC, BCM, MBC, SC, SCA and ST candidates belonging to Tamil Nadu), as per Anna University, AICTE and applicable Government of Tamil Nadu norms."
       }
     }
   },
@@ -1156,7 +1196,8 @@
     "international (Dec 2026, client: menu like Ramapuram, no Domestic tab): all content from TRP only – tabs International (programmes.feesForeign), Hostel & Mess and Scholarships & Concessions (both copied from Tiruchirappalli, see the next note). eyebrow/heading/lead are the shared SRM international-band wording; campus from contact.address; rank line from the rankings badges (NAAC A+, NBA, Anna University autonomy) – TRP has no NIRF line; why points written by us from TRP fees, scholarships and the Malaysia internship.",
     "international.hostel + international.concessions (15 Dec 2026, client): same content as the Tiruchirappalli tabs, only the name changed (priceLabel \"International hostel package – SRM TRP\"). Replaces the earlier TRP banner-scholarship cards in this tab; the banner strip itself is unchanged.",
     "Dec 2026: UG/PG overviews replaced with the client doc \"TRP - LP Course wise content (1).docx\" (verbatim; MBA keeps its two paragraphs).",
-    "Client update (SRM TRP - International Fee (1).xlsx, Dec 2026): international tab now shows the full sheet (fee before waiver, 40% waiver, NRI/OCI without / with hostel after waiver, Foreign National all-inclusive, Nepal & Bhutan INR/year with 4-year package for UG) and the ₹18,000 one-time registration fee; card feesForeign updated to the sheet's Foreign National all-inclusive column."
+    "Client update (SRM TRP - International Fee (1).xlsx, Dec 2026): international tab now shows the full sheet (fee before waiver, 40% waiver, NRI/OCI without / with hostel after waiver, Foreign National all-inclusive, Nepal & Bhutan INR/year with 4-year package for UG) and the ₹18,000 one-time registration fee; card feesForeign updated to the sheet's Foreign National all-inclusive column.",
+    "28 Dec 2026: M.E. Admissions 2027–28 (client PDF): stipend row, eligible qualifications of the 2 M.E. programmes, PG eligibility card, banner link."
   ],
   "steps": {
     "heading": "Your admission, step by step",

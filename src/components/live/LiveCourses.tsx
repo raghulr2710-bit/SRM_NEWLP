@@ -32,6 +32,8 @@ export interface LiveCourse {
   section: string | null;
   title: string;
   eligibility: string | null;
+  /** programme-wise eligible qualifications (M.E.): shown in the card instead of the common "eligibility" line */
+  qualifications?: string;
   lateralEntry: boolean;
   partTime: boolean;
   level: string;
@@ -195,7 +197,7 @@ export function LiveCourses({
   const pool = query ? items : base;
   const levels = ["All", ...new Set(pool.map(LEVEL_OF))].filter((l, i, a) => a.indexOf(l) === i);
   const filtered = pool.filter(
-    (c) => (level === "All" || LEVEL_OF(c) === level) && (!query || `${c.title} ${c.eligibility ?? ""}`.toLowerCase().includes(query)),
+    (c) => (level === "All" || LEVEL_OF(c) === level) && (!query || `${c.title} ${c.eligibility ?? ""} ${c.qualifications ?? ""}`.toLowerCase().includes(query)),
   );
   const common = !query ? commonEligibility?.[tab] : undefined;
   const groups = new Map<string, LiveCourse[]>();
@@ -208,7 +210,7 @@ export function LiveCourses({
   const strip = useCenterTab<HTMLUListElement>(tab);
 
   // banner link: show the faculty that holds the row, then open it and scroll to it
-  const pgFaculty = pgHighlight && items.find((i) => i.section === pgHighlight.section)?.faculty;
+  const pgFaculty = pgHighlight && (pgHighlight.faculty ?? items.find((i) => i.section === pgHighlight.section)?.faculty);
   useEffect(() => {
     if (!pgFaculty) return;
     let timer = 0;
@@ -434,7 +436,7 @@ export function LiveCourses({
                     )}
                     <span className="ml-auto text-xs font-medium text-muted">{courses.length} {W.many}</span>
                   </div>
-                  {pgHighlight && !query && pgHighlight.section === section && <PgHighlightCard data={pgHighlight} />}
+                  {pgHighlight && !query && tab === pgFaculty && (pgHighlight.section ?? Many) === section && <PgHighlightCard data={pgHighlight} />}
                   <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 xl:grid-cols-3">
                     {courses.map((c, i) => {
                       const id = `${c.faculty}-${c.title}-${i}`;
@@ -507,11 +509,11 @@ export function LiveCourses({
                                   )}
                                   {c.durationNote && <p className="mt-3 text-sm leading-relaxed text-muted">{c.durationNote}</p>}
                                   {c.profile?.overview && <p className={`mt-3 text-sm leading-relaxed ${overviewOnly ? "text-ink/80" : "text-muted"}`}>{c.profile.overview}</p>}
-                                  {!(overviewOnly && c.profile?.overview) && (
+                                  {(c.qualifications || !(overviewOnly && c.profile?.overview)) && (
                                   <div className="mt-3 rounded-xl border-l-4 border-[var(--hl)] bg-[var(--hl-soft)] p-3.5">
                                     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--hl-ink)]">Eligibility</p>
                                     <p className="mt-1.5 whitespace-pre-line text-sm leading-relaxed text-ink/80">
-                                      {c.eligibility ?? "Eligibility not published on the admissions page – ask a counsellor."}
+                                      {c.qualifications ?? c.eligibility ?? "Eligibility not published on the admissions page – ask a counsellor."}
                                     </p>
                                   </div>
                                   )}

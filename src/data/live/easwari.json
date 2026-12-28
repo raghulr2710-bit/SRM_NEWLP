@@ -393,7 +393,8 @@
           "overview": "The M.E. in Communication Systems focuses on Wireless and Mobile Communication, RF and Microwave Engineering, and Advanced Signal Processing. Students gain expertise in Antenna Design, Optical Networks, and 5G Technologies. The curriculum also covers Satellite Communication, IoT Networks, and Communication System Design for research and industry roles.",
           "careers": [],
           "higherStudies": []
-        }
+        },
+        "qualifications": "Eligible B.E./B.Tech. qualifications: Electronics and Communication Engineering / Electronics Engineering (including electronics specialisations); Electrical and Electronics Engineering / Electrical Engineering (including electrical specialisations); Instrumentation Engineering / Instrumentation and Control Engineering; Computer Science and Engineering / Computer Engineering / Computer Science / Computer Technology (including computer specialisations); Software Engineering; Information Technology; Cyber Security; Telecommunication Engineering; Artificial Intelligence and related specialisations."
       },
       {
         "faculty": "POSTGRADUATE",
@@ -407,7 +408,8 @@
           "overview": "The M.E. in Computer Science and Engineering focuses on Advanced Algorithms, Distributed Systems, and Machine Learning. Students gain expertise in Cloud Computing, Big Data Analytics, and Cyber Security. The curriculum also includes Software Architecture, Research Methodology, and Emerging Technologies for careers in research, academia and the software industry.",
           "careers": [],
           "higherStudies": []
-        }
+        },
+        "qualifications": "Eligible B.E./B.Tech. qualifications: Electronics and Communication Engineering / Electronics Engineering (including electronics specialisations); Computer Science and Engineering / Computer Engineering / Computer Science / Computer Technology (including computer specialisations); Software Engineering; Information Technology (including IT specialisations); Information Science and Engineering; Artificial Intelligence and Data Science; Artificial Intelligence and Machine Learning; Cyber Security."
       },
       {
         "faculty": "POSTGRADUATE",
@@ -421,7 +423,8 @@
           "overview": "The M.E. in Embedded System Technologies focuses on Microcontroller and Processor Architectures, Real-Time Operating Systems, and Embedded Programming. Students gain expertise in IoT System Design, VLSI for Embedded Systems, and Hardware-Software Co-Design. The curriculum also covers Automotive Electronics, Sensor Networks, and Smart Device Development.",
           "careers": [],
           "higherStudies": []
-        }
+        },
+        "qualifications": "Eligible B.E./B.Tech. qualifications: Electrical and Electronics Engineering / Electrical Engineering (including electrical specialisations); Electronics and Communication Engineering / Electronics Engineering (including electronics specialisations); Instrumentation Engineering / Instrumentation and Control Engineering; Computer Science and Engineering (including CSE specialisations); Software Engineering; Information Technology."
       },
       {
         "faculty": "POSTGRADUATE",
@@ -435,7 +438,8 @@
           "overview": "The M.E. in Engineering Design focuses on Product Design and Development, Computer-Aided Design, and Finite Element Analysis. Students gain expertise in Design Optimization, Mechanical Vibrations, and Advanced Materials. The curriculum also includes Additive Manufacturing, Simulation Tools, and Design for Manufacture for careers in design and R&D.",
           "careers": [],
           "higherStudies": []
-        }
+        },
+        "qualifications": "Eligible B.E./B.Tech. qualifications: Automobile Engineering / Automobile Technology / Automotive Engineering / Automotive Technology; Mechanical Engineering (including Mechanical and Automation Engineering and other mechanical specialisations); Manufacturing Engineering / Manufacturing Technology; Production Engineering / Production Technology; Industrial Engineering; Mechatronics / Mechatronics Engineering; Robotics and Automation / Robotic Process Automation / Automation and Robotics (including robotics specialisations); Marine Engineering; Aeronautical Engineering / Aerospace Engineering / Aerospace Technology (including related specialisations)."
       },
       {
         "faculty": "POSTGRADUATE",
@@ -449,7 +453,8 @@
           "overview": "The M.E. in Structural Engineering focuses on Advanced Structural Analysis, Design of Concrete and Steel Structures, and Earthquake-Resistant Design. Students gain expertise in Finite Element Methods, Prestressed Concrete, and Structural Dynamics. The curriculum also covers Bridge Engineering, Repair and Rehabilitation of Structures, and Sustainable Construction.",
           "careers": [],
           "higherStudies": []
-        }
+        },
+        "qualifications": "Eligible B.E./B.Tech. qualifications: Civil Engineering (including Civil and Structural Engineering and other civil engineering specialisations); Geo-Informatics / Geo-Informatics Engineering."
       },
       {
         "faculty": "Ph.D.",
@@ -466,7 +471,45 @@
           "higherStudies": []
         }
       }
-    ]
+    ],
+    "pgHighlight": {
+      "heading": "M.E. Admissions 2027–2028",
+      "stipendLabel": "Monthly stipend for eligible candidates",
+      "pdf": {
+        "driveId": "1w0eG497JxXT-YHsCrkfSy1m3gRKxHzmA",
+        "title": "M.E. Admissions 2027–2028",
+        "label": "Download M.E. Admissions & Stipend Details"
+      },
+      "hero": {
+        "title": "M.E. Admissions 2027–2028",
+        "text": "View details"
+      },
+      "section": null,
+      "faculty": "POSTGRADUATE",
+      "summary": "Monthly stipend ₹12,400, ₹10,000 or ₹8,000, eligibility and PDF",
+      "stipends": [
+        {
+          "amount": "₹12,400",
+          "label": "Category A – GATE",
+          "text": "Valid GATE score. Paid for 12 months a year."
+        },
+        {
+          "amount": "₹10,000",
+          "label": "Category B – CEETA-PG",
+          "text": "Non-GATE, CEETA-PG qualified, with UG CGPA 7.0 and above. Paid for 10 months a year."
+        },
+        {
+          "amount": "₹8,000",
+          "label": "Category C – Consortium Common Entrance Test",
+          "text": "Admitted through the test under the permitted admission procedure, with UG CGPA 7.0 and above. Paid for 10 months a year."
+        }
+      ],
+      "note": "For M.E. programmes. Each student is eligible for only one stipend category. Second-year stipend conditions are in the PDF.",
+      "eligibility": {
+        "heading": "Postgraduate eligibility – M.E.",
+        "text": "Candidates must have passed a recognised B.E./B.Tech. degree or equivalent in the relevant discipline, with a minimum of 50% aggregate marks (45% for eligible BC, BCM, MBC, SC, SCA and ST candidates belonging to Tamil Nadu), as per the applicable norms of Anna University, AICTE and the Directorate of Technical Education (DoTE)."
+      }
+    }
   },
   "steps": {
     "items": [
@@ -1925,7 +1968,8 @@
     "Dec 2026: \"/ PCB\" removed from the Founders Merit Scholarship cards at the user's request (PCM only).",
     "Dec 2026: Economic Scholarship back to 75% at the user's request (hero, concessions card, international why line).",
     "24 Dec 2026: NRI / OCI and Foreign Nationals fees from client sheet \"IN_NRI FINAL (1).xlsx\"; guidelines verbatim from \"NRI terms and cond (1).docx\".",
-    "24 Dec 2026: Founders Merit Scholarship renamed Chairman Merit Scholarship; course short forms written in full; four international student video testimonials added (user request)."
+    "24 Dec 2026: Founders Merit Scholarship renamed Chairman Merit Scholarship; course short forms written in full; four international student video testimonials added (user request).",
+    "28 Dec 2026: M.E. Admissions 2027–28 (client PDF): stipend row, eligible qualifications of the 5 M.E. programmes, PG eligibility card, banner link."
   ],
   "factsHeading": {
     "eyebrow": "Research",

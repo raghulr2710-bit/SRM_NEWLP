@@ -1606,7 +1606,7 @@
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
         "section": "POSTGRADUATE COURSES",
         "title": "M.Tech - Computer Science and Engineering",
-        "eligibility": "Eligibility Criteria - Four year Bachelor’s Degree in Engineering/ Mathematics or Statistics (except B.Tech -Biotechnology, Food Technology and its specialisations), (or) MCA (or) M.Sc (CSE / IT) (or) its equivalent with a minimum aggregate of 50%",
+        "eligibility": "B.E./B.Tech. in any stream, excluding Biotechnology and Food Technology (including their respective specialisations); a four-year bachelor’s degree in Mathematics; MCA; or M.Sc. in Computer Science and Engineering or Information Technology. Minimum aggregate: 50% marks or equivalent CGPA in the qualifying degree. Equivalent qualifications in the specified disciplines may be considered under SRMIST norms.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -1636,7 +1636,7 @@
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
         "section": "POSTGRADUATE COURSES",
         "title": "M.Tech - Artificial Intelligence and Machine Learning",
-        "eligibility": "Eligibility Criteria - Four year Bachelor’s Degree in Engineering/ Mathematics or Statistics (except B.Tech -Biotechnology, Food Technology and its specialisations), (or) MCA (or) M.Sc (CSE / IT) (or) its equivalent with a minimum aggregate of 50%",
+        "eligibility": "B.E./B.Tech. in any stream, excluding Biotechnology and Food Technology (including their respective specialisations); a four-year bachelor’s degree in Mathematics; MCA; or M.Sc. in Computer Science and Engineering or Information Technology. Minimum aggregate: 50% marks or equivalent CGPA in the qualifying degree. Equivalent qualifications in the specified disciplines may be considered under SRMIST norms.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -1666,7 +1666,7 @@
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
         "section": "POSTGRADUATE COURSES",
         "title": "M.Tech - Embedded Systems and VLSI Design",
-        "eligibility": "Eligibility Criteria - B.E / B.Tech. in EEE / ECE / CSE / IT / ICE / EIE (or) M.Sc. (Electronics / Applied Electronics) (or) M.Sc. (Physics – Specialisation in Electronics) (or) its equivalent degree in the above Disciplines with a minimum aggregate of 50%",
+        "eligibility": "B.E./B.Tech. in Electrical and Electronics, Electronics and Communication, Computer Science and Engineering, Information Technology, Electronics and Instrumentation or Applied Electronics; or M.Sc. in Electronics, Applied Electronics or Physics with specialisation in Electronics. Minimum aggregate: 50% marks or equivalent CGPA in the qualifying degree. Equivalent qualifications in the specified disciplines may be considered under SRMIST norms.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -1697,7 +1697,7 @@
         "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
         "section": "POSTGRADUATE COURSES",
         "title": "M.Tech - Biotechnology",
-        "eligibility": "Eligibility Criteria - B.E./B.Tech. in Chemical Engineering, Biotechnology, Bio-Chemical Engineering, Genetic Engineering, Bioinformatics, Bioprocess Engineering, Food Process Engineering, or B. Pharm. /B.Sc. Agri /M.Sc. in any branch of Life Sciences/Biotechnology (or) any equivalent degree in the above disciplines with a minimum aggregate of 50%.",
+        "eligibility": "B.E./B.Tech. in Chemical, Biotechnology, Biochemical, Genetic, Bioinformatics, Bioprocess or Food Process Engineering; B.Pharm.; B.Sc. Agriculture; or M.Sc. in any branch of Life Sciences or Biotechnology. Minimum aggregate: 50% marks or equivalent CGPA in the qualifying degree. Equivalent qualifications in the specified disciplines may be considered under SRMIST norms.",
         "lateralEntry": false,
         "partTime": false,
         "level": "PG",
@@ -4417,7 +4417,40 @@
           ]
         }
       }
-    ]
+    ],
+    "pgHighlight": {
+      "heading": "M.Tech. Admissions 2027–2028",
+      "stipendLabel": "Monthly stipend for eligible candidates",
+      "pdf": {
+        "driveId": "1CBCRln3_Dzx_1rhN7TZmaieqohCGW21i",
+        "title": "M.Tech. Admissions 2027–2028",
+        "label": "Download M.Tech. Admissions & Stipend Details"
+      },
+      "hero": {
+        "title": "M.Tech. Admissions 2027–2028",
+        "text": "View details"
+      },
+      "section": "POSTGRADUATE COURSES",
+      "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
+      "summary": "Monthly stipend ₹12,400 (GATE) or ₹10,000 (SRMJEEE PG), eligibility and PDF",
+      "stipends": [
+        {
+          "amount": "₹12,400",
+          "label": "Category A – GATE",
+          "text": "Valid GATE score. Paid for 12 months a year."
+        },
+        {
+          "amount": "₹10,000",
+          "label": "Category B – SRMJEEE (PG)",
+          "text": "Non-GATE, SRMJEEE (PG) qualified, with CGPA 7.0 and above. Paid for 10 months a year."
+        }
+      ],
+      "note": "For full-time M.Tech. programmes, subject to the approved stipend policy. Second-year stipend conditions are in the PDF.",
+      "eligibility": {
+        "heading": "Postgraduate eligibility – M.Tech.",
+        "text": "Candidates must hold a recognised qualifying degree in a discipline specified for the respective M.Tech. programme, or a qualification recognised as equivalent by SRMIST, with a minimum aggregate of 50% marks or equivalent CGPA, as prescribed by SRMIST."
+      }
+    }
   },
   "madeSimple": {
     "heading": "Made Simple",
@@ -5181,7 +5214,8 @@
     "Dec 2026: FLABS UG + BBA + Hotel Management diploma overview, career path (PDF 'placement opportunities' job roles) and higher studies from client PDF FLABS SRMIST_24_COURSES_MASTER_GUIDE; sector list (careers) kept. Lateral-entry profiles reuse the matching main B.Tech course profile, duration 3 years; no lateral fees published.",
     "Dec 2026: course overviews filled — reused from matching Ramapuram courses where the programme is the same, written new for the rest (allied health, VLSI, food tech, etc.). Lateral entry reuses the main course overview.",
     "Dec 2026: duration added from section headings / course titles (CET UG 4 yrs, PG 2 yrs, FLABS UG 3 yrs, BBA 3, MBA 2, allied health from title).",
-    "Client request (Dec 2026): fee tab names, fee menu and fee labels follow Ramapuram (\"Domestic / NRI / PIO / OCI\", \"Foreign Nationals\"). Labels only; no fee amount changed."
+    "Client request (Dec 2026): fee tab names, fee menu and fee labels follow Ramapuram (\"Domestic / NRI / PIO / OCI\", \"Foreign Nationals\"). Labels only; no fee amount changed.",
+    "28 Dec 2026: M.Tech. Admissions 2027–28 (client PDF): stipend row, eligibility of the 4 full-time M.Tech. programmes, PG eligibility card, banner link. Fees unchanged."
   ],
   "steps": {
     "items": [

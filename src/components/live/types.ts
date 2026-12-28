@@ -22,15 +22,17 @@ export interface LiveStat {
 /** Postgraduate admissions + stipend highlight with a PDF download (Ramapuram M.Tech.) */
 export interface PgHighlightData {
   /** course section (programmes.items[].section) the card sits on top of */
-  section: string;
+  section: string | null;
+  /** faculty tab that holds the section (needed when several faculties share a section name, or section is null) */
+  faculty?: string;
   heading: string;
   /** second line of the closed row */
   summary: string;
   stipendLabel: string;
   stipends: { amount: string; label: string; text: string }[];
   note: string;
-  /** public Google Drive file ("Anyone with the link"), opened in a popup */
-  pdf: { driveId: string; title: string; label: string };
+  /** public Google Drive file ("Anyone with the link"), opened in a popup; no button until driveId is set */
+  pdf: { driveId?: string; title: string; label: string };
   eligibility: { heading: string; text: string };
   hero: { title: string; text: string };
 }

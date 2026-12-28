@@ -11,6 +11,7 @@ export const PG_OPEN_EVENT = "pg-highlight:open";
 
 /** Button that opens the admissions PDF popup (view + download). */
 function PdfButton({ pdf, className = "" }: { pdf: PgHighlightData["pdf"]; className?: string }) {
+  if (!pdf.driveId) return null;
   return (
     <PdfPopupLink
       driveId={pdf.driveId}
@@ -23,7 +24,7 @@ function PdfButton({ pdf, className = "" }: { pdf: PgHighlightData["pdf"]; class
   );
 }
 
-/** Admissions + stipend row above the postgraduate programme cards (Ramapuram M.Tech.); same look as the Undergraduate Eligibility row. */
+/** Admissions + stipend row above the postgraduate programme cards (M.Tech. / M.E.); same look as the Undergraduate Eligibility row. */
 export function PgHighlightCard({ data }: { data: PgHighlightData }) {
   return (
     <details id={PG_ROW_ID} className="group mb-4 scroll-mt-28 overflow-hidden rounded-2xl border border-brand/15 bg-brand-soft/50">
@@ -39,7 +40,7 @@ export function PgHighlightCard({ data }: { data: PgHighlightData }) {
       </summary>
       <div className="border-t border-brand/10 bg-white px-5 py-5 text-sm leading-relaxed text-muted">
         <p className="font-semibold text-ink">{data.stipendLabel}</p>
-        <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+        <ul className={`mt-3 grid gap-3 ${data.stipends.length > 2 ? "md:grid-cols-3" : "sm:grid-cols-2"}`}>
           {data.stipends.map((s) => (
             <li key={s.amount} className="rounded-xl border border-line px-4 py-3">
               <p className="font-display text-xl font-semibold tabular-nums text-brand">{s.amount}</p>
@@ -55,15 +56,15 @@ export function PgHighlightCard({ data }: { data: PgHighlightData }) {
   );
 }
 
-/** Postgraduate eligibility block in the Eligibility section, with the PDF link. */
-export function PgEligibilityCard({ data }: { data: PgHighlightData }) {
+/** Postgraduate eligibility block in the Eligibility section, with the PDF link (wide: button beside the text on desktop). */
+export function PgEligibilityCard({ data, wide = false }: { data: PgHighlightData; wide?: boolean }) {
   return (
-    <article className="flex flex-1 flex-col gap-4 rounded-[var(--radius-card)] border border-line bg-surface-alt/60 p-5">
+    <article className={`flex flex-1 flex-col gap-4 ${wide ? "lg:flex-row lg:items-center lg:gap-8" : ""} rounded-[var(--radius-card)] border border-line bg-surface-alt/60 p-5`}>
       <div>
         <h3 className="font-display text-lg text-brand">{data.eligibility.heading}</h3>
         <p className="mt-2 text-sm leading-relaxed text-ink/85">{data.eligibility.text}</p>
       </div>
-      <PdfButton pdf={data.pdf} className="mt-auto w-full" />
+      <PdfButton pdf={data.pdf} className={wide ? "w-full lg:w-auto lg:shrink-0" : "mt-auto w-full"} />
     </article>
   );
 }
@@ -72,7 +73,7 @@ export function PgEligibilityCard({ data }: { data: PgHighlightData }) {
 export function PgHeroLink({ data }: { data: PgHighlightData }) {
   return (
     <a
-      href={`#${PG_ROW_ID}`}
+      href="#offer" // the row may sit in a closed tab, so the plain link goes to the Programmes section
       onClick={(e) => {
         e.preventDefault();
         window.dispatchEvent(new Event(PG_OPEN_EVENT));
