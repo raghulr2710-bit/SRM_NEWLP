@@ -161,7 +161,7 @@ export function LiveCourses({
   commonEligibility?: Record<string, { items: { label: string; text: string }[]; note?: string }>;
   /** compact cards: one small title size for all names, footer without grey band, button on the left */
   compactCards?: boolean;
-  lateral?: { eligibility: string; programmes: string[]; degreeLabel?: string; profiles?: Record<string, Pick<LiveCourse, "duration" | "fees" | "profile">> };
+  lateral?: { eligibility: string; programmes: string[]; degreeLabel?: string; durationNote?: string; profiles?: Record<string, Pick<LiveCourse, "duration" | "fees" | "profile">> };
   /** "Explore" toggle that opens the programme overview alone (eligibility only when there is no overview) */
   overviewOnly?: boolean;
   /** per-site fee labels (Ramapuram); the foreign label then carries "all-inclusive" itself */
@@ -192,7 +192,7 @@ export function LiveCourses({
 
   const base: LiveCourse[] =
     tab === LATERAL && lateral
-      ? lateral.programmes.map((t) => ({ faculty: LATERAL, section: LATERAL_SECTION, title: t, eligibility: lateral.eligibility, lateralEntry: true, partTime: false, level: "UG", degree: lateral.degreeLabel, ...lateral.profiles?.[t] }))
+      ? lateral.programmes.map((t) => ({ faculty: LATERAL, section: LATERAL_SECTION, title: t, eligibility: lateral.eligibility, lateralEntry: true, partTime: false, level: "UG", degree: lateral.degreeLabel, durationNote: lateral.durationNote, ...lateral.profiles?.[t] }))
       : items.filter((i) => i.faculty === tab);
   const pool = query ? items : base;
   const levels = ["All", ...new Set(pool.map(LEVEL_OF))].filter((l, i, a) => a.indexOf(l) === i);
@@ -465,6 +465,7 @@ export function LiveCourses({
                                   </span>
                                 )}
                                 {c.partTime && <span className="rounded-full bg-surface-alt px-2 py-0.5 text-xs font-semibold text-muted">Part time</span>}
+                                {/second shift/i.test(c.section ?? "") && <span className="rounded-full bg-surface-alt px-2 py-0.5 text-xs font-semibold text-muted">Second shift</span>}
                                 {c.isNew && <span className="rounded-full bg-[var(--hl)] px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-brand-ink">New</span>}
                               </div>
                               {/* closed card: duration top-right (full details show in the tiles when opened) */}

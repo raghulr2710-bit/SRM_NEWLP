@@ -9,8 +9,8 @@ import { institutionMetadata } from "@/lib/site";
 const display = Sora({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-trichy2-display", display: "swap" });
 const body = Inter({ subsets: ["latin"], variable: "--font-trichy2-body", display: "swap" });
 
-const title = "SRMIST Tiruchirappalli Admissions 2027 | Courses, Eligibility & Placements";
-const description = "Achieve career success at SRM Institute of Science and Technology, Tiruchirappalli. Courses and eligibility, rankings, placements and campus life – admissions open for 2027.";
+const title = "SRM Institute of Science and Technology, Tiruchirappalli Campus | Admissions 2027";
+const description = "Achieve career success at SRM Institute of Science and Technology, Tiruchirappalli Campus. Courses and eligibility, rankings, placements and campus life – admissions open for 2027.";
 const base = institutionMetadata(tiruchirappalli);
 export const metadata: Metadata = {
   ...base,

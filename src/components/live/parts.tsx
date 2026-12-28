@@ -52,7 +52,7 @@ export function Heading({ children, intro, eyebrow, Icon, light = false, wide = 
 }
 
 export function PromoHeading({ text }: { text: string }) {
-  const i = text.search(/#1\b|No\.\s?1\b/);
+  const i = text.search(/#1\b|No\.\s?1\b|Ranked \d+th\b/);
   return (
     <h2 className="type-h2 font-display text-balance text-ink">
       {i < 0 ? text : (

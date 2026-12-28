@@ -131,7 +131,7 @@
         "body": "UI GreenMetric"
       },
       {
-        "title": "4th – Private / Self-financed",
+        "title": "4th – Private / Self-financed (ARIIA 2021)",
         "text": "SRMIST is ranked 4th among private and self-financed institutions in ARIIA 2021 (Atal Ranking of Institutions on Innovation Achievements), after placing 2nd in 2020 and 3rd in 2019.",
         "badge": {
           "src": "/assets/tiruchirappalli/accreditation/ariia.png",
@@ -142,7 +142,7 @@
         "body": "ARIIA"
       },
       {
-        "title": "753rd in the World",
+        "title": "753rd in the World (SCImago 2021)",
         "text": "SRMIST is ranked 753rd in the world and 70th in India in the SCImago Institutions Rankings 2021 – 401 in Research, 515 in Innovation and 237 in Societal impact.",
         "badge": {
           "src": "/assets/tiruchirappalli/accreditation/scimago-institutions-rankings.png",
@@ -155,8 +155,8 @@
     ]
   },
   "promo": {
-    "heading": "Join the Premier Institution Ranked as the #1 University in India",
-    "text": "Experience the best in placements alongside academic excellence. SRM IST, Tiruchirappalli is a place for learning, discovery, innovation, expression, and discourse.",
+    "heading": "Join the Premier Institution Ranked 11th among Universities in India (NIRF 2025)",
+    "text": "Experience the best in placements alongside academic excellence. SRM Institute of Science and Technology, Tiruchirappalli Campus is a place for learning, discovery, innovation, expression, and discourse.",
     "videoUrl": "https://www.youtube.com/embed/CFXUxcX2BM0"
   },
   "stats1": [
@@ -176,26 +176,26 @@
   "stats2": [
     {
       "value": "950+",
-      "label": "International Students"
+      "label": "International Students (SRMIST, university-wide)"
     },
     {
       "value": "3200+",
-      "label": "Faculty"
+      "label": "Faculty (SRMIST, university-wide)"
     },
     {
       "value": "200+",
-      "label": "Research Labs"
+      "label": "Research Labs (SRMIST, university-wide)"
     }
   ],
   "facts": [
     {
       "value": "1985",
-      "label": "Established",
+      "label": "SRMIST established (university)",
       "icon": "Calendar"
     },
     {
       "value": "52,000+",
-      "label": "Students",
+      "label": "Students (SRMIST, university-wide)",
       "icon": "Users"
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "value": "17",
-      "label": "Institution",
+      "label": "Institutions",
       "icon": "Building2"
     },
     {
@@ -328,9 +328,13 @@
     "heading": "Courses We Offer",
     "ugEligibility": {
       "faculty": "COLLEGE OF ENGINEERING & TECHNOLOGY",
-      "heading": "QUALIFYING EXAMINATION",
-      "text": [],
-      "qualifyingExamination": "Applicant should have passed in Higher secondary examination (10, +2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate ( 3 subjects) in Physics (mandatory), Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India, CBSE, ISCE, Matriculation, IB or NIOS",
+      "heading": "Undergraduate Eligibility – B.Tech",
+      "text": [
+        "Age: Applicants should have attained 16 years and 6 months as of 31 July of the calendar year in which the Class XII board examination is held.",
+        "Admission route: SRM Joint Engineering Entrance Examination, SRMJEEE 2027 (UG). Phase I: 17–18 April 2027, apply by 2 April 2027. Phase II: 19–20 June 2027, apply by 4 June 2027. Application fee: ₹1,400 per phase.",
+        "International applicants follow the separate international admission route."
+      ],
+      "qualifyingExamination": "Applicant should have passed in Higher Secondary examination (10+2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate ( 3 subjects) in Physics (mandatory), Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India, CBSE, ISCE, Matriculation, IB or NIOS",
       "note": "For B.Tech Programs offered by the Department of Biotechnology, Department of Genetic Engineering and Department of Biomedical Engineering – Minimum 60% aggregate in PCM / PMB/PCB/PCB or Z (Botany or Zoology). Students who have not studied Mathematics as one of the major subjects in +2 must undertake an additional 4 credit courses in Mathematics during the First Year of B.Tech. Students who have completed +2 under NIOS must have completed the 10th standard from regular schooling or vice-versa. Students who have not studied Chemistry should undergo a bridge course in Chemistry in the first year."
     },
     "flabsUgNote": "* Students can choose to add a 4th year to their education to obtain a B.A (Honors.) / B.Sc (Honors.) / B.C.A (Honors.) / B.Com (Honors.) degree in accordance with NEP regulations.",
@@ -340,29 +344,29 @@
         "B.Tech - Artificial Intelligence",
         "B.Tech - Biomedical Engineering",
         "B.Tech - Biotechnology",
-        "B.Tech - Biotechnology w/s in Food Technology",
+        "B.Tech - Biotechnology with specialization in Food Technology",
         "B.Tech - Computer Science and Engineering",
-        "B.Tech - Computer Science and Engineering w/s in Artificial Intelligence and Machine Learning",
-        "B.Tech - Computer Science and Engineering w/s in Big Data Analytics",
-        "B.Tech - Computer Science and Engineering w/s in Block Chain Technology",
-        "B.Tech - Computer Science and Business system (TCS)",
-        "B.Tech - Computer Science and Engineering w/s in Cyber Security",
+        "B.Tech - Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning",
+        "B.Tech - Computer Science and Engineering with specialization in Big Data Analytics",
+        "B.Tech - Computer Science and Engineering with specialization in Block Chain Technology",
+        "B.Tech - Computer Science and Business Systems (TCS)",
+        "B.Tech - Computer Science and Engineering with specialization in Cyber Security",
         "B.Tech - Computer Science and Engineering (Data Science)",
-        "B.Tech - Computer Science and Engineering w/s in Medical Engineering",
-        "B.Tech - Computer Science and Engineering w/s in Internet of Things",
+        "B.Tech - Computer Science and Engineering with specialization in Medical Engineering",
+        "B.Tech - Computer Science and Engineering with specialization in Internet of Things",
         "B.Tech - Electronics and Communication Engineering",
-        "B.Tech - Electronics and Communication Engineering w/s in Data Science",
+        "B.Tech - Electronics and Communication Engineering with specialization in Data Science",
         "B.Tech - Electrical and Electronics Engineering",
         "B.Tech - Information Technology",
         "B.Tech - Mechanical Engineering",
-        "B.Tech - Artificial intelligence and future technologies",
-        "B.Tech - Software product engineering"
+        "B.Tech - Artificial Intelligence and Future Technologies",
+        "B.Tech - Software Product Engineering"
       ],
       "profiles": {
         "B.Tech - Artificial Intelligence": {
           "duration": "3 years",
           "profile": {
-            "overview": "B.Tech. in Artificial Intelligence, or Bachelor of Technology in Artificial Intelligence, is a four-year engineering undergraduate degree programme. Artificial Intelligence’s major purpose is to develop an inference engine and knowledge-based systems to solve problems as an expert. Students are taught various computer science languages through which they can communicate with computer machines for the above purposes. The B.Tech. in Artificial Intelligence is aimed at helping students get a strong foundation in Computer Science and artificial intelligence in the first two years of courses. The development of intelligent machines as AI products, intelligent software as computer software, or applications using a combination of machine learning and artificial intelligence techniques will be covered in the next two years of courses.",
+            "overview": "B.Tech. in Artificial Intelligence, or Bachelor of Technology in Artificial Intelligence, is a four-year engineering undergraduate degree programme. Lateral-entry students join directly in Year 2 and complete the remaining 3 years. Artificial Intelligence’s major purpose is to develop an inference engine and knowledge-based systems to solve problems as an expert. Students are taught various computer science languages through which they can communicate with computer machines for the above purposes. The B.Tech. in Artificial Intelligence is aimed at helping students get a strong foundation in Computer Science and artificial intelligence in the first two years of courses. The development of intelligent machines as AI products, intelligent software as computer software, or applications using a combination of machine learning and artificial intelligence techniques will be covered in the next two years of courses.",
             "careerPath": [
               "AI Engineer",
               "Machine Learning Engineer",
@@ -428,7 +432,7 @@
             ]
           }
         },
-        "B.Tech - Biotechnology w/s in Food Technology": {
+        "B.Tech - Biotechnology with specialization in Food Technology": {
           "duration": "3 years",
           "profile": {
             "overview": "The B.Tech in Biotechnology with specialization in Food Technology combines core biotechnology with the science of food processing, preservation, quality and safety. Students learn microbiology, biochemistry, bioprocess engineering, food chemistry, food packaging and quality control, with hands-on laboratory training. The programme prepares graduates for careers in food and beverage industries, biotech companies, quality assurance and research.",
@@ -474,7 +478,7 @@
             ]
           }
         },
-        "B.Tech - Computer Science and Engineering w/s in Artificial Intelligence and Machine Learning": {
+        "B.Tech - Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning": {
           "duration": "3 years",
           "profile": {
             "overview": "Artificial intelligence (AI) is the simulation of human intelligence in robots that have been trained to think and act like humans. The phrase can also refer to any machine that demonstrates human-like characteristics like learning and problem-solving. Artificial intelligence’s finest feature is its ability to reason and take actions that have the best possibility of reaching a certain goal. Machine learning is a subset of artificial intelligence that relates to the concept of computer programs learning from and adapting to new data without the assistance of humans. Deep learning algorithms allow for this autonomous learning by absorbing large volumes of unstructured data, including text, photos, and video. After two decades of Google, social media, and widespread smartphone use, Artificial Intelligence (AI) will be the next Big Thing in technology transformation. Artificial intelligence has found a particular place in people’s homes and daily lives as Smart Home Assistants and smart cities. Artificial intelligence and machine learning are becoming increasingly important in fields such as health care, agriculture, manufacturing, and defense. Amazon Echo and Google Home are popular smart home devices that allow you to perform a range of tasks simply by speaking to them.",
@@ -497,7 +501,7 @@
             ]
           }
         },
-        "B.Tech - Computer Science and Engineering w/s in Big Data Analytics": {
+        "B.Tech - Computer Science and Engineering with specialization in Big Data Analytics": {
           "duration": "3 years",
           "profile": {
             "overview": "Big Data Analytics is a lucrative and endless cradle of business and informational insight that is eventually directed towards operational excellence in almost all industries and organizations. Harnessing big data technology would allow enterprises to exercise great profits and acquire a competitive edge by excavating voluminous data through modern architectures and technologies. The department offers a B.Tech. in CSE with a specialization in Big Data Analytics to equip students with knowledge and skills in cutting-edge technologies that are embraced by industries. The students are trained in data management, data mining, storage technologies, predictive analytics, machine learning, and deep learning to hone their skillset in big data.",
@@ -520,7 +524,7 @@
             ]
           }
         },
-        "B.Tech - Computer Science and Engineering w/s in Block Chain Technology": {
+        "B.Tech - Computer Science and Engineering with specialization in Block Chain Technology": {
           "duration": "3 years",
           "profile": {
             "overview": "The B.Tech in Computer Science and Engineering with specialization in Block Chain Technology combines core computer science with distributed ledger technology. Students learn programming, data structures, networks and security along with cryptography, consensus mechanisms, smart contracts, decentralised applications and blockchain platforms. The programme prepares graduates to build secure, transparent systems for finance, supply chain, healthcare and governance.",
@@ -543,7 +547,7 @@
             ]
           }
         },
-        "B.Tech - Computer Science and Business system (TCS)": {
+        "B.Tech - Computer Science and Business Systems (TCS)": {
           "duration": "3 years",
           "profile": {
             "overview": "Computer Science and Business Systems (CSBS) attracts many aspirants as the course emphasizes computation, design, and deployment of programming languages, program design, hardware, software, and problem solving skills, with special mention of managerial skills. This course teaches the students to leverage the services and software to transform the raw data into tangible business decisions. The department offers a B.Tech. in Computer Science and Business Systems to develop professionally competent engineers with good business insights. This is an overwhelming career option for today’s technologists.",
@@ -566,10 +570,10 @@
             ]
           }
         },
-        "B.Tech - Computer Science and Engineering w/s in Cyber Security": {
+        "B.Tech - Computer Science and Engineering with specialization in Cyber Security": {
           "duration": "3 years",
           "profile": {
-            "overview": "In today’s digital age, where technology is transforming every aspect of our lives, the need for skilled professionals who can protect our online systems and networks from cyber threats has become paramount. Our program is designed to equip students with the knowledge and skills required to tackle the ever-evolving challenges of cybersecurity. The B.Tech. program in Computer Science and Engineering with Specialization in Cybersecurity is a four-year undergraduate program aimed at providing students with a strong foundation in computer science principles while focusing on the specialized field of cybersecurity. The curriculum has been carefully crafted to blend theoretical knowledge with practical skills, ensuring that students gain a deep understanding of the underlying concepts and are capable of applying them in real-world scenarios.",
+            "overview": "In today’s digital age, where technology is transforming every aspect of our lives, the need for skilled professionals who can protect our online systems and networks from cyber threats has become paramount. Our program is designed to equip students with the knowledge and skills required to tackle the ever-evolving challenges of cybersecurity. The B.Tech. program in Computer Science and Engineering with Specialization in Cybersecurity is a four-year undergraduate program (lateral-entry students join directly in Year 2 and complete the remaining 3 years) aimed at providing students with a strong foundation in computer science principles while focusing on the specialized field of cybersecurity. The curriculum has been carefully crafted to blend theoretical knowledge with practical skills, ensuring that students gain a deep understanding of the underlying concepts and are capable of applying them in real-world scenarios.",
             "careerPath": [
               "Cybersecurity Analyst",
               "Security Engineer",
@@ -613,7 +617,7 @@
             ]
           }
         },
-        "B.Tech - Computer Science and Engineering w/s in Medical Engineering": {
+        "B.Tech - Computer Science and Engineering with specialization in Medical Engineering": {
           "duration": "3 years",
           "profile": {
             "overview": "The B.Tech in Computer Science and Engineering with specialization in Medical Engineering brings together computing and healthcare technology. Along with core computer science, students learn medical imaging, biomedical signal processing, health informatics, AI in healthcare and medical device software. The programme prepares graduates to develop digital solutions for hospitals, diagnostics and the health-tech industry.",
@@ -636,7 +640,7 @@
             ]
           }
         },
-        "B.Tech - Computer Science and Engineering w/s in Internet of Things": {
+        "B.Tech - Computer Science and Engineering with specialization in Internet of Things": {
           "duration": "3 years",
           "profile": {
             "overview": "Smart City and Automation is the latest buzz world in every part of Universe. It all started with Industrial environment towards monitoring and control action like SCADA. Now with the development of Wireless Sensors, it has become easy to monitor the environment and communicate the data for quick action. The future of IoT has the potential to be limitless. Advances to the industrial internet will be accelerated through increased network agility, integrated artificial intelligence (AI) and the capacity to deploy, automate, orchestrate and secure diverse use cases at hyperscale. We in Department of Networking and Communications have started offering B. Tech in Computer Science and Engineering with specialization in IoT, from the year 2018. This Programme been offered with idea of educating the students with basic knowledge on IoT architecture, IoT Protocols, Wireless Networking, Edge/Fog Computing, Machine Learning with theoretical and practical experience.",
@@ -685,7 +689,7 @@
             ]
           }
         },
-        "B.Tech - Electronics and Communication Engineering w/s in Data Science": {
+        "B.Tech - Electronics and Communication Engineering with specialization in Data Science": {
           "duration": "3 years",
           "profile": {
             "overview": "There is an increasing demand of capturing, analyzing, and synthesizing large amount of data sets in a number of application domains such as new scientific discoveries, business applications, policy making, and healthcare etc. As a result, the study of Electronics and Communication Engineering with Specialization in Data science has become essential to cater to the growing need for professionals and researchers to deal with the future challenges. The curriculum of the program focuses on exposing the students to the essentials of applied statistics, applied mathematics, essential electronics and computer science required in the context of data science and its applications with strong emphasis on having hands-on experience with real-world problems.",
@@ -777,7 +781,7 @@
             ]
           }
         },
-        "B.Tech - Artificial intelligence and future technologies": {
+        "B.Tech - Artificial Intelligence and Future Technologies": {
           "duration": "3 years",
           "profile": {
             "overview": "The B.Tech in Artificial Intelligence and Future Technologies programme prepares students for the next wave of technology. Along with a strong foundation in computer science, mathematics and programming, it covers machine learning, deep learning, generative AI, robotics, the Internet of Things, cloud computing and emerging areas such as quantum and immersive technologies. Project-based learning helps students build intelligent solutions for industry and society.",
@@ -800,7 +804,7 @@
             ]
           }
         },
-        "B.Tech - Software product engineering": {
+        "B.Tech - Software Product Engineering": {
           "duration": "3 years",
           "profile": {
             "overview": "The B.Tech in Software Product Engineering programme trains students to design, build and manage software products from idea to release. It covers programming, software architecture, full-stack and cloud development, DevOps, testing, user experience and product management, with industry projects and agile practices. Graduates are prepared for roles in product companies, startups and software services.",
@@ -823,7 +827,8 @@
             ]
           }
         }
-      }
+      },
+      "durationNote": "Four-year B.Tech degree with admission directly into Year 2: 3 years of remaining study."
     },
     "items": [
       {
@@ -1729,7 +1734,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Commerce (General)",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1766,7 +1771,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Information Systems and Management",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Any Group. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Any Group. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1796,7 +1801,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Accounting & Finance",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1833,7 +1838,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* (Honours) & Logistics",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1868,7 +1873,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Business Analytics",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1899,7 +1904,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* International Accounting and Finance",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1934,7 +1939,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Banking, Financial Services and Insurance (BFSI)",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -1972,7 +1977,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Com* Computer Applications",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2010,7 +2015,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.A* English",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "Eligibility Criteria - A pass in Higher Secondary (10+2) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2050,7 +2055,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.A* Journalism and Mass Communication",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "Eligibility Criteria - A pass in Higher Secondary (10+2) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2089,7 +2094,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "BCA* Data Science",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2123,7 +2128,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "BCA* Computer Applications",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2159,7 +2164,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Computer Science",
-        "eligibility": "Eligibility Criteria - 11 + 2 (Higher Secondary) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2189,7 +2194,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Computer Science with specialization in Cyber Security",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - A pass in Higher Secondary (10+2) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2220,7 +2225,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Computer Science with specialization in Artificial Intelligence & Machine Learning",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - A pass in Higher Secondary (10+2) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2251,7 +2256,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Computer Science with specialization in Agentic AI",
-        "eligibility": "Eligibility Criteria - 11 + 2 (Higher Secondary) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2291,7 +2296,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Visual Communication",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) Any group (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - A pass in Higher Secondary (10+2) Any group (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2322,7 +2327,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Visual Communication & Artificial Intelligence",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) Any group (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - A pass in Higher Secondary (10+2) Any group (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2362,7 +2367,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Psychology",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2397,7 +2402,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Artificial Intelligence and Animation",
-        "eligibility": "Eligibility Criteria - A pass in 10 + 2 (Higher Secondary) with a minimum aggregate of 50% (or Diploma in Engineering) with Computer Science / Mathematics / IT / Visual Arts.",
+        "eligibility": "Eligibility Criteria - A pass in Higher Secondary (10+2) with a minimum aggregate of 50% (or Diploma in Engineering) with Computer Science / Mathematics / IT / Visual Arts.",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2437,7 +2442,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Hotel and Hospitality Administration",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) Any Group. (Minimum aggregate of 35%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) Any Group. (Minimum aggregate of 35%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2467,7 +2472,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES",
         "title": "B.Sc* Fintech",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) Any Group. (Minimum aggregate of 35%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) Any Group. (Minimum aggregate of 35%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2504,7 +2509,7 @@
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES",
-        "title": "M.Sc Computer Science W/S in Cybersecurity",
+        "title": "M.Sc Computer Science with specialization in Cybersecurity",
         "eligibility": "Eligibility Criteria - 1. A pass in B.Sc Computer Science / BCA / B.Sc IT / B.Sc Mathematics / B.Sc Statistics/ B.Sc Physics/ B.Sc Electronics / B.Voc Data Science and Analytics/ B.Sc Computer System and Design/ B.Sc Triple major subjects with Computer Science as one of the Major subjects / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU\n2. A minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
@@ -2534,7 +2539,7 @@
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES",
-        "title": "M.Sc Computer Science W/S in Artificial Intelligence and Machine Learning",
+        "title": "M.Sc Computer Science with specialization in Artificial Intelligence and Machine Learning",
         "eligibility": "Eligibility Criteria - 1. A pass in B.Sc Computer Science / BCA / B.Sc IT / B.Sc Mathematics / B.Sc Statistics/ B.Sc Physics/ B.Sc Electronics / B.Voc Data Science and Analytics/ B.Sc Computer System and Design/ B.Sc Triple major subjects with Computer Science as one of the Major subjects / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU\n2. A minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
@@ -2564,7 +2569,7 @@
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES",
-        "title": "M.Sc Computer Science W/S in Full Stack Development",
+        "title": "M.Sc Computer Science with specialization in Full Stack Development",
         "eligibility": "Eligibility Criteria - 1. A pass in B.Sc Computer Science / BCA / B.Sc IT / B.Sc Mathematics / B.Sc Statistics/ B.Sc Physics/ B.Sc Electronics / B.Voc Data Science and Analytics/ B.Sc Computer System and Design/ B.Sc Triple major subjects with Computer Science as one of the Major subjects / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU\n2. A minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
@@ -2776,7 +2781,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "SECOND SHIFT UNDERGRADUATE COURSES",
         "title": "B.Com* Accounting & Finance",
-        "eligibility": "Eligibility Criteria - 10 + 2 (Higher Secondary) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Commerce, Accountancy. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2812,7 +2817,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "SECOND SHIFT UNDERGRADUATE COURSES",
         "title": "B.Sc* Computer Science",
-        "eligibility": "Eligibility Criteria - 11 + 2 (Higher Secondary) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2841,7 +2846,7 @@
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "SECOND SHIFT UNDERGRADUATE COURSES",
         "title": "B.Sc* Computer Science with specialization in Agentic AI",
-        "eligibility": "Eligibility Criteria - 11 + 2 (Higher Secondary) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
+        "eligibility": "Eligibility Criteria - Higher Secondary (10+2) with Mathematics mandatory or Computer Science with Mathematics. (Minimum Aggregate of 50%)",
         "lateralEntry": false,
         "partTime": false,
         "level": "UG",
@@ -2878,7 +2883,7 @@
       {
         "faculty": "FLABS (formerly Faculty of Science and Humanities)",
         "section": "SECOND SHIFT POSTGRADUATE COURSES",
-        "title": "M.Sc Computer Science W/S in Artificial Intelligence and Machine Learning",
+        "title": "M.Sc Computer Science with specialization in Artificial Intelligence and Machine Learning",
         "eligibility": "Eligibility Criteria - 1. A pass in B.Sc Computer Science / BCA / B.Sc IT / B.Sc Mathematics / B.Sc Statistics/ B.Sc Physics/ B.Sc Electronics / B.Voc Data Science and Analytics/ B.Sc Computer System and Design/ B.Sc Triple major subjects with Computer Science as one of the Major subjects / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU\n2. A minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
@@ -3095,7 +3100,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "B.Sc. Cardiac Care Technology 4 Years(3 Years + 1 Year Internship)",
+        "title": "B.Sc. Cardiac Care Technology 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology, provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to determine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3126,7 +3131,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "B.Sc. Cardio Perfusion Technology 4 Years(3 Years + 1 Year Internship)",
+        "title": "B.Sc. Cardio Perfusion Technology 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60% marks in Physics, Chemistry and Biology/ Botany + Zoology/ Biotechnology, provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3157,7 +3162,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Medical Radiology and Imaging Technology 4 Years(3 Years + 1 Year Internship)",
+        "title": "Bachelor of Medical Radiology and Imaging Technology 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3188,7 +3193,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Medical Laboratory Science 4Years(3 Years + 1 Year Internship)",
+        "title": "Bachelor of Medical Laboratory Science 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council..",
         "lateralEntry": false,
         "partTime": false,
@@ -3220,7 +3225,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Anaesthesia and Operation Theatre Technology 4Years(3 Years + 1 Year Internship)",
+        "title": "Bachelor of Anaesthesia and Operation Theatre Technology 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology, provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3251,7 +3256,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Physician Associates 4Years(3 Years + 1 Year Internship)",
+        "title": "Bachelor of Physician Associates 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology / Biotechnology, provided the candidate has passed in a Biotechnology, provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology / Biotechnology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3283,7 +3288,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Dialysis Therapy Technology 4Years(3 Years + 1 Year Internship)",
+        "title": "Bachelor of Dialysis Therapy Technology 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Candidate shall be completed the age of 17 years on or before 31st December of the year of admission to the course.\nThe Maximum age limit for admission is 30 years on or before 31st December of the year of admission to the course.\nHe/She has passed the H.S.C / (10+2) or equivalent Examination from a recognized board / University in India with Minimum aggregate of 60 % Marks in Physics, Chemistry and Biology/ Botany + Zoology provided the candidate has passed in each subject separately.\nCandidate who have studied abroad and have passed the equivalent qualification as determined by the association of Indian Universites as per the guidelines to dertermine the eligibility and must have passed in the subjects Physics, Chemistry and Biology / Botany + Zoology and English up to 12th standard level.\nThe qualifying Examinations passed by FN/PIO/CIWGC Students should be considered equivalent to Eligibility Examinations by the Association of Indian Universities / Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3314,7 +3319,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "B.Sc. Critical Care Technology 4Years(3 Years + 1 Year Internship)",
+        "title": "B.Sc. Critical Care Technology 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Age: Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of the year of Admission\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology from a recognized Board/University in India\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association",
         "lateralEntry": false,
         "partTime": false,
@@ -3376,7 +3381,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Emergency Medical Technologist (Paramedics) 4Years(3 Years + 1 Year Internship)",
+        "title": "Bachelor of Emergency Medical Technologist (Paramedics) 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Age: Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of year of Admission.\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology has passed in each subject Separately.\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB.\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian Universities/ Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3407,7 +3412,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Nutrition and Dietetics (Honours) 4Years(includes 6 Months Internship)",
+        "title": "Bachelor of Nutrition and Dietetics (Honours) 4 Years (includes 6 Months Internship)",
         "eligibility": "Eligibility Criteria - Age: Minimum age limit is 17 years and the maximum age limit is 30 years on or before 31st December of the year of Admission\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry and Biology / Botany & Zoology / Biotechnology / Nutrition / Home Science from a recognized Board/University in India\nPercentage of Marks : Minimum 50 % aggregate of marks in Physics, Chemistry and Biology/Botany & Zoology/ Biotechnology/Nutrition/Home Science\nCandidates who studied abroad should possess equivalent qualifications as determined by the Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian University as per the guidelines/ Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3438,7 +3443,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Respiratory Technology 4Years(3 Years + 1 Year Internship)",
+        "title": "Bachelor of Respiratory Technology 4 Years (3 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - Age: Minimum age limit is 17 years and maximum age limit is 30 years on or before 31st December of year of Admission\nQualification: HSC / 10+2 / Plus two or equivalent with English, Physics, Chemistry, Biology / Botany & Zoology / Biotechnology\nPercentage of Marks : Minimum 50 % aggregate of marks in PCB\nCandidates who studied abroad should possess equivalent qualification as determined by Association of Indian Universities. The qualifying examination passed by FN/PIO/CIWGC students should be considered equivalent to eligibility examination by the Association of Indian Universities/Academic Council.",
         "lateralEntry": false,
         "partTime": false,
@@ -3501,7 +3506,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "UNDERGRADUATE COURSES",
-        "title": "Bachelor of Physiotherapy5 Years (4 Years + 1 Year Internship)",
+        "title": "Bachelor of Physiotherapy 5 Years (4 Years + 1 Year Internship)",
         "eligibility": "Eligibility Criteria - 1. He/she must have passed the Higher Secondary (10+2) or equivalent examination by recognised any Indian board or a duly constituted Board or National Open School with pass marks with minimum 50% in aggregate of physics, chemistry and biology (botany & zoology),\n2. No candidate will be admitted on any ground unless he/she has appeared in the NEET examination.\n3. Admission to Bachelor of Physiotherapy program shall be made on the basis of NEET examination (with no cut-off marks or cut-off percentile for application) of the academic year of the admission. Eligibility (minimum 50% with physics, chemistry and biology) and merit list based on 10+2 passing marks.\n4. Candidates who have studied abroad and have passed the equivalent qualification as determined by the Association of Indian Universities and Equivalence Committee of the NCAHP, and must fulfil the criteria as per points 1-3 above.\n5. He/she should have attained the age of 17 years as on - current year, as on the date of admission.\n6. He/she has to furnish at the time of submission of application form, a certificate of Physical fitness from an Authorized Medical Attendant to ascertain that the candidate does not have any physical disability as per the guideline mentioned below.\n7. Guidelines regarding admission of students with “Specified Disabilities” under the Rights of Persons with Disabilities Act, 2016 with respect to admission in BPT Course",
         "lateralEntry": false,
         "partTime": false,
@@ -3657,7 +3662,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
-        "title": "M.P.T in NeuroScience 2 Years",
+        "title": "M.P.T in Neuroscience 2 Years",
         "eligibility": "Eligibility\n1. Candidate must have passed the Bachelor of Physiotherapy on regular mode from the recognized University with passmarks (50%). Admissions on the basis of entrance examination by the respective University. Post graduate entrance criteria requires to be compulsory registered member of NCAHP\n2. He/she has to furnish at the time of submission of application form, a certificate of physical fitness from a registered medical practitioner and two references from persons other than relatives testifying to satisfactory general character.\n3. Admission to Masters of Physiotherapy course shall be made on the basis of eligibility and an entrance test to be conducted for the purpose at the State/ University level. No candidate will be admitted on any ground unless he/she has appeared in the admission test and interview.\na) Entrance test, to be conducted by the university/State government as per the syllabus.\nb) Successful candidates based on written test will be called for the interview and shall have to face an interview board. The board will include the Head of the Department of Physiotherapy (Chairman of the Board) and other members as per the policy of institute/ university, whose recommendations shall be final for the selection of the students.\nc) During subsequent counselling (s) the seat will be allotted as per the merit of the candidate depending on the availability of seats on that particular day.\nd) Candidate who fails to attend the Medical Examination/ Physical fitness on the notified date(s) will forfeit the claim for admission.",
         "lateralEntry": false,
         "partTime": false,
@@ -4025,7 +4030,7 @@
       {
         "faculty": "MEDICINE AND ALLIED HEALTH SCIENCES",
         "section": "POSTGRADUATE COURSES",
-        "title": "Master of Medical Laboratory Sciences(M.MLS) 2 Years",
+        "title": "Master of Medical Laboratory Sciences (M.MLS) 2 Years",
         "eligibility": "Eligibility\nCandidate shall have passed a B.Sc. Medical Laboratory technology from a UGC recognized University.\nMedium of Education: English.\nMinimum 50% aggregate of marks or CGPA of 5.0 in qualifying examination.\nAge: Minimum age limit is 21 years on or before 31st December of year of Admission.\nIn case of students from foreign Universities, they should have qualifications recognized as equivalent to an Undergraduate degree.\nCandidates have to fulfill the medical standards required for admission as set out by the admission committee.",
         "lateralEntry": false,
         "partTime": false,
@@ -4626,7 +4631,7 @@
     ]
   },
   "placements": {
-    "heading": "Placements at SRM IST Tiruchirappalli",
+    "heading": "Placements at SRM Institute of Science and Technology, Tiruchirappalli Campus",
     "cards": [
       {
         "title": "Outstanding Placement Record",
@@ -5071,7 +5076,7 @@
       }
     ]
   },
-  "ctaHeading": "Join the Premier Institution Ranked as the #1 University in India",
+  "ctaHeading": "Join the Premier Institution Ranked 11th among Universities in India (NIRF 2025)",
   "campus": {
     "heading": "A Campus That You Will Love",
     "items": [
@@ -5146,7 +5151,15 @@
     "items": [
       {
         "q": "What is the eligibility for B.Tech?",
-        "a": "Applicant should have passed in Higher secondary examination (10, +2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate ( 3 subjects) in Physics (mandatory), Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India, CBSE, ISCE, Matriculation, IB or NIOS"
+        "a": "Applicant should have passed in Higher Secondary examination (10+2 pattern) or appearing in Higher Secondary examination in the current academic year with a minimum of 60% aggregate ( 3 subjects) in Physics (mandatory), Mathematics (mandatory) and at least one of Chemistry / Biotechnology / Biology / Computer Science / Information Technology / Informatics Practices / Engineering Graphics / Botany and (or) Zoology as major subjects in regular subjects in regular stream from any board within India, CBSE, ISCE, Matriculation, IB or NIOS"
+      },
+      {
+        "q": "How do I apply for B.Tech through SRMJEEE 2027?",
+        "a": "Phase I: examination on 17–18 April 2027, last date to apply 2 April 2027.\nPhase II: examination on 19–20 June 2027, last date to apply 4 June 2027.\nThe application fee is ₹1,400 for each phase. You can appear in either phase or both. International applicants follow the separate international admission route.",
+        "link": {
+          "label": "Official SRMJEEE 2027 FAQ (PDF)",
+          "href": "https://webstor.srmist.edu.in/web_assets/downloads/2027/srmjeee-2027-faqs.pdf"
+        }
       },
       {
         "q": "Is lateral entry available for B.Tech?",
@@ -5215,15 +5228,19 @@
     "Dec 2026: course overviews filled — reused from matching Ramapuram courses where the programme is the same, written new for the rest (allied health, VLSI, food tech, etc.). Lateral entry reuses the main course overview.",
     "Dec 2026: duration added from section headings / course titles (CET UG 4 yrs, PG 2 yrs, FLABS UG 3 yrs, BBA 3, MBA 2, allied health from title).",
     "Client request (Dec 2026): fee tab names, fee menu and fee labels follow Ramapuram (\"Domestic / NRI / PIO / OCI\", \"Foreign Nationals\"). Labels only; no fee amount changed.",
-    "28 Dec 2026: M.Tech. Admissions 2027–28 (client PDF): stipend row, eligibility of the 4 full-time M.Tech. programmes, PG eligibility card, banner link. Fees unchanged."
+    "28 Dec 2026: M.Tech. Admissions 2027–28 (client PDF): stipend row, eligibility of the 4 full-time M.Tech. programmes, PG eligibility card, banner link. Fees unchanged.",
+    "28 Dec 2026: client \"Website Correction Instructions 2027-28\" PDF: refs 1, 2, 10, 13, 16 (benefit cards), 21, 22, 24, 29 (chip), 30 (spelling only), 33, 34, 35 done; APPROVAL refs not changed. 1985 labelled as SRMIST, not SRM Group (SRM Engineering College opened in 1985). No fee changed."
   ],
   "steps": {
     "items": [
       "Register Yourself",
-      "Verify Mobile",
-      "Fill Enquiry Form",
-      "Upload required documents",
-      "Submit Enquiry form"
+      "Verify Mobile Number",
+      "Submit Enquiry Form – Campus enquiry only, this is not the application",
+      "Submit Application – Upload the required documents",
+      "Attend Counselling",
+      "Pay the Fees",
+      "Receive Provisional Allotment",
+      "Complete Enrolment"
     ]
   },
   "international": {
@@ -5234,7 +5251,7 @@
       "international": "Foreign Nationals Fee Structure"
     },
     "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
-    "campus": "SRM Institute of Science and Technology – Tiruchirappalli Campus, Tamil Nadu, India",
+    "campus": "SRM Institute of Science and Technology, Tiruchirappalli Campus, Tamil Nadu, India",
     "rank": "Ranked 11th among universities in India – NIRF 2025 (SRMIST).",
     "lead": "Discover an affordable pathway to higher education in India through our transparent international fee structure, designed for:",
     "audiences": [
@@ -5332,18 +5349,6 @@
           ]
         }
       ],
-      "benefits": [
-        {
-          "value": "40%",
-          "title": "NRI & OCI Students",
-          "text": "Hostel room rent concession"
-        },
-        {
-          "value": "100%",
-          "title": "Foreign Nationals",
-          "text": "Hostel room rent waiver"
-        }
-      ],
       "payment": "NRI and OCI: INR or USD  |  Foreign Nationals: USD only.",
       "conditions": [
         "Hostel concessions apply only to room rent. Mess, deposits and other applicable charges are separate.",
@@ -5357,6 +5362,7 @@
       "width": 1427,
       "height": 1075
     },
-    "applicantNote": "Note: Non-Resident Indian (NRI), holders of PIO or OCI card issued by Government of India should apply under International student application form only."
+    "applicantNote": "Note: Non-Resident Indian (NRI), holders of PIO or OCI card issued by Government of India should apply under International student application form only.",
+    "applyLabel": "International Admissions – Apply Now"
   }
 }

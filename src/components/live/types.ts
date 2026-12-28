@@ -96,6 +96,8 @@ export interface LiveData {
       eligibility: string;
       programmes: string[];
       degreeLabel?: string;
+      /** line shown on every lateral-entry card, e.g. how the remaining years are counted */
+      durationNote?: string;
       /** per-programme details, keyed by the programme title */
       profiles?: Record<string, { duration?: string; fees?: string; profile?: CourseProfile }>;
     };
@@ -168,7 +170,7 @@ export interface LiveData {
   };
   /** Written alumni testimonials (quote + photo), shown as their own section where the campus design has one. */
   alumniVoices?: { heading: string; intro?: string; items: { name: string; line2: string; line3?: string; quote: string; photo: LiveImg }[] };
-  faqs?: { heading: string; items: { q: string; a: string }[] };
+  faqs?: { heading: string; items: { q: string; a: string; link?: { label: string; href: string } }[] };
   /** MoU partner logos (TRP highlights band) */
   mou?: { heading: string; intro?: string; logos: { name: string; logo: LiveImg }[] };
   contact: {
@@ -214,6 +216,8 @@ export interface LiveInternational {
   foreignFeeNote?: string;
   /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */
   applicantNote?: string;
+  /** button under that note, opens the registration form */
+  applyLabel?: string;
   photo?: LiveImg;
   /** CSS object-position for the photo crop (default "50% 22%") */
   photoPosition?: string;

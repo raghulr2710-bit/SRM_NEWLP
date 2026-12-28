@@ -503,6 +503,11 @@ export function EligibilityBlock({ pg, ug, lateral, intl, levels = [], intro }: 
                 </h3>
                 {noteLine && <p className="mt-2 text-sm leading-relaxed text-white/85">{noteLine}</p>}
                 {intl?.concessions.payment && <p className="mt-2 text-sm text-white/85">{intl.concessions.payment}</p>}
+                {intl?.applyLabel && (
+                  <a href="#enquire" className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-[var(--hl)] px-4 py-2.5 text-center text-sm font-semibold leading-snug text-brand-ink transition-colors hover:bg-[var(--hl-deep)]">
+                    {intl.applyLabel}
+                  </a>
+                )}
               </article>
             )}
             {ug && pg && <PgEligibilityCard data={pg} />}

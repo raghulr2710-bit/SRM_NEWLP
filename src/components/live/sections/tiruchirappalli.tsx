@@ -24,7 +24,7 @@ import {
   UserPlus,
   Smartphone,
   Upload,
-  Send,
+  Wallet,
 } from "lucide-react";
 import Image from "next/image";
 import { Reveal } from "@/components/common/Reveal";
@@ -331,7 +331,7 @@ function CampusSection({ live }: SectionProps) {
 
 /* Admission – Motion Studio: aceternity-components-timeline (vertical, numbered, staggered reveal)
    + Made Simple as a pinned checklist card. */
-const STEP_ICONS: LucideIcon[] = [UserPlus, Smartphone, ClipboardList, Upload, Send];
+const STEP_ICONS: LucideIcon[] = [UserPlus, Smartphone, ClipboardList, Upload, Users, Wallet, Award, GraduationCap];
 
 function AdmissionSection({ live }: SectionProps) {
   const steps = live.steps?.items;
@@ -349,7 +349,8 @@ function AdmissionSection({ live }: SectionProps) {
             <ol className="relative">
               {/* timeline rail */}
               <span aria-hidden="true" className="absolute bottom-8 left-[1.4rem] top-8 w-0.5 rounded-full bg-gradient-to-b from-brand via-brand/50 to-[var(--hl)] sm:left-[1.65rem]" />
-              {steps.map((step, i) => {
+              {steps.map((s, i) => {
+                const [step, detail] = s.split(" – "); // "Step – short note"
                 const Icon = STEP_ICONS[i] ?? CheckCircle2;
                 return (
                   <Reveal as="li" key={step} delay={0.08 * i} className="relative flex items-center gap-4 pb-4 last:pb-0 sm:gap-5">
@@ -363,6 +364,7 @@ function AdmissionSection({ live }: SectionProps) {
                       <span className="min-w-0">
                         <span className="block text-xs font-semibold uppercase tracking-[0.12em] text-brand">Step {i + 1}</span>
                         <span className="block font-display text-[1.02rem] font-semibold leading-snug text-ink">{step}</span>
+                        {detail && <span className="mt-0.5 block text-sm leading-snug text-muted">{detail}</span>}
                       </span>
                     </div>
                   </Reveal>
@@ -501,7 +503,7 @@ function ContactSection({ live }: SectionProps) {
 /* CTA – deep-brand band with an amber button. */
 function CtaSection({ live }: SectionProps) {
   const text = live.ctaHeading;
-  const i = text.search(/#1\b|No\.\s?1\b/);
+  const i = text.search(/#1\b|No\.\s?1\b|Ranked \d+th\b/);
   return (
     <section className="relative bg-[var(--brand-deep)] text-white">
       <div aria-hidden="true" className="absolute inset-0 overflow-hidden">

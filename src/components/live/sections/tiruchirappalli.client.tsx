@@ -551,7 +551,7 @@ export function ParallaxGallery({ items }: { items: CampusImg[] }) {
 /* Single-open accordion with animated height; answers stay in the DOM. */
 /* ------------------------------------------------------------------ */
 
-export function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
+export function FaqAccordion({ items }: { items: { q: string; a: string; link?: { label: string; href: string } }[] }) {
   const [open, setOpen] = useState<number | null>(0);
   const reduce = useReducedMotion();
   const uid = useId();
@@ -590,7 +590,17 @@ export function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
               transition={{ duration: reduce ? 0 : 0.3, ease: [0.16, 1, 0.3, 1] }}
               className="overflow-hidden"
             >
-              <p className="whitespace-pre-line px-5 pb-5 pl-[4.25rem] text-sm leading-relaxed text-muted sm:px-6 sm:pl-[4.5rem]">{f.a}</p>
+              <p className="whitespace-pre-line px-5 pb-5 pl-[4.25rem] text-sm leading-relaxed text-muted sm:px-6 sm:pl-[4.5rem]">
+                {f.a}
+                {f.link && (
+                  <>
+                    {"\n"}
+                    <a href={f.link.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand underline underline-offset-2">
+                      {f.link.label}
+                    </a>
+                  </>
+                )}
+              </p>
             </motion.div>
           </li>
         );
