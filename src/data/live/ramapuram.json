@@ -3132,7 +3132,7 @@
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
-        "section": "DIPLOMA COURSE (DURATION 1 YEAR)",
+        "section": "DIPLOMA COURSES (DURATION 1 YEAR)",
         "title": "Executive PG Diploma in Practical English and Life Skills",
         "eligibility": "1. A pass in any UG degree.\n2. A minimum aggregate of 50% in UG.",
         "lateralEntry": false,
@@ -3147,6 +3147,34 @@
         "duration": "1 Year",
         "fees": "₹90,000",
         "feesForeign": "USD 1,950"
+      },
+      {
+        "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
+        "section": "DIPLOMA COURSES (DURATION 1 YEAR)",
+        "title": "Diploma in Yoga",
+        "eligibility": "A pass in 10 + 2 (Higher Secondary) any group",
+        "lateralEntry": false,
+        "partTime": false,
+        "level": "Diploma",
+        "profile": {
+          "overview": "Diploma in Yoga is a certification program that is designed to provide students with a strong foundation in the theory and practice of yoga. The program is typically offered by yoga schools or universities and is intended for individuals who wish to pursue a career in yoga teaching, practice, or research. The program typically covers a range of topics, including yoga philosophy, asanas (postures), pranayama (breathing techniques), meditation, anatomy and physiology, and the history and traditions of yoga. Students will also learn about the therapeutic applications of yoga, such as stress management, pain relief, and disease prevention. The program aims to prepare students for careers in yoga teaching, therapy, and research, as well as in related fields such as fitness and wellness. Graduates of the program may also pursue further studies in yoga or related fields, such as a Bachelor's or Master's degree in yoga.",
+          "careers": [
+            "Yoga Instructor",
+            "Wellness Coach",
+            "Fitness Trainer",
+            "Holistic Health Practitioner",
+            "Yoga Therapist",
+            "Corporate Wellness Trainer"
+          ],
+          "higherStudies": [
+            "Advanced Yoga Teacher Training",
+            "Certification in Yoga Therapy",
+            "International Yoga Certification",
+            "Short-term Courses in Advanced Yoga Practices"
+          ]
+        },
+        "duration": "1 Year",
+        "fees": "₹30,000"
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -4878,7 +4906,8 @@
     "24 Dec 2026: user confirmed the published Foreign Nationals fees (USD) are after scholarship; stated in the fee label and in a note above the fee table. No amount changed.",
     "24 Dec 2026: hostel price label \"International Hostel Package\" changed to \"NRI / PIO / OCI Hostel Fee\" (client). Price unchanged.",
     "24 Dec 2026: \"Domestic category – Based on type of hostel\" box added under the NRI / PIO / OCI hostel fee (client).",
-    "24 Dec 2026: M.Tech. Admissions 2027–28 (client PDF on Google Drive, opened in a popup): programmes.pgHighlight card above the full-time M.Tech. courses, PDF links in the Eligibility section and hero, eligibility and duration of the 8 full-time M.Tech. courses. Tuition fees and part-time courses unchanged (not in the PDF)."
+    "24 Dec 2026: M.Tech. Admissions 2027–28 (client PDF on Google Drive, opened in a popup): programmes.pgHighlight card above the full-time M.Tech. courses, PDF links in the Eligibility section and hero, eligibility and duration of the 8 full-time M.Tech. courses. Tuition fees and part-time courses unchanged (not in the PDF).",
+    "28 Dec 2026: 'SRM Ramapuram FLABS updation.doc': new programme Diploma in Yoga (FLABS, 1 Year, Rs 30,000), text verbatim. No USD fee supplied, so feesForeign is not set."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
