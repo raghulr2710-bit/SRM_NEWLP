@@ -113,6 +113,8 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
   const shown = table.rows.filter((r) => r.group === group);
   /** one or two fee columns fit a phone without scrolling */
   const compact = table.columns.length <= 2;
+  const hasDuration = shown.some((r) => r.duration);
+  const durationCell = `max-sm:hidden text-center ${compact ? "px-4" : "px-3"}`;
   return (
     <div>
       {groups.length > 1 && (
@@ -135,12 +137,17 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
       )}
       {table.intro && <p className="mt-4 text-sm font-semibold text-ink">{table.intro}</p>}
       <div className="mt-4 overflow-x-auto rounded-xl border border-line">
-        <table className={`w-full text-left text-sm ${compact ? "max-sm:text-[0.8125rem]" : "min-w-[56rem]"}`}>
+        <table className={`w-full text-left text-sm ${compact ? "max-sm:text-[0.8125rem]" : table.columns.length <= 4 ? "min-w-[34rem] sm:min-w-[56rem]" : "min-w-[56rem]"}`}>
           <thead className="bg-brand text-white">
             <tr>
               <th scope="col" className={`sticky left-0 z-10 bg-brand px-3 py-3 sm:px-4 align-bottom font-semibold ${compact ? "max-sm:pr-1 sm:w-1/2" : "w-[9rem] sm:w-[15rem]"}`}>Programme</th>
+              {hasDuration && (
+                <th scope="col" className={`py-3 align-bottom font-semibold leading-snug ${durationCell}`}>
+                  Duration<span className="mt-0.5 block text-xs font-medium text-white/80">years</span>
+                </th>
+              )}
               {table.columns.map((col) => (
-                <th key={col.label} scope="col" className={`py-3 text-right align-bottom font-semibold leading-snug ${compact ? "px-1.5 max-sm:last:pr-3 sm:px-4" : "px-3"}`}>
+                <th key={`${col.label}|${col.sub ?? ""}`} scope="col" className={`py-3 text-right align-bottom font-semibold leading-snug ${compact ? "px-1.5 max-sm:last:pr-3 sm:px-4" : "px-3"}`}>
                   {col.label}
                   {col.sub && <span className="mt-0.5 block text-xs font-medium text-white/80">{col.sub}</span>}
                 </th>
@@ -156,7 +163,9 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
                   <th scope="row" className={`sticky left-0 z-10 px-3 py-2.5 font-normal text-ink sm:px-4 ${compact ? "max-sm:pr-1" : ""} ${bg}`}>
                     {degree && <span className={`mr-1.5 font-semibold text-brand ${compact ? "max-sm:block" : ""}`}>{degree}</span>}
                     {name}
+                    {r.duration && <span className="block text-xs text-muted sm:hidden">{r.duration} years</span>}
                   </th>
+                  {hasDuration && <td className={`py-2.5 text-ink ${durationCell}`}>{r.duration}</td>}
                   {r.values.map((v, j) => (
                     <td key={j} className={`whitespace-nowrap py-2.5 text-right font-semibold text-ink ${compact ? "px-1.5 max-sm:last:pr-3 sm:px-4" : "px-3"}`}>
                       {v}

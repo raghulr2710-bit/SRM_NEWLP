@@ -1149,6 +1149,10 @@
         "href": "tel:18002022535"
       },
       {
+        "display": "0431-2258980",
+        "href": "tel:+914312258980"
+      },
+      {
         "display": "0431-2258990",
         "href": "tel:+914312258990"
       }
@@ -1200,7 +1204,8 @@
     "28 Dec 2026: M.E. Admissions 2027–28 (client PDF): stipend row, eligible qualifications of the 2 M.E. programmes, PG eligibility card, banner link.",
     "28 Dec 2026: 'SRM TRP - International Fee (Revised).xlsx': international fee table and card feesForeign updated. Sheet heads the PG Nepal & Bhutan column 'INR/year (2-year package)' with 2,00,000; shown as given, to be confirmed whether it is per year or for 2 years.",
     "30 Dec 2026 'SRM TRP - Landing page corrections.docx': Eligibility section = international.admissionCategories (replaces UG / PG cards and the M.E. eligibility block); M.E. PDF download removed (driveId was 1Zt2znXRfXAzNXPozzltkioakpv4R0-jg); separate fee tabs NRI / OCI / PIO, Foreign Nationals, Nepal / Bhutan; registration fee also 180 USD; office phone 0431-2258980 / 2258990.",
-    "30 Dec 2026: 0431-2258980 removed on request; 0431-2258990 kept. Documents Required is a toggle in each Eligibility card."
+    "30 Dec 2026: 0431-2258980 removed, then added back on request. Documents Required is a toggle in each Eligibility card.",
+    "30 Dec 2026 'SRM TRP - Landing page corrections (2).docx': fee tabs show duration, INR and USD (NRI / OCI / PIO) and full-course packages; Nepal & Bhutan PG = ₹1,00,000 a year, ₹2,00,000 for the course; Eligibility = two categories (NRI / OCI / PIO in one card)."
   ],
   "steps": {
     "heading": "Your admission, step by step",
@@ -1603,249 +1608,202 @@
     "feeTable": {
       "columns": [
         {
-          "label": "Fee before waiver",
-          "sub": "USD / year"
+          "label": "Annual Fee",
+          "sub": "INR"
         },
         {
-          "label": "40% waiver",
+          "label": "Annual Fee",
           "sub": "USD"
         },
         {
-          "label": "Without hostel",
-          "sub": "USD, after fee waiver"
+          "label": "Annual Fee + Hostel",
+          "sub": "INR"
         },
         {
-          "label": "With hostel",
-          "sub": "USD, after fee waiver"
+          "label": "Annual Fee + Hostel",
+          "sub": "USD"
         },
         {
-          "label": "Foreign Nationals",
-          "sub": "USD / year, all-inclusive"
+          "label": "Annual package",
+          "sub": "USD, incl. hostel/mess"
         },
         {
-          "label": "Nepal & Bhutan",
-          "sub": "INR / year"
+          "label": "Full-course package",
+          "sub": "USD"
+        },
+        {
+          "label": "Annual package",
+          "sub": "INR, incl. hostel/mess"
+        },
+        {
+          "label": "Full-course package",
+          "sub": "INR"
         }
       ],
       "rows": [
         {
           "group": "UNDERGRADUATE",
           "title": "B.E Civil Engineering",
+          "duration": "4",
           "values": [
-            "2,750",
-            "1,100",
-            "1,650",
-            "2,750",
-            "1,650",
-            "₹1,50,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "₹6 lakh for 4 years"
+            "₹1,50,000",
+            "$1,650",
+            "₹2,50,000",
+            "$2,750",
+            "$1,650",
+            "$6,600",
+            "₹1,50,000",
+            "₹6,00,000"
           ]
         },
         {
           "group": "UNDERGRADUATE",
           "title": "B.E Computer Science and Engineering",
+          "duration": "4",
           "values": [
-            "3,850",
-            "1,540",
-            "2,300",
-            "3,400",
-            "2,200",
-            "₹2,00,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "₹8 lakh for 4 years"
+            "₹2,05,000",
+            "$2,300",
+            "₹3,05,000",
+            "$3,400",
+            "$2,200",
+            "$8,800",
+            "₹2,00,000",
+            "₹8,00,000"
           ]
         },
         {
           "group": "UNDERGRADUATE",
           "title": "B.E Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "duration": "4",
           "values": [
-            "3,850",
-            "1,540",
-            "2,300",
-            "3,400",
-            "2,200",
-            "₹2,00,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "₹8 lakh for 4 years"
-          ]
-        },
-        {
-          "group": "UNDERGRADUATE",
-          "title": "B.E Electrical and Electronics Engineering",
-          "values": [
-            "2,750",
-            "1,100",
-            "1,650",
-            "2,750",
-            "1,650",
-            "₹1,50,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "₹6 lakh for 4 years"
+            "₹2,05,000",
+            "$2,300",
+            "₹3,05,000",
+            "$3,400",
+            "$2,200",
+            "$8,800",
+            "₹2,00,000",
+            "₹8,00,000"
           ]
         },
         {
           "group": "UNDERGRADUATE",
           "title": "B.E Electronics and Communication Engineering",
+          "duration": "4",
           "values": [
-            "3,850",
-            "1,540",
-            "2,300",
-            "3,400",
-            "1,950",
-            "₹1,75,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "₹7 lakh for 4 years"
+            "₹2,05,000",
+            "$2,300",
+            "₹3,05,000",
+            "$3,400",
+            "$1,950",
+            "$7,800",
+            "₹1,75,000",
+            "₹7,00,000"
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E Electrical and Electronics Engineering",
+          "duration": "4",
+          "values": [
+            "₹1,50,000",
+            "$1,650",
+            "₹2,50,000",
+            "$2,750",
+            "$1,650",
+            "$6,600",
+            "₹1,50,000",
+            "₹6,00,000"
           ]
         },
         {
           "group": "UNDERGRADUATE",
           "title": "B.E Mechanical Engineering",
+          "duration": "4",
           "values": [
-            "2,750",
-            "1,100",
-            "1,650",
-            "2,750",
-            "1,650",
-            "₹1,50,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "₹6 lakh for 4 years"
+            "₹1,50,000",
+            "$1,650",
+            "₹2,50,000",
+            "$2,750",
+            "$1,650",
+            "$6,600",
+            "₹1,50,000",
+            "₹6,00,000"
           ]
         },
         {
           "group": "UNDERGRADUATE",
           "title": "B.Tech Artificial Intelligence and Data Science",
+          "duration": "4",
           "values": [
-            "3,850",
-            "1,540",
-            "2,300",
-            "3,400",
-            "2,200",
-            "₹2,00,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "₹8 lakh for 4 years"
+            "₹2,05,000",
+            "$2,300",
+            "₹3,05,000",
+            "$3,400",
+            "$2,200",
+            "$8,800",
+            "₹2,00,000",
+            "₹8,00,000"
           ]
         },
         {
           "group": "UNDERGRADUATE",
           "title": "B.Tech Information Technology",
+          "duration": "4",
           "values": [
-            "3,850",
-            "1,540",
-            "2,300",
-            "3,400",
-            "1,950",
-            "₹1,75,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "₹7 lakh for 4 years"
-          ]
-        },
-        {
-          "group": "POSTGRADUATE",
-          "title": "MBA – Master of Business Administration",
-          "values": [
-            "1,750",
-            "700",
-            "1,050",
-            "2,150",
-            "1,100",
-            "₹2,00,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "2-year package"
+            "₹2,05,000",
+            "$2,300",
+            "₹3,05,000",
+            "$3,400",
+            "$1,950",
+            "$7,800",
+            "₹1,75,000",
+            "₹7,00,000"
           ]
         },
         {
           "group": "POSTGRADUATE",
           "title": "M.E Thermal Engineering",
+          "duration": "2",
           "values": [
-            "1,850",
-            "740",
-            "1,100",
-            "2,200",
-            "1,100",
+            "₹1,00,000",
+            "$1,100",
+            "₹2,00,000",
+            "$2,200",
+            "$1,100",
+            "$2,200",
+            "₹1,00,000",
             "₹2,00,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "2-year package"
           ]
         },
         {
           "group": "POSTGRADUATE",
           "title": "M.E VLSI Design",
+          "duration": "2",
           "values": [
-            "1,850",
-            "740",
-            "1,100",
-            "2,200",
-            "1,100",
+            "₹1,00,000",
+            "$1,100",
+            "₹2,00,000",
+            "$2,200",
+            "$1,100",
+            "$2,200",
+            "₹1,00,000",
             "₹2,00,000"
-          ],
-          "subs": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            "2-year package"
+          ]
+        },
+        {
+          "group": "POSTGRADUATE",
+          "title": "MBA – Master of Business Administration",
+          "duration": "2",
+          "values": [
+            "₹95,000",
+            "$1,050",
+            "₹1,95,000",
+            "$2,150",
+            "$1,100",
+            "$2,200",
+            "₹1,00,000",
+            "₹2,00,000"
           ]
         }
       ],
@@ -1996,21 +1954,14 @@
           ]
         },
         {
-          "title": "Non-Resident Indians (NRI) & Children of Indian Workers in Gulf Countries",
-          "text": "Admission under this category is open to Non-Resident Indians (NRI), Overseas Citizens of India (OCI), Persons of Indian Origin (PIO), and children of Indian workers in Gulf countries, subject to applicable admission norms. Applicants must have successfully completed the 10+2 qualifying examination under the Indian education system or an equivalent qualification comprising 12 years of formal education from a recognised board.",
+          "title": "NRI / OCI / PIO & Children of Indian Workers in Gulf Countries",
+          "text": "Admission under this category is open to Non-Resident Indians (NRI), Overseas Citizens of India (OCI), Persons of Indian Origin (PIO), and children of Indian workers in Gulf countries, subject to applicable admission norms. Candidates must have completed Class XII or equivalent (12 years of education) with Physics, Chemistry, and Mathematics (PCM) from a recognised board. Applicants from boards other than CBSE must submit a valid Equivalence Certificate from the competent authority.",
           "documents": [
             "NRI status certificate of the father or mother (financial supporter) issued by the Indian Embassy of the respective country in original",
             "Sponsorship letter from the financial supporter stating that he or she will financially support the education of the candidate",
             "Employment certificate of the financial supporter issued by the foreign employer",
-            "Equivalence certificate issued by competent authority",
             "Copy of NRE (Non-Resident External) Bank Account statement for the last 6 months of the financial supporter",
-            "Copy of the valid Indian Passport of the NRI financial supporter"
-          ]
-        },
-        {
-          "title": "Overseas Citizen of India (OCI)",
-          "text": "Applicants holding valid OCI status and foreign passports are eligible to apply under this category. Candidates must have completed Class XII or equivalent (12 years of education) with Physics, Chemistry, and Mathematics (PCM) from a recognised board. Applicants from boards other than CBSE must submit a valid Equivalence Certificate from the competent authority.",
-          "documents": [
+            "Copy of the valid Indian Passport of the NRI financial supporter",
             "Valid passport of the candidate",
             "Copy of the valid Visa and PIO or OCI card of the candidate",
             "Equivalence certificate issued by competent authority",
@@ -2026,7 +1977,7 @@
     },
     "feeTableTabs": {
       "nri": {
-        "intro": "Annual Fee for NRI / OCI / PIO (USD)",
+        "intro": "NRI / OCI / PIO: after applicable 40% merit scholarship (eligible students)",
         "columns": [
           0,
           1,
@@ -2035,15 +1986,17 @@
         ]
       },
       "international": {
-        "intro": "Annual Fee for Foreign Nationals",
+        "intro": "Annual Fee for Foreign Nationals (USD)",
         "columns": [
-          4
+          4,
+          5
         ]
       },
       "nepal": {
-        "intro": "Annual Fee for Nepal and Bhutan Students",
+        "intro": "Annual Fee for Nepal and Bhutan Students (INR)",
         "columns": [
-          5
+          6,
+          7
         ]
       }
     }

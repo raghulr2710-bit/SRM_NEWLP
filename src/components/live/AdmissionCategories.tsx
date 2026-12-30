@@ -4,13 +4,13 @@ import type { LiveInternational } from "./types";
 const ICONS: LucideIcon[] = [Globe2, Users, IdCard];
 
 /**
- * Eligibility by applicant category (Foreign Nationals / NRI / OCI); the document list opens from a toggle row.
+ * Eligibility by applicant category (e.g. Foreign Nationals, NRI / OCI / PIO); the document list opens from a toggle row.
  * Desktop: the cards share their rows (subgrid), so headers, texts and toggles line up. Each card ends with its own
  * toggle panel, so opening one does not leave empty space in the others.
  */
 export function AdmissionCategories({ items }: { items: NonNullable<LiveInternational["admissionCategories"]>["items"] }) {
   return (
-    <ul className="grid gap-5 lg:grid-cols-3 lg:grid-rows-[auto_auto_auto] lg:gap-y-0">
+    <ul className={`grid gap-5 ${items.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3"} lg:grid-rows-[auto_auto_auto] lg:gap-y-0`}>
       {items.map((c, i) => {
         const Icon = ICONS[i % ICONS.length];
         return (

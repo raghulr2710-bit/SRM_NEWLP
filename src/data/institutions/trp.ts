@@ -522,7 +522,7 @@ export const trp: Institution = {
     },
     {
       q: "How do I contact admissions?",
-      a: "Call toll-free 1800 202 2535 or 0431-2258990, or email helpdesk@trp.srmtrichy.edu.in.",
+      a: "Call toll-free 1800 202 2535 or 0431-2258980 / 2258990, or email helpdesk@trp.srmtrichy.edu.in.",
     },
     {
       q: "Can I visit the campus?",
@@ -535,6 +535,7 @@ export const trp: Institution = {
     addressVerified: true,
     phones: [
       { label: "Toll-free", display: "1800 202 2535", tel: "18002022535" },
+      { label: "Office", display: "0431-2258980", tel: "+914312258980" },
       { label: "Office", display: "0431-2258990", tel: "+914312258990" },
     ],
     emails: ["helpdesk@trp.srmtrichy.edu.in"],

@@ -199,7 +199,8 @@ export interface IntlFeeTable {
   /** line above the table, e.g. what every fee column covers */
   intro?: string;
   columns: { label: string; sub?: string }[];
-  rows: { group: string; title: string; values: string[]; subs?: (string | null)[] }[];
+  /** duration (years): its own column; on phones a line under the programme name */
+  rows: { group: string; title: string; duration?: string; values: string[]; subs?: (string | null)[] }[];
   notes?: string[];
 }
 
