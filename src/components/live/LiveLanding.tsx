@@ -75,6 +75,8 @@ export interface LiveSiteConfig {
   feeLabels?: FeeLabels;
   /** Replace the section tab bar with the client's menu: Home / Programmes / Fee Structure ▾ / Eligibility / Apply Now. */
   intlMenu?: boolean;
+  /** Fee Structure dropdown entries (by id) shown as links of their own in the desktop bar, with Apply Now moved to the right; phones keep the dropdown */
+  barLinks?: string[];
   /** Section tab bar colour (default: brand). */
   tabsTone?: "brand" | "hl";
   /** Campus-specific section designs (fallback: default design). */
@@ -95,6 +97,9 @@ const HERO_PATTERN = {
   plus: "[background-size:26px_26px]",
   rings: "[background-image:repeating-radial-gradient(circle_at_88%_12%,transparent_0_26px,color-mix(in_srgb,var(--brand)_9%,transparent)_26px_27px)]",
 } as const;
+
+/** icons of the dropdown entries when a site shows them in the bar */
+const BAR_ICONS: Record<string, string> = { "fees-hostel": "BedDouble", "fees-scholarships": "Award", [PARTNERSHIPS_ID]: "Globe2" };
 
 export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { className: string; display: string; body: string } }) {
   const { inst, data: live, palette: pal, heroImage: HERO_IMAGE } = site;
@@ -140,6 +145,12 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
     { id: "eligibility", label: "Eligibility", icon: "ClipboardCheck" },
     { id: ENQUIRY_ANCHOR, label: "Apply Now", icon: "Send", cta: true },
   ];
+  if (site.barLinks) {
+    const at = menuTabs.findIndex((t) => t.id === "fees");
+    const moved = (menuTabs[at]?.children ?? []).filter((c) => site.barLinks!.includes(c.id));
+    moved.forEach((c) => (c.phoneOnly = true));
+    menuTabs.splice(at + 1, 0, ...moved.map((c) => ({ id: c.id, label: c.label, icon: BAR_ICONS[c.id] ?? "Wallet", link: c })));
+  }
   const tabs = intlMenu ? menuTabs : [
     has.why && { id: "why", label: live.meta.whyLabel, icon: "Sparkles" },
     { id: "offer", label: "Programmes", icon: "BookOpen" },
@@ -356,6 +367,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
           </section>
 
           <SectionTabs
+            roomy={!site.barLinks}
             items={tabs}
             tone={site.tabsTone}
             aside={

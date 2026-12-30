@@ -16,10 +16,10 @@ import { Children, useCallback, useEffect, useRef, useState, type CSSProperties,
 import { AnimatePresence, LayoutGroup, motion, useReducedMotion, useScroll, useSpring } from "motion/react";
 import { Counter } from "@/components/common/Counter";
 import { VideoEmbed } from "@/components/common/VideoEmbed";
-import { ArrowLeft, ArrowRight, Award, ChevronDown, ClipboardCheck, Home, Wallet, BadgeCheck, BookOpen, Briefcase, Building2, Calendar, Camera, ClipboardList, FlaskConical, Globe2, GraduationCap, HelpCircle, Hourglass, MapPin, Medal, MessageSquareQuote, Quote, Search, Star, Trophy, Users, PlayCircle, Send, Smartphone, Sparkles, Upload, UserPlus, type LucideIcon } from "lucide-react";
+import { ArrowLeft, ArrowRight, Award, BedDouble, ChevronDown, ClipboardCheck, Home, Wallet, BadgeCheck, BookOpen, Briefcase, Building2, Calendar, Camera, ClipboardList, FlaskConical, Globe2, GraduationCap, HelpCircle, Hourglass, MapPin, Medal, MessageSquareQuote, Quote, Search, Star, Trophy, Users, PlayCircle, Send, Smartphone, Sparkles, Upload, UserPlus, type LucideIcon } from "lucide-react";
 
 const STEP_ICON_SET: Record<string, LucideIcon> = { UserPlus, Smartphone, ClipboardList, Upload, Send, BookOpen, Search, Users, BadgeCheck };
-const TAB_ICONS: Record<string, LucideIcon> = { Award, ChevronDown, ClipboardCheck, Home, Wallet, Send, BookOpen, Briefcase, Building2, Camera, ClipboardList, Globe2, HelpCircle, MapPin, PlayCircle, Sparkles };
+const TAB_ICONS: Record<string, LucideIcon> = { Award, BedDouble, ChevronDown, ClipboardCheck, Home, Wallet, Send, BookOpen, Briefcase, Building2, Camera, ClipboardList, Globe2, HelpCircle, MapPin, PlayCircle, Sparkles };
 
 export function ScrollProgress() {
   const { scrollYProgress } = useScroll();
@@ -32,7 +32,9 @@ export type TabItem = {
   label: string;
   icon: string;
   /** dropdown entries; each scrolls to `target` and fires `event` with `detail` */
-  children?: { id: string; label: string; target: string; event?: string; detail?: string }[];
+  children?: { id: string; label: string; target: string; event?: string; detail?: string; phoneOnly?: boolean }[];
+  /** desktop-only link to a dropdown entry (opens its fee tab, then scrolls) */
+  link?: { id: string; label: string; target: string; event?: string; detail?: string };
   /** call-to-action pill (e.g. Apply Now) – not part of scroll-spy */
   cta?: boolean;
 };
@@ -40,11 +42,14 @@ export type TabItem = {
 export function SectionTabs({
   items,
   tone = "brand",
+  roomy = true,
   aside,
 }: {
   items: TabItem[];
   /** bar colour: brand (default) or the highlight colour */
   tone?: "brand" | "hl";
+  /** false: many links – tighter tabs, and the call-to-action pill sits at the right end on desktop */
+  roomy?: boolean;
   /** right-hand slot (desktop): e.g. helpline + register – the bar is the only sticky band */
   aside?: ReactNode;
 }) {
@@ -102,6 +107,36 @@ export function SectionTabs({
     return true;
   };
 
+  /** open a dropdown entry: its fee tab first, then scroll to it */
+  const openEntry = (c: NonNullable<TabItem["link"]>, spy: string) => {
+    if (c.event) window.dispatchEvent(new CustomEvent(c.event, { detail: c.detail }));
+    // after the menu unmounts, or Chromium drops the smooth scroll
+    window.setTimeout(() => {
+      jump(c.target, spy);
+      history.replaceState(null, "", `#${c.id}`);
+    }, 30);
+  };
+
+  const size = roomy ? "px-2.5 text-sm sm:gap-2 sm:px-4" : "px-2.5 text-sm sm:gap-2 sm:px-4 lg:px-1.5 lg:text-[0.8125rem] xl:px-2.5 xl:text-sm";
+  const iconShow = roomy ? "hidden sm:block " : "hidden sm:block lg:hidden 2xl:block ";
+  const ctaPill = ({ id, label, icon }: TabItem, className: string) => {
+    const Icon = TAB_ICONS[icon] ?? Sparkles;
+    return (
+      <a
+        key={id}
+        href={`#${id}`}
+        data-tab={id}
+        onClick={(e) => {
+          if (jump(id, active)) e.preventDefault();
+        }}
+        className={`min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm font-bold sm:gap-2 sm:px-4 transition-colors ${className} ${hl ? "bg-brand text-white hover:bg-brand-ink" : "bg-[var(--hl)] text-brand-ink hover:bg-[var(--hl-deep)]"}`}
+      >
+        <Icon aria-hidden="true" className="hidden h-4 w-4 sm:block" />
+        {label}
+      </a>
+    );
+  };
+
   useEffect(() => {
     const els = items.filter((i) => !i.cta).map((i) => document.getElementById(i.id)).filter(Boolean) as HTMLElement[];
     const io = new IntersectionObserver(
@@ -135,24 +170,11 @@ export function SectionTabs({
           style={{ maskImage: edge.start && edge.end ? undefined : `linear-gradient(90deg, ${edge.start ? "#000" : "transparent"}, #000 20px, #000 calc(100% - 20px), ${edge.end ? "#000" : "transparent"})` }}
           className="no-scrollbar -mx-5 flex min-w-0 flex-1 gap-1 overflow-x-auto px-5 py-2 sm:mx-0 sm:px-0"
         >
-          {items.map(({ id, label, icon, children, cta }) => {
+          {items.map((item) => {
+            const { id, label, icon, children, cta, link } = item;
             const on = active === id;
             const Icon = TAB_ICONS[icon] ?? Sparkles;
-            if (cta)
-              return (
-                <a
-                  key={id}
-                  href={`#${id}`}
-                  data-tab={id}
-                  onClick={(e) => {
-                    if (jump(id, active)) e.preventDefault();
-                  }}
-                  className={`inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm font-bold sm:gap-2 sm:px-4 transition-colors ${hl ? "bg-brand text-white hover:bg-brand-ink" : "bg-[var(--hl)] text-brand-ink hover:bg-[var(--hl-deep)]"}`}
-                >
-                  <Icon aria-hidden="true" className="hidden h-4 w-4 sm:block" />
-                  {label}
-                </a>
-              );
+            if (cta) return ctaPill(item, roomy ? "inline-flex" : "inline-flex lg:hidden");
             if (children?.length)
               return (
                 <button
@@ -166,10 +188,10 @@ export function SectionTabs({
                     const rc = e.currentTarget.getBoundingClientRect();
                     setMenu({ id, left: Math.max(8, Math.min(rc.left, window.innerWidth - 288)), top: rc.bottom + 6 });
                   }}
-                  className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm font-semibold sm:gap-2 sm:px-4 transition-colors ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
+                  className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full font-semibold transition-colors ${size} ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
                 >
                   {on && <motion.span layoutId="section-tab" className={`absolute inset-0 -z-10 rounded-full ${hl ? "bg-brand" : "bg-[var(--hl)]"}`} transition={{ type: "spring", stiffness: 420, damping: 36 }} />}
-                  <Icon aria-hidden="true" className={`${id === "top" ? "" : "hidden sm:block "}h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
+                  <Icon aria-hidden="true" className={`${id === "top" ? (roomy ? "" : "lg:hidden 2xl:block ") : iconShow}h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
                   {label}
                   <ChevronDown aria-hidden="true" className={`h-4 w-4 transition-transform ${menu?.id === id ? "rotate-180" : ""}`} />
                 </button>
@@ -177,23 +199,28 @@ export function SectionTabs({
             return (
               <a
                 key={id}
-                href={`#${id}`}
+                href={`#${link?.target ?? id}`}
                 data-tab={id}
                 aria-current={on ? "location" : undefined}
                 onClick={(e) => {
+                  if (link) {
+                    e.preventDefault();
+                    return openEntry(link, id);
+                  }
                   // land exactly under this tab bar (the only sticky band once scrolled)
                   if (jump(id, id)) e.preventDefault();
                 }}
-                className={`group relative isolate inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm font-semibold sm:gap-2 sm:px-4 transition-colors ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
+                className={`group relative isolate ${link ? "hidden lg:inline-flex" : "inline-flex"} min-h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full font-semibold transition-colors ${size} ${on ? (hl ? "text-white" : "text-brand-ink") : hl ? "text-brand-ink/85 hover:text-brand-ink" : "text-white/90 hover:text-white"}`}
               >
                 {on && <motion.span layoutId="section-tab" className={`absolute inset-0 -z-10 rounded-full ${hl ? "bg-brand" : "bg-[var(--hl)]"}`} transition={{ type: "spring", stiffness: 420, damping: 36 }} />}
-                <Icon aria-hidden="true" className={`${id === "top" ? "" : "hidden sm:block "}h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
+                <Icon aria-hidden="true" className={`${id === "top" ? (roomy ? "" : "lg:hidden 2xl:block ") : iconShow}h-4 w-4 transition-colors ${on ? (hl ? "text-[var(--hl)]" : "text-brand-ink") : hl ? "text-brand" : "text-[var(--hl)]"}`} />
                 {id === "top" ? <span className="sr-only sm:not-sr-only">{label}</span> : label}
               </a>
             );
           })}
         </div>
-        {aside && <div className="hidden shrink-0 items-center gap-3 lg:flex">{aside}</div>}
+        {!roomy && items.filter((i) => i.cta).map((i) => ctaPill(i, "hidden lg:inline-flex"))}
+        {aside && <div className={`hidden shrink-0 items-center gap-3 ${roomy ? "lg:flex" : "xl:flex"}`}>{aside}</div>}
         </div>
       </LayoutGroup>
       {menu && (
@@ -208,15 +235,9 @@ export function SectionTabs({
                 onClick={(e) => {
                   e.preventDefault();
                   setMenu(null);
-                  if (c.event) window.dispatchEvent(new CustomEvent(c.event, { detail: c.detail }));
-                  const spy = menu.id;
-                  // after the menu unmounts, or Chromium drops the smooth scroll
-                  window.setTimeout(() => {
-                    jump(c.target, spy);
-                    history.replaceState(null, "", `#${c.id}`);
-                  }, 30);
+                  openEntry(c, menu.id);
                 }}
-                className="block px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-brand-soft hover:text-brand focus-visible:bg-brand-soft"
+                className={`${c.phoneOnly ? "lg:hidden " : ""}block px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-brand-soft hover:text-brand focus-visible:bg-brand-soft`}
               >
                 {c.label}
               </a>

@@ -1205,7 +1205,8 @@
     "28 Dec 2026: 'SRM TRP - International Fee (Revised).xlsx': international fee table and card feesForeign updated. Sheet heads the PG Nepal & Bhutan column 'INR/year (2-year package)' with 2,00,000; shown as given, to be confirmed whether it is per year or for 2 years.",
     "30 Dec 2026 'SRM TRP - Landing page corrections.docx': Eligibility section = international.admissionCategories (replaces UG / PG cards and the M.E. eligibility block); M.E. PDF download removed (driveId was 1Zt2znXRfXAzNXPozzltkioakpv4R0-jg); separate fee tabs NRI / OCI / PIO, Foreign Nationals, Nepal / Bhutan; registration fee also 180 USD; office phone 0431-2258980 / 2258990.",
     "30 Dec 2026: 0431-2258980 removed, then added back on request. Documents Required is a toggle in each Eligibility card.",
-    "30 Dec 2026 'SRM TRP - Landing page corrections (2).docx': fee tabs show duration, INR and USD (NRI / OCI / PIO) and full-course packages; Nepal & Bhutan PG = ₹1,00,000 a year, ₹2,00,000 for the course; Eligibility = two categories (NRI / OCI / PIO in one card)."
+    "30 Dec 2026 'SRM TRP - Landing page corrections (2).docx': fee tabs show duration, INR and USD (NRI / OCI / PIO) and full-course packages; Nepal & Bhutan PG = ₹1,00,000 a year, ₹2,00,000 for the course; Eligibility = two categories (NRI / OCI / PIO in one card).",
+    "30 Dec 2026 client message: documents added – Citizenship Card, Required Mark Sheet (Original) for Foreign Nationals; Valid Visa / PIO Card / OCI Card (replaces 'Copy of the valid Visa and PIO or OCI card of the candidate') and Required Mark Sheet (Original) for NRI / OCI / PIO. Registration fee: ₹18,000 (INR)."
   ],
   "steps": {
     "heading": "Your admission, step by step",
@@ -1808,7 +1809,7 @@
         }
       ],
       "notes": [
-        "Registration fee (one time): ₹18,000 for NRI, (or) 180 USD for NRI/OCI/PIO, Foreign National, Nepal and Bhutan students."
+        "Registration fee (one time): ₹18,000 (INR), (or) 180 USD for NRI/OCI/PIO, Foreign National, Nepal and Bhutan students."
       ]
     },
     "eyebrow": "International Admissions 2027–28",
@@ -1950,7 +1951,9 @@
             "Equivalence certificate issued by competent authority",
             "Proof of having studied the required qualifying subjects in English medium",
             "Proof of Financial support like parent’s bank statement for the last six months",
-            "School Transfer Certificate / Migration Certificate"
+            "School Transfer Certificate / Migration Certificate",
+            "Citizenship Card",
+            "Required Mark Sheet (Original)"
           ]
         },
         {
@@ -1963,9 +1966,10 @@
             "Copy of NRE (Non-Resident External) Bank Account statement for the last 6 months of the financial supporter",
             "Copy of the valid Indian Passport of the NRI financial supporter",
             "Valid passport of the candidate",
-            "Copy of the valid Visa and PIO or OCI card of the candidate",
+            "Valid Visa / PIO Card / OCI Card",
             "Equivalence certificate issued by competent authority",
-            "Proof of having studied the required qualifying subjects in English medium"
+            "Proof of having studied the required qualifying subjects in English medium",
+            "Required Mark Sheet (Original)"
           ]
         }
       ]

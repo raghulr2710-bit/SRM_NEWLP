@@ -20,6 +20,8 @@ export const ramapuramSite: LiveSiteConfig = {
   inst: ramapuram,
   data: ramapuramData as unknown as LiveData,
   intlMenu: true,
+  // client (30 Dec 2026): these leave the Fee Structure dropdown for the bar on desktop; Apply Now sits at the right
+  barLinks: ["fees-hostel", "fees-scholarships", "global-partnerships"],
   // client correction req (Dec 2026): fee labels for all programmes
   feeLabels: {
     domestic: "Annual Tuition Fee for Domestic / NRI / PIO / OCI (INR)",

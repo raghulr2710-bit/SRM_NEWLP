@@ -5,7 +5,7 @@ import { PARTNERSHIPS_ID } from "./feeTabs";
 
 const ICONS: LucideIcon[] = [Plane, ArrowLeftRight, GraduationCap];
 
-/** Global Partnerships band inside the international intro (above "Why choose …"): partner map + study-abroad routes. */
+/** Global Partnerships band inside the international intro (above "Why choose …"): optional partner map + study-abroad routes. */
 export function GlobalPartnerships({ data }: { data: NonNullable<LiveInternational["partnerships"]> }) {
   return (
     <div id={PARTNERSHIPS_ID} className="scroll-mt-16 border-t border-white/10 py-10 lg:py-14">
@@ -20,12 +20,16 @@ export function GlobalPartnerships({ data }: { data: NonNullable<LiveInternation
         </div>
 
         {/* phones: the map keeps a readable size and scrolls sideways */}
-        <div className="mt-6 overflow-x-auto rounded-2xl bg-white p-3 sm:p-5" tabIndex={0} role="group" aria-label="Partner universities map">
-          <Image src={data.map.src} alt={data.map.alt} width={data.map.width} height={data.map.height} sizes="(min-width:1440px) 1320px, (min-width:768px) 95vw, 720px" className="h-auto w-full min-w-[44rem] md:min-w-0" />
-        </div>
-        <p className="mt-2 text-xs text-white/70 md:hidden">Swipe the map sideways to see all partner universities.</p>
+        {data.map && (
+          <>
+            <div className="mt-6 overflow-x-auto rounded-2xl bg-white p-3 sm:p-5" tabIndex={0} role="group" aria-label="Partner universities map">
+              <Image src={data.map.src} alt={data.map.alt} width={data.map.width} height={data.map.height} sizes="(min-width:1440px) 1320px, (min-width:768px) 95vw, 720px" className="h-auto w-full min-w-[44rem] md:min-w-0" />
+            </div>
+            <p className="mt-2 text-xs text-white/70 md:hidden">Swipe the map sideways to see all partner universities.</p>
+          </>
+        )}
 
-        <h3 className="mt-8 font-display text-xl leading-snug text-[var(--hl)] sm:text-2xl lg:mt-10">{data.programmesHeading}</h3>
+        <h3 className={`${data.map ? "mt-8 lg:mt-10" : "mt-5"} font-display text-xl leading-snug text-[var(--hl)] sm:text-2xl`}>{data.programmesHeading}</h3>
         <ul className="mt-5 grid gap-4 lg:grid-cols-3">
           {data.programmes.map((p, i) => {
             const Icon = ICONS[i % ICONS.length];

@@ -3941,7 +3941,8 @@
       "pdf": {
         "driveId": "1io0GuIPiP6cuBu8175hO2fgCmkcNmVyY",
         "title": "M.Tech. Admissions 2027–2028",
-        "label": "Download M.Tech. Admissions & Stipend Details"
+        "label": "M.Tech. Admissions & Stipend Details",
+        "viewOnly": true
       },
       "eligibility": {
         "heading": "Postgraduate eligibility – M.Tech.",
@@ -5238,7 +5239,8 @@
     "24 Dec 2026: \"Domestic category – Based on type of hostel\" box added under the NRI / PIO / OCI hostel fee (client).",
     "24 Dec 2026: M.Tech. Admissions 2027–28 (client PDF on Google Drive, opened in a popup): programmes.pgHighlight card above the full-time M.Tech. courses, PDF links in the Eligibility section and hero, eligibility and duration of the 8 full-time M.Tech. courses. Tuition fees and part-time courses unchanged (not in the PDF).",
     "28 Dec 2026: 'SRM Ramapuram FLABS updation.doc': new programme Diploma in Yoga (FLABS, 1 Year, Rs 30,000), text verbatim. No USD fee supplied, so feesForeign is not set.",
-    "30 Dec 2026: 'SRMIST_Ramapuram_International_Fee_LP-Correction file.docx': feesNri (USD, without / with hostel) for 82 courses, new fee tab 'NRI / PIO / OCI (USD)'; feesForeign set to the same table (values now rounded to 50). 'LP-Correction-SRMIST-RMP.docx': international.partnerships (Global Partnerships band above 'Why choose', menu entry); map and '300+ MoUs' from the brochure 'SRM IST 6 pages_.pdf'."
+    "30 Dec 2026: 'SRMIST_Ramapuram_International_Fee_LP-Correction file.docx': feesNri (USD, without / with hostel) for 82 courses, new fee tab 'NRI / PIO / OCI (USD)'; feesForeign set to the same table (values now rounded to 50). 'LP-Correction-SRMIST-RMP.docx': international.partnerships (Global Partnerships band above 'Why choose', menu entry); map and '300+ MoUs' from the brochure 'SRM IST 6 pages_.pdf'.",
+    "30 Dec 2026: Global Partnerships: partner map alone removed on request. M.Tech. PDF button without 'Download', popup without the download button (pdf.viewOnly)."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
@@ -5295,12 +5297,6 @@
       "menuLabel": "Global Partnerships",
       "heading": "Global Partnerships",
       "badge": "300+ MoUs",
-      "map": {
-        "src": "/assets/ramapuram/campus/global-partnerships-map.webp",
-        "alt": "World map of SRMIST partner universities: UC Davis, Binghamton University, Illinois Tech, Universidad de Concepción, Universidade Federal de Santa Maria, University of Oxford, EPITA, University of Wisconsin–Madison, King's College London, Cranfield University, Manicaland State University, Bahir Dar University, Waseda University, Tsinghua University, Universiti Teknologi Malaysia, Universiti Malaya, National University of Singapore, Deakin University, University of Melbourne, University of Western Australia and University of Otago",
-        "width": 2200,
-        "height": 1048
-      },
       "programmesHeading": "Global Opportunities / Education Abroad / Reach for the World",
       "programmes": [
         {

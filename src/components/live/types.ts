@@ -32,7 +32,13 @@ export interface PgHighlightData {
   stipends: { amount: string; label: string; text: string }[];
   note: string;
   /** public Google Drive file ("Anyone with the link"), opened in a popup; no button until driveId is set */
-  pdf: { driveId?: string; title: string; label: string };
+  pdf: {
+    driveId?: string;
+    title: string;
+    label: string;
+    /** popup without its Download button */
+    viewOnly?: boolean;
+  };
   eligibility: { heading: string; text: string };
   hero: { title: string; text: string };
 }
@@ -224,7 +230,7 @@ export interface LiveInternational {
     menuLabel: string;
     heading: string;
     badge?: string;
-    map: LiveImg;
+    map?: LiveImg;
     programmesHeading: string;
     programmes: { title: string; durations?: { label: string; items: string[] }; points: string[] }[];
   };

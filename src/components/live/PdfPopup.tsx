@@ -8,7 +8,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
  * Link that opens a public Google Drive PDF in a popup. The viewer loads only when the popup opens.
  * It stays a normal link to the Drive page, so it also works before hydration and with ctrl/middle click.
  */
-export function PdfPopupLink({ driveId, title, className, children }: { driveId: string; title: string; className?: string; children: ReactNode }) {
+export function PdfPopupLink({ driveId, title, viewOnly, className, children }: { driveId: string; title: string; /** popup without the Download button */ viewOnly?: boolean; className?: string; children: ReactNode }) {
   const [open, setOpen] = useState(false);
   return (
     <>
@@ -26,12 +26,12 @@ export function PdfPopupLink({ driveId, title, className, children }: { driveId:
       >
         {children}
       </a>
-      {open && <PdfDialog driveId={driveId} title={title} onClose={() => setOpen(false)} />}
+      {open && <PdfDialog driveId={driveId} title={title} viewOnly={viewOnly} onClose={() => setOpen(false)} />}
     </>
   );
 }
 
-function PdfDialog({ driveId, title, onClose }: { driveId: string; title: string; onClose: () => void }) {
+function PdfDialog({ driveId, title, viewOnly, onClose }: { driveId: string; title: string; viewOnly?: boolean; onClose: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
 
   // native modal: top layer, focus kept inside, Esc closes, focus returns to the link
@@ -56,6 +56,7 @@ function PdfDialog({ driveId, title, onClose }: { driveId: string; title: string
       <div className="flex h-full flex-col">
         <div className="flex items-center gap-2 bg-brand px-3 py-2.5 text-white sm:px-5">
           <p className="min-w-0 flex-1 font-display text-sm font-semibold leading-snug sm:text-lg"><KeepYears text={title} /></p>
+          {!viewOnly && (
           <a
             href={`https://drive.google.com/uc?export=download&id=${driveId}`}
             target="_blank"
@@ -64,6 +65,7 @@ function PdfDialog({ driveId, title, onClose }: { driveId: string; title: string
           >
             <Download aria-hidden="true" className="h-4 w-4" /> Download
           </a>
+          )}
           <button type="button" onClick={() => ref.current?.close()} className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-white transition-colors hover:bg-white/15">
             <X aria-hidden="true" className="h-5 w-5" />
             <span className="sr-only">Close</span>

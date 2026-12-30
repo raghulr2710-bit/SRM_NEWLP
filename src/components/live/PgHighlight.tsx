@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDown, ChevronDown, FileDown, GraduationCap, IndianRupee } from "lucide-react";
+import { ArrowDown, ChevronDown, FileDown, FileText, GraduationCap, IndianRupee } from "lucide-react";
 import { KeepYears, Rupee } from "./parts";
 import { PdfPopupLink } from "./PdfPopup";
 import type { PgHighlightData } from "./types";
@@ -12,13 +12,15 @@ export const PG_OPEN_EVENT = "pg-highlight:open";
 /** Button that opens the admissions PDF popup (view + download). */
 function PdfButton({ pdf, className = "" }: { pdf: PgHighlightData["pdf"]; className?: string }) {
   if (!pdf.driveId) return null;
+  const Icon = pdf.viewOnly ? FileText : FileDown;
   return (
     <PdfPopupLink
+      viewOnly={pdf.viewOnly}
       driveId={pdf.driveId}
       title={pdf.title}
       className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[var(--hl)] px-4 py-2.5 text-sm font-semibold leading-snug text-brand-ink transition-colors hover:bg-[var(--hl-deep)] ${className}`}
     >
-      <FileDown aria-hidden="true" className="h-5 w-5 shrink-0" />
+      <Icon aria-hidden="true" className="h-5 w-5 shrink-0" />
       <span>{pdf.label}</span>
     </PdfPopupLink>
   );
