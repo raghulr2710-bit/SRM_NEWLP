@@ -47,6 +47,8 @@ export interface LiveCourse {
   levelLabel?: string;
   /** fee for foreign nationals (e.g. "USD 3,000", all-inclusive) */
   feesForeign?: string;
+  /** NRI / PIO / OCI annual fee in USD (fee tab "nri") */
+  feesNri?: { withoutHostel: string; withHostel: string };
   /** replaces the line under the domestic fee label for this course only (e.g. "for Domestic") */
   feesFor?: string;
   /** marked "New Course" in the client's course & fee list */

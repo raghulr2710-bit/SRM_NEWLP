@@ -196,6 +196,8 @@ export interface ProgrammeNotice {
 
 /** Multi-column international fee table (TRP client sheet): one row per programme, values in column order. */
 export interface IntlFeeTable {
+  /** line above the table, e.g. what every fee column covers */
+  intro?: string;
   columns: { label: string; sub?: string }[];
   rows: { group: string; title: string; values: string[]; subs?: (string | null)[] }[];
   notes?: string[];
@@ -203,15 +205,24 @@ export interface IntlFeeTable {
 
 export interface LiveInternational {
   /** Fee tabs to show (and list in the menu dropdown), in this order. Default: all four. */
-  tabs?: ("domestic" | "international" | "hostel" | "scholarships")[];
+  tabs?: ("domestic" | "nri" | "international" | "hostel" | "scholarships")[];
   /** Fee panel tabs without the trailing "Fee Structure" (Domestic / International / Hostel & Mess), in the panel and the header menu */
   shortTabLabels?: boolean;
   /** full tab names that differ on this site (fee panel and header menu), e.g. international: "Foreign Nationals Fee Structure" */
-  tabLabels?: Partial<Record<"domestic" | "international" | "hostel" | "scholarships", string>>;
+  tabLabels?: Partial<Record<"domestic" | "nri" | "international" | "hostel" | "scholarships", string>>;
   /** International tab: full fee table instead of the single USD column */
   feeTable?: IntlFeeTable;
   /** Admission / fee remittance guidelines under the International fee table ("Label: text" lines) */
   guidelines?: { heading: string; items: string[] };
+  /** Global Partnerships band above "Why choose …", also listed in the menu dropdown (points verbatim from the client) */
+  partnerships?: {
+    menuLabel: string;
+    heading: string;
+    badge?: string;
+    map: LiveImg;
+    programmesHeading: string;
+    programmes: { title: string; durations?: { label: string; items: string[] }; points: string[] }[];
+  };
   /** "Label: text" line highlighted below the Foreign Nationals fee table */
   foreignFeeNote?: string;
   /** NRI / PIO / OCI application note for the Eligibility section (used when the UG eligibility text has none) */

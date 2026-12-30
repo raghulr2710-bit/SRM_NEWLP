@@ -15,7 +15,8 @@ import { PgEligibilityCard } from "./PgHighlight";
 import { facultyLabel, plainFeeLabel, splitFeeLabel, splitTitle, type FeeLabels, type LiveCourse, type UgEligibility } from "./LiveCourses";
 import { Heading, KeepYears } from "./parts";
 import { useCenterTab } from "./useCenterTab";
-import { FEE_TABS, FEES_TAB_EVENT, type FeeTab } from "./feeTabs";
+import { GlobalPartnerships } from "./GlobalPartnerships";
+import { FEES_TAB_EVENT, feeTabsFor, type FeeTab } from "./feeTabs";
 
 
 const WHY_ICONS: LucideIcon[] = [Wallet, GraduationCap, House, ReceiptText, Headset];
@@ -109,6 +110,8 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
   const [group, setGroup] = useState(groups[0]);
   const strip = useCenterTab<HTMLDivElement>(group);
   const shown = table.rows.filter((r) => r.group === group);
+  /** one or two fee columns fit a phone without scrolling */
+  const compact = table.columns.length <= 2;
   return (
     <div>
       {groups.length > 1 && (
@@ -129,13 +132,14 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
           })}
         </div>
       )}
+      {table.intro && <p className="mt-4 text-sm font-semibold text-ink">{table.intro}</p>}
       <div className="mt-4 overflow-x-auto rounded-xl border border-line">
-        <table className="w-full min-w-[56rem] text-left text-sm">
+        <table className={`w-full text-left text-sm ${compact ? "max-sm:text-[0.8125rem]" : "min-w-[56rem]"}`}>
           <thead className="bg-brand text-white">
             <tr>
-              <th scope="col" className="sticky left-0 z-10 w-[9rem] bg-brand px-3 py-3 sm:w-[15rem] sm:px-4 align-bottom font-semibold">Programme</th>
+              <th scope="col" className={`sticky left-0 z-10 bg-brand px-3 py-3 sm:px-4 align-bottom font-semibold ${compact ? "max-sm:pr-1 sm:w-1/2" : "w-[9rem] sm:w-[15rem]"}`}>Programme</th>
               {table.columns.map((col) => (
-                <th key={col.label} scope="col" className="px-3 py-3 text-right align-bottom font-semibold leading-snug">
+                <th key={col.label} scope="col" className={`py-3 text-right align-bottom font-semibold leading-snug ${compact ? "px-1.5 max-sm:last:pr-3 sm:px-4" : "px-3"}`}>
                   {col.label}
                   {col.sub && <span className="mt-0.5 block text-xs font-medium text-white/80">{col.sub}</span>}
                 </th>
@@ -148,12 +152,12 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
               const bg = i % 2 ? "bg-surface-alt" : "bg-white";
               return (
                 <tr key={r.title} className={bg}>
-                  <th scope="row" className={`sticky left-0 z-10 px-3 py-2.5 font-normal text-ink sm:px-4 ${bg}`}>
-                    {degree && <span className="mr-1.5 font-semibold text-brand">{degree}</span>}
+                  <th scope="row" className={`sticky left-0 z-10 px-3 py-2.5 font-normal text-ink sm:px-4 ${compact ? "max-sm:pr-1" : ""} ${bg}`}>
+                    {degree && <span className={`mr-1.5 font-semibold text-brand ${compact ? "max-sm:block" : ""}`}>{degree}</span>}
                     {name}
                   </th>
                   {r.values.map((v, j) => (
-                    <td key={j} className="whitespace-nowrap px-3 py-2.5 text-right font-semibold text-ink">
+                    <td key={j} className={`whitespace-nowrap py-2.5 text-right font-semibold text-ink ${compact ? "px-1.5 max-sm:last:pr-3 sm:px-4" : "px-3"}`}>
                       {v}
                       {r.subs?.[j] && <span className="block text-xs font-medium text-muted">{r.subs[j]}</span>}
                     </td>
@@ -169,10 +173,18 @@ function FeeMatrix({ table, note }: { table: IntlFeeTable; note?: string }) {
   );
 }
 
+/** NRI / PIO / OCI tab: USD fee without and with hostel, for the courses that have one */
+const nriTable = (items: LiveCourse[]): IntlFeeTable => ({
+  intro: "Annual Fee for NRI / PIO / OCI (USD, All-Inclusive, After Scholarship)",
+  columns: [{ label: "Without Hostel" }, { label: "With Hostel" }],
+  rows: items.flatMap((c) => (c.feesNri ? [{ group: c.faculty, title: cleanTitle(c.title).replace("*", ""), values: [c.feesNri.withoutHostel, c.feesNri.withHostel] }] : [])),
+});
+
 export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; items: LiveCourse[]; feeLabels?: FeeLabels }) {
-  const tabs = FEE_TABS.filter((t) => !data.tabs || data.tabs.includes(t.id)).map((t) => ({ id: t.id, label: data.tabLabels?.[t.id] ?? t.label }));
+  const tabs = feeTabsFor(data.tabs).map((t) => ({ id: t.id, label: data.tabLabels?.[t.id] ?? t.label }));
   const [tab, setTab] = useState<FeeTab>(tabs[0]?.id ?? "domestic");
   const strip = useCenterTab<HTMLDivElement>(tab);
+  const nri = useMemo(() => nriTable(items), [items]);
 
   useEffect(() => {
     const fromHash = () => {
@@ -238,6 +250,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
               <FeeNotes notes={registrationNote} />
             </div>
           </div>
+          {data.partnerships && <GlobalPartnerships data={data.partnerships} />}
           {/* why choose: one row of reasons */}
           <div className="border-t border-white/10 bg-white/[0.04] py-8 lg:py-10">
             <div className="container-x">
@@ -267,7 +280,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
           <Heading eyebrow="Fee Structure" Icon={IndianRupee}>
             <KeepYears text={`Fee Structure ${data.feeYear ?? "2027–28"}`} />
           </Heading>
-          <div ref={strip} role="tablist" aria-label="Fee structure" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:justify-center">
+          <div ref={strip} role="tablist" aria-label="Fee structure" className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:[justify-content:safe_center]">
             {tabs.map((t) => {
               const on = t.id === tab;
               return (
@@ -289,6 +302,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
 
           <div id={`fees-panel-${tab}`} role="tabpanel" aria-labelledby={`fees-tab-${tab}`} className="mt-6 rounded-[var(--radius-card)] border border-line bg-white p-4 sm:p-6">
             {tab === "domestic" && <FeeTable items={items} pick={(x) => x.fees} valueHead={feeLabels?.domestic ?? "Fees (INR)"} note="Course-wise eligibility and details are under View details in Programmes." />}
+            {tab === "nri" && <FeeMatrix table={nri} />}
             {tab === "international" && data.feeTable && (
               <FeeMatrix table={data.feeTable} note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined} />
             )}

@@ -290,7 +290,7 @@
         "B.Tech – Computer Science and Engineering with Specialization in Big data Analytics",
         "B.Tech – Computer Science and Engineering with Specialization in Internet Of Things",
         "B.Tech – Computer Science and Engineering with Specialization in Cyber Security",
-        "B.Tech - Electronics and Communications Engineering with specialization in Data Science",
+        "B.Tech - Electronics and Communication Engineering with specialization in Data Science",
         "B.Tech – Electrical and Electronics Engineering",
         "B.Tech – Electronics and Communication Engineering",
         "B.Tech – Information Technology",
@@ -611,7 +611,7 @@
             ]
           }
         },
-        "B.Tech - Electronics and Communications Engineering with specialization in Data Science": {
+        "B.Tech - Electronics and Communication Engineering with specialization in Data Science": {
           "duration": "3 years",
           "fees": "₹2,75,000",
           "profile": {
@@ -750,7 +750,11 @@
             "Bioinformatics"
           ]
         },
-        "feesForeign": "USD 3,250"
+        "feesForeign": "USD 3,250",
+        "feesNri": {
+          "withoutHostel": "USD 2,800",
+          "withHostel": "USD 4,450"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -814,7 +818,11 @@
             "Ph.D. and research programmes"
           ]
         },
-        "feesForeign": "USD 3,375"
+        "feesForeign": "USD 3,350",
+        "feesNri": {
+          "withoutHostel": "USD 3,050",
+          "withHostel": "USD 4,700"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -846,7 +854,11 @@
             "Transportation Engineering"
           ]
         },
-        "feesForeign": "USD 3,000"
+        "feesForeign": "USD 3,000",
+        "feesNri": {
+          "withoutHostel": "USD 2,200",
+          "withHostel": "USD 3,850"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -878,7 +890,11 @@
             "AI and Machine Learning"
           ]
         },
-        "feesForeign": "USD 3,875"
+        "feesForeign": "USD 3,850",
+        "feesNri": {
+          "withoutHostel": "USD 4,150",
+          "withHostel": "USD 5,800"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -910,7 +926,11 @@
             "Computer Science"
           ]
         },
-        "feesForeign": "USD 3,875"
+        "feesForeign": "USD 3,850",
+        "feesNri": {
+          "withoutHostel": "USD 4,150",
+          "withHostel": "USD 5,800"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -943,7 +963,11 @@
             "AI and Machine Learning"
           ]
         },
-        "feesForeign": "USD 3,625"
+        "feesForeign": "USD 3,650",
+        "feesNri": {
+          "withoutHostel": "USD 3,600",
+          "withHostel": "USD 5,250"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -975,7 +999,11 @@
             "Technology Management"
           ]
         },
-        "feesForeign": "USD 3,625"
+        "feesForeign": "USD 3,650",
+        "feesNri": {
+          "withoutHostel": "USD 3,600",
+          "withHostel": "USD 5,250"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1007,7 +1035,11 @@
             "Robotics"
           ]
         },
-        "feesForeign": "USD 4,000"
+        "feesForeign": "USD 4,000",
+        "feesNri": {
+          "withoutHostel": "USD 4,450",
+          "withHostel": "USD 6,100"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1039,7 +1071,11 @@
             "Distributed Systems"
           ]
         },
-        "feesForeign": "USD 3,625"
+        "feesForeign": "USD 3,650",
+        "feesNri": {
+          "withoutHostel": "USD 3,600",
+          "withHostel": "USD 5,250"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1071,7 +1107,11 @@
             "AR/VR technologies"
           ]
         },
-        "feesForeign": "USD 3,500"
+        "feesForeign": "USD 3,500",
+        "feesNri": {
+          "withoutHostel": "USD 3,350",
+          "withHostel": "USD 5,000"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1103,7 +1143,11 @@
             "Business Analytics"
           ]
         },
-        "feesForeign": "USD 3,625"
+        "feesForeign": "USD 3,650",
+        "feesNri": {
+          "withoutHostel": "USD 3,600",
+          "withHostel": "USD 5,250"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1135,7 +1179,11 @@
             "Robotics and Automation"
           ]
         },
-        "feesForeign": "USD 3,625"
+        "feesForeign": "USD 3,650",
+        "feesNri": {
+          "withoutHostel": "USD 3,600",
+          "withHostel": "USD 5,250"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1167,12 +1215,16 @@
             "Digital Forensics"
           ]
         },
-        "feesForeign": "USD 3,750"
+        "feesForeign": "USD 3,750",
+        "feesNri": {
+          "withoutHostel": "USD 3,900",
+          "withHostel": "USD 5,550"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
         "section": "UNDERGRADUATE COURSES (DURATION 4 YEARS)",
-        "title": "B.Tech Electronics and Communications Engineering with specialization in Data Science",
+        "title": "B.Tech Electronics and Communication Engineering with specialization in Data Science",
         "eligibility": "Eligibility Criteria - A 60% Minimum marks in Physics, Chemistry & Maths (PCM/PMO)",
         "lateralEntry": false,
         "partTime": false,
@@ -1199,7 +1251,11 @@
             "ECE"
           ]
         },
-        "feesForeign": "USD 3,500"
+        "feesForeign": "USD 3,500",
+        "feesNri": {
+          "withoutHostel": "USD 3,350",
+          "withHostel": "USD 5,000"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1231,7 +1287,11 @@
             "Renewable Energy"
           ]
         },
-        "feesForeign": "USD 3,125"
+        "feesForeign": "USD 3,150",
+        "feesNri": {
+          "withoutHostel": "USD 2,500",
+          "withHostel": "USD 4,150"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1266,7 +1326,11 @@
             "Signal processing"
           ]
         },
-        "feesForeign": "USD 3,375"
+        "feesForeign": "USD 3,350",
+        "feesNri": {
+          "withoutHostel": "USD 3,050",
+          "withHostel": "USD 4,700"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1298,7 +1362,11 @@
             "Data Science"
           ]
         },
-        "feesForeign": "USD 3,375"
+        "feesForeign": "USD 3,350",
+        "feesNri": {
+          "withoutHostel": "USD 3,050",
+          "withHostel": "USD 4,700"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1330,7 +1398,11 @@
             "Robotics and Automation"
           ]
         },
-        "feesForeign": "USD 3,000"
+        "feesForeign": "USD 3,000",
+        "feesNri": {
+          "withoutHostel": "USD 2,200",
+          "withHostel": "USD 3,850"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1392,7 +1464,11 @@
             "Specialised research in computing and technology"
           ]
         },
-        "feesForeign": "USD 2,400"
+        "feesForeign": "USD 2,400",
+        "feesNri": {
+          "withoutHostel": "USD 1,350",
+          "withHostel": "USD 3,000"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1422,7 +1498,11 @@
             "Research in intelligent systems and computational applications"
           ]
         },
-        "feesForeign": "USD 2,400"
+        "feesForeign": "USD 2,400",
+        "feesNri": {
+          "withoutHostel": "USD 1,350",
+          "withHostel": "USD 3,000"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1518,7 +1598,11 @@
             "Electrical Engineering"
           ]
         },
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1549,7 +1633,11 @@
             "Computational Engineering"
           ]
         },
-        "feesForeign": "USD 2,400"
+        "feesForeign": "USD 2,400",
+        "feesNri": {
+          "withoutHostel": "USD 1,350",
+          "withHostel": "USD 3,000"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1580,7 +1668,11 @@
             "Infrastructure Management"
           ]
         },
-        "feesForeign": "USD 2,400"
+        "feesForeign": "USD 2,400",
+        "feesNri": {
+          "withoutHostel": "USD 1,350",
+          "withHostel": "USD 3,000"
+        }
       },
       {
         "faculty": "ENGINEERING PROGRAMME",
@@ -1610,7 +1702,11 @@
             "Advanced research in structural materials and infrastructure"
           ]
         },
-        "feesForeign": "USD 2,400"
+        "feesForeign": "USD 2,400",
+        "feesNri": {
+          "withoutHostel": "USD 1,350",
+          "withHostel": "USD 3,000"
+        }
       },
       {
         "faculty": "ARCHITECTURE PROGRAMME",
@@ -1647,7 +1743,11 @@
             "Ph.D. in Architecture"
           ]
         },
-        "feesForeign": "USD 3,000"
+        "feesForeign": "USD 3,000",
+        "feesNri": {
+          "withoutHostel": "USD 2,200",
+          "withHostel": "USD 3,850"
+        }
       },
       {
         "faculty": "ARCHITECTURE PROGRAMME",
@@ -1687,7 +1787,11 @@
             "Ph.D. in Design and Built Environment"
           ]
         },
-        "feesForeign": "USD 2,750"
+        "feesForeign": "USD 2,750",
+        "feesNri": {
+          "withoutHostel": "USD 1,650",
+          "withHostel": "USD 3,300"
+        }
       },
       {
         "faculty": "ARCHITECTURE PROGRAMME",
@@ -1719,7 +1823,11 @@
             "Design research"
           ]
         },
-        "feesForeign": "USD 2,750"
+        "feesForeign": "USD 2,750",
+        "feesNri": {
+          "withoutHostel": "USD 1,650",
+          "withHostel": "USD 3,300"
+        }
       },
       {
         "faculty": "ARCHITECTURE PROGRAMME",
@@ -1758,7 +1866,11 @@
             "Advanced studies in Urban Development and Built Environment"
           ]
         },
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -1787,7 +1899,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -1817,7 +1933,11 @@
             "Postgraduate Diploma in Corporate Governance"
           ]
         },
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -1846,7 +1966,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -1875,7 +1999,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -1907,7 +2035,11 @@
             "MBA in Accounting"
           ]
         },
-        "feesForeign": "USD 2,600"
+        "feesForeign": "USD 2,600",
+        "feesNri": {
+          "withoutHostel": "USD 1,800",
+          "withHostel": "USD 3,450"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -1939,7 +2071,11 @@
             "Professional Courses in Strategic Management"
           ]
         },
-        "feesForeign": "USD 2,425"
+        "feesForeign": "USD 2,450",
+        "feesNri": {
+          "withoutHostel": "USD 1,400",
+          "withHostel": "USD 3,050"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -1971,7 +2107,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,25,000",
-        "feesForeign": "USD 2,425"
+        "feesForeign": "USD 2,450",
+        "feesNri": {
+          "withoutHostel": "USD 1,400",
+          "withHostel": "USD 3,050"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2001,7 +2141,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2030,7 +2174,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,00,000",
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2060,7 +2208,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,00,000",
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2094,7 +2246,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,20,000",
-        "feesForeign": "USD 2,400"
+        "feesForeign": "USD 2,400",
+        "feesNri": {
+          "withoutHostel": "USD 1,350",
+          "withHostel": "USD 3,000"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2127,7 +2283,11 @@
             "Master's in Business Analytics"
           ]
         },
-        "feesForeign": "USD 2,400"
+        "feesForeign": "USD 2,400",
+        "feesNri": {
+          "withoutHostel": "USD 1,350",
+          "withHostel": "USD 3,000"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2156,7 +2316,11 @@
             "Master's in Business Administration (MBA) with Finance specialization"
           ]
         },
-        "feesForeign": "USD 2,600"
+        "feesForeign": "USD 2,600",
+        "feesNri": {
+          "withoutHostel": "USD 1,800",
+          "withHostel": "USD 3,450"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2192,12 +2356,16 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹60,000",
-        "feesForeign": "USD 2,100"
+        "feesForeign": "USD 2,100",
+        "feesNri": {
+          "withoutHostel": "USD 650",
+          "withHostel": "USD 2,300"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "UNDERGRADUATE COURSES (DURATION 3 YEARS)",
-        "title": "B.A* - Journalism and Mass Communications",
+        "title": "B.A* - Journalism and Mass Communication",
         "eligibility": "A pass in 10 + 2 (Higher Secondary) any group with a minimum aggregate of 50%",
         "lateralEntry": false,
         "partTime": false,
@@ -2223,7 +2391,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹60,000",
-        "feesForeign": "USD 2,100"
+        "feesForeign": "USD 2,100",
+        "feesNri": {
+          "withoutHostel": "USD 650",
+          "withHostel": "USD 2,300"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2256,7 +2428,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2287,7 +2463,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2318,7 +2498,11 @@
             "M.Sc. in Business Analytics"
           ]
         },
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2347,7 +2531,11 @@
             "Postgraduate Diploma in Bioinformatics"
           ]
         },
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,450",
+        "feesNri": {
+          "withoutHostel": "USD 1,500",
+          "withHostel": "USD 3,150"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2376,7 +2564,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2406,7 +2598,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2440,7 +2636,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2473,7 +2673,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,10,000",
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2505,7 +2709,11 @@
             "Master's in Big Data Analytics"
           ]
         },
-        "feesForeign": "USD 2,350"
+        "feesForeign": "USD 2,350",
+        "feesNri": {
+          "withoutHostel": "USD 1,200",
+          "withHostel": "USD 2,850"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2533,7 +2741,11 @@
             "M.Sc Maths"
           ]
         },
-        "feesForeign": "USD 2,100"
+        "feesForeign": "USD 2,100",
+        "feesNri": {
+          "withoutHostel": "USD 650",
+          "withHostel": "USD 2,300"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2562,7 +2774,11 @@
             "Master's in Applied Statistics"
           ]
         },
-        "feesForeign": "USD 2,100"
+        "feesForeign": "USD 2,100",
+        "feesNri": {
+          "withoutHostel": "USD 650",
+          "withHostel": "USD 2,300"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2592,7 +2808,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,00,000",
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2628,7 +2848,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,00,000",
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2663,7 +2887,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹90,000",
-        "feesForeign": "USD 2,250"
+        "feesForeign": "USD 2,250",
+        "feesNri": {
+          "withoutHostel": "USD 1,000",
+          "withHostel": "USD 2,650"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2692,7 +2920,12 @@
         },
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
-        "fees": "₹60,000"
+        "fees": "₹60,000",
+        "feesForeign": "USD 2,100",
+        "feesNri": {
+          "withoutHostel": "USD 650",
+          "withHostel": "USD 2,300"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2725,7 +2958,11 @@
             "Professional Certifications in Film Editing or Visual Effects"
           ]
         },
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,450",
+        "feesNri": {
+          "withoutHostel": "USD 1,500",
+          "withHostel": "USD 3,150"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2755,7 +2992,11 @@
             "Postgraduate Diploma in Fashion Merchandising"
           ]
         },
-        "feesForeign": "USD 2,200"
+        "feesForeign": "USD 2,200",
+        "feesNri": {
+          "withoutHostel": "USD 900",
+          "withHostel": "USD 2,550"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2784,7 +3025,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a Hons. degree in accordance with NEP regulations.",
         "fees": "₹1,00,000",
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2814,7 +3059,11 @@
             "Publishing and Editing Courses"
           ]
         },
-        "feesForeign": "USD 2,050"
+        "feesForeign": "USD 2,050",
+        "feesNri": {
+          "withoutHostel": "USD 550",
+          "withHostel": "USD 2,200"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2842,7 +3091,11 @@
             "Master of Business Administration (MBA)"
           ]
         },
-        "feesForeign": "USD 2,050"
+        "feesForeign": "USD 2,050",
+        "feesNri": {
+          "withoutHostel": "USD 550",
+          "withHostel": "USD 2,200"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2872,7 +3125,11 @@
             "Diploma in International Financial Reporting (DipIFR)"
           ]
         },
-        "feesForeign": "USD 2,000"
+        "feesForeign": "USD 2,000",
+        "feesNri": {
+          "withoutHostel": "USD 450",
+          "withHostel": "USD 2,100"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2903,12 +3160,16 @@
             "Networking and Conferences"
           ]
         },
-        "feesForeign": "USD 2,675"
+        "feesForeign": "USD 2,650",
+        "feesNri": {
+          "withoutHostel": "USD 1,500",
+          "withHostel": "USD 3,150"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
-        "title": "MCA - Computer Application with Specialization Generative AI",
+        "title": "MCA - Computer Applications with Specialization in Generative AI",
         "eligibility": "A Pass in BCA / B.Sc. in Computer Science / B.Sc. in Information Technology / B.Sc in Computer Technology / Bachelor Degree in Computer Science Engineering or equivalent Degree from a University recognized / certified by UGC / SRMIST / AIU (OR) A Pass in B.Sc. / B.Com. / B.A. from University recognized/certified by UGC / SRMIST / AIU with Mathematics/ Business Mathematics/ Statistics/Business Statistics/Applied Mathematics at 10+2 Level or at Graduation Level.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
@@ -2930,7 +3191,11 @@
             "Ph.D. in Artificial Intelligence or Generative Systems"
           ]
         },
-        "feesForeign": "USD 2,800"
+        "feesForeign": "USD 2,800",
+        "feesNri": {
+          "withoutHostel": "USD 1,800",
+          "withHostel": "USD 3,450"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -2959,12 +3224,16 @@
             "Professional Certifications"
           ]
         },
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
         "section": "POSTGRADUATE COURSES (DURATION 2 YEARS)",
-        "title": "M.Sc - Fashion Design",
+        "title": "M.Sc - Fashion Designing",
         "eligibility": "A pass in any UG degree.\nA minimum aggregate of 50% in UG.",
         "lateralEntry": false,
         "partTime": false,
@@ -2986,7 +3255,11 @@
             "Certification in Fashion Forecasting & Trend Analysis"
           ]
         },
-        "feesForeign": "USD 2,200"
+        "feesForeign": "USD 2,200",
+        "feesNri": {
+          "withoutHostel": "USD 900",
+          "withHostel": "USD 2,550"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -3014,7 +3287,11 @@
             "Research Internships"
           ]
         },
-        "feesForeign": "USD 2,300"
+        "feesForeign": "USD 2,300",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -3044,7 +3321,11 @@
             "Collaborative Projects and Internships"
           ]
         },
-        "feesForeign": "USD 2,200"
+        "feesForeign": "USD 2,200",
+        "feesNri": {
+          "withoutHostel": "USD 900",
+          "withHostel": "USD 2,550"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -3072,7 +3353,11 @@
             "MBA in Information Technology Management"
           ]
         },
-        "feesForeign": "USD 2,050"
+        "feesForeign": "USD 2,050",
+        "feesNri": {
+          "withoutHostel": "USD 550",
+          "withHostel": "USD 2,200"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -3100,7 +3385,11 @@
             "Master of Business Administration (MBA)"
           ]
         },
-        "feesForeign": "USD 2,050"
+        "feesForeign": "USD 2,050",
+        "feesNri": {
+          "withoutHostel": "USD 550",
+          "withHostel": "USD 2,200"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -3128,7 +3417,11 @@
             "Master of Business Administration (MBA)"
           ]
         },
-        "feesForeign": "USD 2,050"
+        "feesForeign": "USD 2,050",
+        "feesNri": {
+          "withoutHostel": "USD 550",
+          "withHostel": "USD 2,200"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -3146,7 +3439,11 @@
         "levelLabel": "Postgraduate",
         "duration": "1 Year",
         "fees": "₹90,000",
-        "feesForeign": "USD 1,950"
+        "feesForeign": "USD 1,950",
+        "feesNri": {
+          "withoutHostel": "USD 1,000",
+          "withHostel": "USD 2,650"
+        }
       },
       {
         "faculty": "LIBERAL ARTS AND BUSINESS STUDIES (formerly Faculty of Science and Humanities)",
@@ -3174,7 +3471,12 @@
           ]
         },
         "duration": "1 Year",
-        "fees": "₹30,000"
+        "fees": "₹30,000",
+        "feesForeign": "USD 1,650",
+        "feesNri": {
+          "withoutHostel": "USD 350",
+          "withHostel": "USD 2,000"
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -3205,7 +3507,11 @@
         "duration": "3 years",
         "durationNote": "Students can choose to add a 4th year to their education to obtain a BBA (Hons.) degree in accordance with NEP regulations.",
         "fees": "₹1,35,000",
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,450",
+        "feesNri": {
+          "withoutHostel": "USD 1,500",
+          "withHostel": "USD 3,150"
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -3236,7 +3542,11 @@
             "Doctor of Philosophy (Ph.D.) in Business Management"
           ]
         },
-        "feesForeign": "USD 2,475"
+        "feesForeign": "USD 2,450",
+        "feesNri": {
+          "withoutHostel": "USD 1,500",
+          "withHostel": "USD 3,150"
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -3261,7 +3571,11 @@
             "Project Management Professional (PMP)."
           ]
         },
-        "feesForeign": "USD 3,675"
+        "feesForeign": "USD 3,650",
+        "feesNri": {
+          "withoutHostel": "USD 3,700",
+          "withHostel": "USD 5,350"
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -3284,7 +3598,11 @@
             "Specialized certifications in AI, machine learning and big data"
           ]
         },
-        "feesForeign": "USD 3,775"
+        "feesForeign": "USD 3,750",
+        "feesNri": {
+          "withoutHostel": "USD 3,950",
+          "withHostel": "USD 5,600"
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -3306,7 +3624,11 @@
             "Data Science, specialized certifications (e.g., SAS, Tableau, SQL, Google Analytics)."
           ]
         },
-        "feesForeign": "USD 3,775"
+        "feesForeign": "USD 3,750",
+        "feesNri": {
+          "withoutHostel": "USD 3,950",
+          "withHostel": "USD 5,600"
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -3324,7 +3646,11 @@
         "levelLabel": "Postgraduate Diploma",
         "duration": "1 Year",
         "fees": "₹1,00,000",
-        "feesForeign": "USD 2,000"
+        "feesForeign": "USD 2,000",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "MANAGEMENT PROGRAMME",
@@ -3342,7 +3668,11 @@
         "levelLabel": "Postgraduate Diploma",
         "duration": "1 Year",
         "fees": "₹1,00,000",
-        "feesForeign": "USD 2,000"
+        "feesForeign": "USD 2,000",
+        "feesNri": {
+          "withoutHostel": "USD 1,100",
+          "withHostel": "USD 2,750"
+        }
       },
       {
         "faculty": "WORKING PROFESSIONAL COURSES(WPC)",
@@ -4907,7 +5237,8 @@
     "24 Dec 2026: hostel price label \"International Hostel Package\" changed to \"NRI / PIO / OCI Hostel Fee\" (client). Price unchanged.",
     "24 Dec 2026: \"Domestic category – Based on type of hostel\" box added under the NRI / PIO / OCI hostel fee (client).",
     "24 Dec 2026: M.Tech. Admissions 2027–28 (client PDF on Google Drive, opened in a popup): programmes.pgHighlight card above the full-time M.Tech. courses, PDF links in the Eligibility section and hero, eligibility and duration of the 8 full-time M.Tech. courses. Tuition fees and part-time courses unchanged (not in the PDF).",
-    "28 Dec 2026: 'SRM Ramapuram FLABS updation.doc': new programme Diploma in Yoga (FLABS, 1 Year, Rs 30,000), text verbatim. No USD fee supplied, so feesForeign is not set."
+    "28 Dec 2026: 'SRM Ramapuram FLABS updation.doc': new programme Diploma in Yoga (FLABS, 1 Year, Rs 30,000), text verbatim. No USD fee supplied, so feesForeign is not set.",
+    "30 Dec 2026: 'SRMIST_Ramapuram_International_Fee_LP-Correction file.docx': feesNri (USD, without / with hostel) for 82 courses, new fee tab 'NRI / PIO / OCI (USD)'; feesForeign set to the same table (values now rounded to 50). 'LP-Correction-SRMIST-RMP.docx': international.partnerships (Global Partnerships band above 'Why choose', menu entry); map and '300+ MoUs' from the brochure 'SRM IST 6 pages_.pdf'."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
@@ -4938,8 +5269,16 @@
     "eyebrow": "International Admissions 2027–2028",
     "feeYear": "2027–2028",
     "shortTabLabels": true,
+    "tabs": [
+      "domestic",
+      "nri",
+      "international",
+      "hostel",
+      "scholarships"
+    ],
     "tabLabels": {
       "domestic": "Domestic / NRI / PIO / OCI Fee Structure",
+      "nri": "NRI / PIO / OCI (USD) Fee Structure",
       "international": "Foreign Nationals Fee Structure"
     },
     "heading": "World-Class Education. Competitive Fees. Global Opportunities.",
@@ -4952,6 +5291,57 @@
       "Overseas Citizens of India (OCI)",
       "NRI-sponsored students"
     ],
+    "partnerships": {
+      "menuLabel": "Global Partnerships",
+      "heading": "Global Partnerships",
+      "badge": "300+ MoUs",
+      "map": {
+        "src": "/assets/ramapuram/campus/global-partnerships-map.webp",
+        "alt": "World map of SRMIST partner universities: UC Davis, Binghamton University, Illinois Tech, Universidad de Concepción, Universidade Federal de Santa Maria, University of Oxford, EPITA, University of Wisconsin–Madison, King's College London, Cranfield University, Manicaland State University, Bahir Dar University, Waseda University, Tsinghua University, Universiti Teknologi Malaysia, Universiti Malaya, National University of Singapore, Deakin University, University of Melbourne, University of Western Australia and University of Otago",
+        "width": 2200,
+        "height": 1048
+      },
+      "programmesHeading": "Global Opportunities / Education Abroad / Reach for the World",
+      "programmes": [
+        {
+          "title": "Semester Abroad Programme",
+          "points": [
+            "Study at a partner university abroad for one semester.",
+            "Experience a new culture and global learning environment.",
+            "Earn transferable academic credits during the semester.",
+            "Continue your academic journey at SRMIST and earn your degree."
+          ]
+        },
+        {
+          "title": "Twinning / Transfer Programs",
+          "points": [
+            "Complete the first 2 years of your degree at SRMIST.",
+            "Transfer your earned credits to a partnering university through the twinning/transfer programme.",
+            "Complete the remaining duration of your degree at the partner university.",
+            "Graduate with an internationally recognised academic pathway."
+          ]
+        },
+        {
+          "title": "Pathway Programmes",
+          "durations": {
+            "label": "Duration Category",
+            "items": [
+              "3.5+1.5",
+              "4+1",
+              "3.5+2",
+              "3+2",
+              "3+1+1"
+            ]
+          },
+          "points": [
+            "Complete the first 3+ years of your undergraduate degree at SRMIST.",
+            "Continue in a specific major that leads toward a Master's degree.",
+            "Gain International academic exposure and experience a global learning environment.",
+            "List of Sample Universities: University of Western Australia, Binghamton University, University of Queensland, Deakin University, Drexel University."
+          ]
+        }
+      ]
+    },
     "whyHeading": "Why choose SRMIST Ramapuram?",
     "why": [
       "Competitive international tuition fees",

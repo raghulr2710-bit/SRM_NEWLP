@@ -20,7 +20,7 @@ import { ScrollProgress, SectionTabs, type TabItem } from "./LiveMotion";
 import { EligibilityBlock, IntlFees } from "./IntlFees";
 import { PgHeroLink } from "./PgHighlight";
 import type { FeeLabels } from "./LiveCourses";
-import { FEE_TABS, FEES_TAB_EVENT } from "./feeTabs";
+import { FEES_TAB_EVENT, feeTabsFor, PARTNERSHIPS_ID } from "./feeTabs";
 
 
 /** Per-institution identity: palette, hero visual, globe. Content lives in LiveData. */
@@ -134,7 +134,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
     // no Fee Structure item when the site lists no fee tabs (international.tabs: [])
     ...(live.international?.tabs?.length === 0
       ? []
-      : [{ id: "fees", label: "Fee Structure", icon: "Wallet", children: FEE_TABS.filter((t) => !live.international?.tabs || live.international.tabs.includes(t.id)).map((t) => ({ id: `fees-${t.id}`, label: (live.international?.tabLabels?.[t.id] ?? t.label).replace(live.international?.shortTabLabels ? / Fee Structure$/ : /$^/, ""), target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })) } as TabItem]),
+      : [{ id: "fees", label: "Fee Structure", icon: "Wallet", children: [...feeTabsFor(live.international?.tabs).map((t) => ({ id: `fees-${t.id}`, label: (live.international?.tabLabels?.[t.id] ?? t.label).replace(live.international?.shortTabLabels ? / Fee Structure$/ : /$^/, ""), target: "fee-tabs", event: FEES_TAB_EVENT, detail: t.id })), ...(live.international?.partnerships ? [{ id: PARTNERSHIPS_ID, label: live.international.partnerships.menuLabel, target: PARTNERSHIPS_ID }] : [])] } as TabItem]),
     { id: "eligibility", label: "Eligibility", icon: "ClipboardCheck" },
     { id: ENQUIRY_ANCHOR, label: "Apply Now", icon: "Send", cta: true },
   ];
