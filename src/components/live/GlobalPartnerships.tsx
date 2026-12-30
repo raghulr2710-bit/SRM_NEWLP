@@ -8,8 +8,11 @@ const ICONS: LucideIcon[] = [Plane, ArrowLeftRight, GraduationCap];
 /** Global Partnerships band inside the international intro (above "Why choose …"): optional partner map + study-abroad routes. */
 export function GlobalPartnerships({ data }: { data: NonNullable<LiveInternational["partnerships"]> }) {
   return (
-    <div id={PARTNERSHIPS_ID} className="scroll-mt-16 border-t border-white/10 py-10 lg:py-14">
-      <div className="container-x">
+    <div id={PARTNERSHIPS_ID} className="relative scroll-mt-16 overflow-hidden border-t border-white/10 py-10 lg:py-14">
+      {data.mapBg && (
+        <Image src={data.mapBg.src} alt="" aria-hidden="true" width={data.mapBg.width} height={data.mapBg.height} sizes="(min-width:1024px) 100vw, 900px" className="pointer-events-none absolute left-1/2 top-4 w-[56rem] max-w-none -translate-x-1/2 opacity-20 lg:top-1/2 lg:w-full lg:-translate-y-1/2" />
+      )}
+      <div className="container-x relative">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
           <h2 className="font-display text-[1.75rem] leading-tight text-white sm:text-4xl">{data.heading}</h2>
           {data.badge && (

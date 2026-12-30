@@ -5240,7 +5240,8 @@
     "24 Dec 2026: M.Tech. Admissions 2027–28 (client PDF on Google Drive, opened in a popup): programmes.pgHighlight card above the full-time M.Tech. courses, PDF links in the Eligibility section and hero, eligibility and duration of the 8 full-time M.Tech. courses. Tuition fees and part-time courses unchanged (not in the PDF).",
     "28 Dec 2026: 'SRM Ramapuram FLABS updation.doc': new programme Diploma in Yoga (FLABS, 1 Year, Rs 30,000), text verbatim. No USD fee supplied, so feesForeign is not set.",
     "30 Dec 2026: 'SRMIST_Ramapuram_International_Fee_LP-Correction file.docx': feesNri (USD, without / with hostel) for 82 courses, new fee tab 'NRI / PIO / OCI (USD)'; feesForeign set to the same table (values now rounded to 50). 'LP-Correction-SRMIST-RMP.docx': international.partnerships (Global Partnerships band above 'Why choose', menu entry); map and '300+ MoUs' from the brochure 'SRM IST 6 pages_.pdf'.",
-    "30 Dec 2026: Global Partnerships: partner map alone removed on request. M.Tech. PDF button without 'Download', popup without the download button (pdf.viewOnly)."
+    "30 Dec 2026: Global Partnerships: partner map alone removed on request. M.Tech. PDF button without 'Download', popup without the download button (pdf.viewOnly).",
+    "30 Dec 2026: plain world map (shape taken from the client's partner map, logos removed) as the Global Partnerships background, on request."
   ],
   "faqs": {
     "heading": "Frequently Asked Questions",
@@ -5297,6 +5298,12 @@
       "menuLabel": "Global Partnerships",
       "heading": "Global Partnerships",
       "badge": "300+ MoUs",
+      "mapBg": {
+        "src": "/assets/ramapuram/campus/global-map-bg.webp",
+        "alt": "",
+        "width": 1800,
+        "height": 857
+      },
       "programmesHeading": "Global Opportunities / Education Abroad / Reach for the World",
       "programmes": [
         {

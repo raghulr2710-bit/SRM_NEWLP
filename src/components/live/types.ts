@@ -231,6 +231,8 @@ export interface LiveInternational {
     heading: string;
     badge?: string;
     map?: LiveImg;
+    /** plain world map (white shape, transparent) shown softly behind the band */
+    mapBg?: LiveImg;
     programmesHeading: string;
     programmes: { title: string; durations?: { label: string; items: string[] }; points: string[] }[];
   };
