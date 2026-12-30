@@ -1149,10 +1149,6 @@
         "href": "tel:18002022535"
       },
       {
-        "display": "0431-2258980",
-        "href": "tel:+914312258980"
-      },
-      {
         "display": "0431-2258990",
         "href": "tel:+914312258990"
       }
@@ -1203,7 +1199,8 @@
     "Client update (SRM TRP - International Fee (1).xlsx, Dec 2026): international tab now shows the full sheet (fee before waiver, 40% waiver, NRI/OCI without / with hostel after waiver, Foreign National all-inclusive, Nepal & Bhutan INR/year with 4-year package for UG) and the ₹18,000 one-time registration fee; card feesForeign updated to the sheet's Foreign National all-inclusive column.",
     "28 Dec 2026: M.E. Admissions 2027–28 (client PDF): stipend row, eligible qualifications of the 2 M.E. programmes, PG eligibility card, banner link.",
     "28 Dec 2026: 'SRM TRP - International Fee (Revised).xlsx': international fee table and card feesForeign updated. Sheet heads the PG Nepal & Bhutan column 'INR/year (2-year package)' with 2,00,000; shown as given, to be confirmed whether it is per year or for 2 years.",
-    "30 Dec 2026 'SRM TRP - Landing page corrections.docx': Eligibility section = international.admissionCategories (replaces UG / PG cards and the M.E. eligibility block); M.E. PDF download removed (driveId was 1Zt2znXRfXAzNXPozzltkioakpv4R0-jg); separate fee tabs NRI / OCI / PIO, Foreign Nationals, Nepal / Bhutan; registration fee also 180 USD; office phone 0431-2258980 / 2258990."
+    "30 Dec 2026 'SRM TRP - Landing page corrections.docx': Eligibility section = international.admissionCategories (replaces UG / PG cards and the M.E. eligibility block); M.E. PDF download removed (driveId was 1Zt2znXRfXAzNXPozzltkioakpv4R0-jg); separate fee tabs NRI / OCI / PIO, Foreign Nationals, Nepal / Bhutan; registration fee also 180 USD; office phone 0431-2258980 / 2258990.",
+    "30 Dec 2026: 0431-2258980 removed on request; 0431-2258990 kept. Documents Required is a toggle in each Eligibility card."
   ],
   "steps": {
     "heading": "Your admission, step by step",
