@@ -36,6 +36,8 @@ export interface LiveSiteConfig {
     /** pale brand tints for the highlight-banner card */
     brandTint: string;
     brandTint2: string;
+    /** font for the ₹ sign alone, when the display font draws it too thin */
+    rupeeFont?: string;
     /** highlight colour (gold on Ramapuram) + deeper shade for the hero circle */
     hl: string;
     hlDeep: string;
@@ -175,6 +177,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
     "--hl-deep": pal.hlDeep,
     "--hl-soft": pal.hlSoft,
     "--hl-ink": pal.hlInk,
+    ...(pal.rupeeFont ? { "--rupee-font": pal.rupeeFont } : {}),
     ...(pal.buttonRadius ? { "--btn-radius": pal.buttonRadius } : {}),
   } as CSSProperties;
   const S = { ...defaultSections, ...site.sections };
@@ -283,7 +286,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                     <PgHeroLink data={live.programmes.pgHighlight} />
                   </div>
                 )}
-                {/* Looping international scholarship cards (pauses on hover/focus; static list for reduced motion) */}
+                {/* Looping international scholarship cards (pauses on hover/focus; static list for reduced motion – 4 or more cards sit two per row on desktop, a single column would run out of the hero) */}
                 {live.hero.scholarships?.items.length ? (
                   <div className="hero-rise mt-6 max-w-[34rem]" style={d(0.26)}>
                     <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-brand">
@@ -291,15 +294,15 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
                       {live.hero.scholarships.heading}
                     </p>
                     <div className="marquee relative mt-3 overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_5%,black_95%,transparent)] motion-reduce:[mask-image:none]">
-                      <ul aria-label={live.hero.scholarships.heading} className="marquee-track flex w-max gap-3 py-1 pr-3 motion-reduce:w-auto motion-reduce:flex-col motion-reduce:pr-0" style={{ "--marquee-duration": "34s" } as CSSProperties}>
+                      <ul aria-label={live.hero.scholarships.heading} className={`marquee-track flex w-max gap-3 py-1 pr-3 motion-reduce:w-auto motion-reduce:flex-col motion-reduce:pr-0 ${live.hero.scholarships.items.length > 3 ? "lg:motion-reduce:grid lg:motion-reduce:grid-cols-2 lg:motion-reduce:gap-2" : ""}`} style={{ "--marquee-duration": "34s" } as CSSProperties}>
                         {[0, 1].map((copy) =>
                           live.hero.scholarships!.items.map((s) => (
-                            <li key={`${copy}-${s.title}`} aria-hidden={copy ? true : undefined} className={`flex w-[19rem] shrink-0 items-center gap-2.5 rounded-xl border border-line bg-white/95 px-3 py-2.5 sm:w-[22rem] lg:w-[27rem] motion-reduce:w-auto ${copy ? "motion-reduce:hidden" : ""}`}>
+                            <li key={`${copy}-${s.title}`} aria-hidden={copy ? true : undefined} className={`flex w-[19rem] shrink-0 items-center gap-2.5 rounded-xl border border-line bg-white/95 px-3 py-2.5 sm:w-[22rem] lg:w-[27rem] motion-reduce:w-auto ${live.hero.scholarships!.items.length > 3 ? "lg:motion-reduce:w-auto lg:motion-reduce:min-w-0 lg:motion-reduce:gap-2 lg:motion-reduce:px-2 lg:motion-reduce:py-2" : ""} ${copy ? "motion-reduce:hidden" : ""}`}>
                               <span className="flex h-10 min-w-10 shrink-0 items-center justify-center rounded-lg bg-brand px-1.5 font-display text-[0.8125rem] font-bold text-white">
                                 {s.value ?? <Globe2 aria-hidden="true" className="h-4 w-4 text-[var(--hl)]" strokeWidth={2} />}
                               </span>
                               <span className="min-w-0">
-                                <span className="block truncate text-[0.8125rem] font-semibold leading-tight text-ink">{s.title}</span>
+                                <span className="block truncate text-[0.8125rem] font-semibold leading-tight text-ink lg:motion-reduce:whitespace-normal">{s.title}</span>
                                 <span className="mt-0.5 block text-xs leading-[1.35] text-muted">{s.text}</span>
                               </span>
                             </li>

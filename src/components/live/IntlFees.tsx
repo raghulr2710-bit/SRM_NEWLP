@@ -15,6 +15,7 @@ import { PgEligibilityCard } from "./PgHighlight";
 import { facultyLabel, plainFeeLabel, splitFeeLabel, splitTitle, type FeeLabels, type LiveCourse, type UgEligibility } from "./LiveCourses";
 import { Heading, KeepYears } from "./parts";
 import { useCenterTab } from "./useCenterTab";
+import { AdmissionCategories } from "./AdmissionCategories";
 import { GlobalPartnerships } from "./GlobalPartnerships";
 import { FEES_TAB_EVENT, feeTabsFor, type FeeTab } from "./feeTabs";
 
@@ -180,11 +181,20 @@ const nriTable = (items: LiveCourse[]): IntlFeeTable => ({
   rows: items.flatMap((c) => (c.feesNri ? [{ group: c.faculty, title: cleanTitle(c.title).replace("*", ""), values: [c.feesNri.withoutHostel, c.feesNri.withHostel] }] : [])),
 });
 
+/** the columns of the full fee table that one tab shows */
+const pickColumns = (t: IntlFeeTable, v: { intro?: string; columns: number[] }): IntlFeeTable => ({
+  ...t,
+  intro: v.intro,
+  columns: v.columns.map((i) => t.columns[i]),
+  rows: t.rows.map((r) => ({ ...r, values: v.columns.map((i) => r.values[i]), subs: r.subs && v.columns.map((i) => r.subs![i] ?? null) })),
+});
+
 export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; items: LiveCourse[]; feeLabels?: FeeLabels }) {
   const tabs = feeTabsFor(data.tabs).map((t) => ({ id: t.id, label: data.tabLabels?.[t.id] ?? t.label }));
   const [tab, setTab] = useState<FeeTab>(tabs[0]?.id ?? "domestic");
   const strip = useCenterTab<HTMLDivElement>(tab);
   const nri = useMemo(() => nriTable(items), [items]);
+  const view = tab === "nri" || tab === "international" || tab === "nepal" ? data.feeTableTabs?.[tab] : undefined;
 
   useEffect(() => {
     const fromHash = () => {
@@ -302,8 +312,9 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
 
           <div id={`fees-panel-${tab}`} role="tabpanel" aria-labelledby={`fees-tab-${tab}`} className="mt-6 rounded-[var(--radius-card)] border border-line bg-white p-4 sm:p-6">
             {tab === "domestic" && <FeeTable items={items} pick={(x) => x.fees} valueHead={feeLabels?.domestic ?? "Fees (INR)"} note="Course-wise eligibility and details are under View details in Programmes." />}
-            {tab === "nri" && <FeeMatrix table={nri} />}
-            {tab === "international" && data.feeTable && (
+            {view && data.feeTable && <FeeMatrix key={tab} table={pickColumns(data.feeTable, view)} />}
+            {tab === "nri" && !view && <FeeMatrix table={nri} />}
+            {tab === "international" && data.feeTable && !view && (
               <FeeMatrix table={data.feeTable} note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined} />
             )}
             {tab === "international" && !data.feeTable && (
@@ -467,6 +478,18 @@ export function EligibilityBlock({ pg, ug, lateral, intl, levels = [], intro }: 
   const noteLine = ug?.text.find((t) => /^Note:/i.test(t)) ?? intl?.applicantNote;
   const regular = ug?.text.filter((t) => t !== noteLine) ?? [];
   const showIntl = Boolean(noteLine || intl?.concessions.payment);
+  const cats = intl?.admissionCategories;
+  if (cats)
+    return (
+      <section id="eligibility" className="scroll-mt-10 bg-white py-12 lg:py-16">
+        <div className="container-x">
+          <Heading eyebrow="Eligibility" Icon={GraduationCap} intro={cats.intro}>
+            {cats.heading}
+          </Heading>
+          <AdmissionCategories items={cats.items} />
+        </div>
+      </section>
+    );
   return (
     <section id="eligibility" className="scroll-mt-10 bg-white py-12 lg:py-16">
       <div className="container-x">

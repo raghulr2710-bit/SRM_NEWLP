@@ -36,6 +36,16 @@ export function KeepYears({ text }: { text: string }) {
   );
 }
 
+/** Text with every ₹ in the site's --rupee-font (Easwari: Playfair's hairline ₹ disappears on normal screens); unchanged where a site sets none. */
+export function Rupee({ text }: { text: string }) {
+  if (!text.includes("₹")) return text;
+  return (
+    <>
+      {text.split(/(₹)/).map((t, i) => (t === "₹" ? <span key={i} style={{ fontFamily: "var(--rupee-font, inherit)" }}>{t}</span> : t))}
+    </>
+  );
+}
+
 export function Heading({ children, intro, eyebrow, Icon, light = false, wide = false, align = "center" }: { children: ReactNode; intro?: ReactNode; eyebrow?: string; Icon?: LucideIcon; light?: boolean; wide?: boolean; align?: "center" | "left" }) {
   return (
     <Reveal className={`mb-8 lg:mb-10 ${align === "left" ? "text-left" : "mx-auto text-center"} ${wide ? "max-w-5xl" : "max-w-3xl"}`}>

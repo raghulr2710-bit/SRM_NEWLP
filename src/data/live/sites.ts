@@ -100,6 +100,7 @@ export const easwariSite: LiveSiteConfig = {
   inst: easwari,
   data: easwariData as unknown as LiveData,
   palette: {
+    rupeeFont: "system-ui, 'Segoe UI', Roboto, Arial, sans-serif",
     brand: "#7a1020",
     brandInk: "#2a0508",
     brandSoft: "#f8ecec",

@@ -29,7 +29,7 @@ import { btn } from "@/components/common/buttons";
 import { PromoVideo } from "../PromoVideo";
 import { LogoMarquee } from "../LiveMotion";
 import { VideoGrid } from "../VideoGrid";
-import { Heading, Pic, PromoHeading, Value, type Img } from "../parts";
+import { Heading, Pic, PromoHeading, Value, type Img, Rupee } from "../parts";
 import type { LiveData } from "../types";
 import { CampusTabs, PartnerLogoTabs, SpotlightCard, TiltCard, TimelineRail, QuoteSlider, WhyScroller } from "./easwari.client";
 import type { SectionProps, SectionSet } from "./types";
@@ -131,7 +131,7 @@ function ProfileCard({ p }: { p: Profile }) {
       {ctc && (
         <div className="relative z-[1] mx-3 -mt-8 flex items-end justify-between gap-2 rounded-2xl bg-gradient-to-br from-brand to-[var(--brand-deep)] px-4 py-3 text-white shadow-[0_14px_28px_-16px_rgba(60,10,20,0.7)]">
           <span className="font-display text-[2rem] font-semibold leading-none tracking-tight text-[var(--hl)]">
-            {ctc.amount}
+            <Rupee text={ctc.amount} />
             {ctc.unit && <span className="ml-1 text-base font-semibold text-white">{ctc.unit}</span>}
           </span>
           <span className="pb-0.5 text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-white/70">CTC</span>
@@ -191,7 +191,7 @@ function EasRecruiters({ live }: SectionProps) {
         <Heading>
           {live.recruiters.heading}
         </Heading>
-        <LogoMarquee logos={logos} />
+        <LogoMarquee logos={logos} staticGrid />
       </div>
     </section>
   );
@@ -320,7 +320,7 @@ export function EasAchievements({ live }: SectionProps) {
             {a.stats.map((s, i) => (
               <Reveal key={s.label} delay={0.06 * i} className="flex flex-col-reverse items-center text-center lg:px-4">
                 <dt className="mt-2 text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-white/75">{s.label}</dt>
-                <dd className="font-display text-[2rem] font-semibold leading-none tracking-tight text-[var(--hl)] sm:text-[2.5rem]">{s.value}</dd>
+                <dd className="font-display text-[2rem] font-semibold leading-none tracking-tight text-[var(--hl)] sm:text-[2.5rem]"><Rupee text={s.value} /></dd>
               </Reveal>
             ))}
           </dl>

@@ -205,13 +205,17 @@ export interface IntlFeeTable {
 
 export interface LiveInternational {
   /** Fee tabs to show (and list in the menu dropdown), in this order. Default: all four. */
-  tabs?: ("domestic" | "nri" | "international" | "hostel" | "scholarships")[];
+  tabs?: ("domestic" | "nri" | "international" | "nepal" | "hostel" | "scholarships")[];
   /** Fee panel tabs without the trailing "Fee Structure" (Domestic / International / Hostel & Mess), in the panel and the header menu */
   shortTabLabels?: boolean;
   /** full tab names that differ on this site (fee panel and header menu), e.g. international: "Foreign Nationals Fee Structure" */
-  tabLabels?: Partial<Record<"domestic" | "nri" | "international" | "hostel" | "scholarships", string>>;
+  tabLabels?: Partial<Record<"domestic" | "nri" | "international" | "nepal" | "hostel" | "scholarships", string>>;
   /** International tab: full fee table instead of the single USD column */
   feeTable?: IntlFeeTable;
+  /** splits feeTable over several fee tabs: the columns (by index) each tab shows */
+  feeTableTabs?: Partial<Record<"nri" | "international" | "nepal", { intro?: string; columns: number[] }>>;
+  /** Eligibility section by applicant category; replaces the UG / PG eligibility cards there */
+  admissionCategories?: { heading: string; intro?: string; items: { title: string; text: string; documents: string[] }[] };
   /** Admission / fee remittance guidelines under the International fee table ("Label: text" lines) */
   guidelines?: { heading: string; items: string[] };
   /** Global Partnerships band above "Why choose …", also listed in the menu dropdown (points verbatim from the client) */

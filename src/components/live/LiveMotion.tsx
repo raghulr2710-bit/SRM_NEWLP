@@ -333,8 +333,32 @@ function MarqueeRow({ logos, reverse, duration }: { logos: Logo[]; reverse?: boo
   );
 }
 
-export function LogoMarquee({ logos }: { logos: Logo[] }) {
+/** `staticGrid`: reduced motion shows all logos as one grid with full rows, instead of wrapping each strip on its own (left single logos in a row). */
+export function LogoMarquee({ logos, staticGrid = false }: { logos: Logo[]; staticGrid?: boolean }) {
   const half = Math.ceil(logos.length / 2);
+  if (staticGrid) {
+    // columns (5–8 on desktop, 3–4 on tablets) that leave the fullest last row
+    const best = (opts: number[]) => opts.reduce((a, c) => ((logos.length % c || c) / c > (logos.length % a || a) / a ? c : a));
+    return (
+      <>
+        <div className="motion-reduce:hidden">
+          <LogoMarquee logos={logos} />
+        </div>
+        <ul
+          className="hidden gap-3 motion-reduce:grid grid-cols-2 sm:grid-cols-[repeat(var(--cols-sm),minmax(0,1fr))] lg:grid-cols-[repeat(var(--cols-lg),minmax(0,1fr))]"
+          style={{ "--cols-sm": best([4, 3]), "--cols-lg": best([7, 8, 6, 5]) } as CSSProperties}
+        >
+          {logos.map((l, i) => (
+            <li key={`${l.name}-${i}`} className="flex h-20 items-center justify-center rounded-[var(--radius-card)] border border-line bg-white px-5">
+              <span className="relative h-full w-full max-w-[7.5rem]">
+                {l.logo && <Image src={l.logo.src} alt={l.logo.alt || l.name} fill sizes="160px" className="object-contain py-4" />}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </>
+    );
+  }
   return (
     <div className="space-y-3">
       <MarqueeRow logos={logos.slice(0, half)} duration={Math.max(half * 3, 30)} />

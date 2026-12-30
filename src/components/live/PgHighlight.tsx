@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowDown, ChevronDown, FileDown, GraduationCap, IndianRupee } from "lucide-react";
-import { KeepYears } from "./parts";
+import { KeepYears, Rupee } from "./parts";
 import { PdfPopupLink } from "./PdfPopup";
 import type { PgHighlightData } from "./types";
 
@@ -43,7 +43,7 @@ export function PgHighlightCard({ data }: { data: PgHighlightData }) {
         <ul className={`mt-3 grid gap-3 ${data.stipends.length > 2 ? "md:grid-cols-3" : "sm:grid-cols-2"}`}>
           {data.stipends.map((s) => (
             <li key={s.amount} className="rounded-xl border border-line px-4 py-3">
-              <p className="font-display text-xl font-semibold tabular-nums text-brand">{s.amount}</p>
+              <p className="font-display text-xl font-semibold tabular-nums text-brand"><Rupee text={s.amount} /></p>
               <p className="font-semibold text-ink">{s.label}</p>
               <p className="mt-0.5">{s.text}</p>
             </li>
