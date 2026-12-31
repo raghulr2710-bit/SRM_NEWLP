@@ -131,7 +131,7 @@ export function LiveLanding({ site, fonts }: { site: LiveSiteConfig; fonts: { cl
       if (!row) levelEligibility.push((row = { label: "", text: c.eligibility, levels: [], degrees: [] }));
       if (!row.levels.includes(c.level)) row.levels.push(c.level);
       // research-level courses (e.g. TRP "M.S (Research) / Ph.D – …") all chip as Ph.D.
-      const degree = c.level === "PhD" ? "Ph.D." : c.title.split(/\s[–-]\s/)[0].split(/\s+/)[0];
+      const degree = c.level === "PhD" ? "Ph.D." : c.title.split(/\s[–-]\s/)[0].split(/\s+/)[0].replace(/^([A-Z]\.[A-Z][a-z]*)$/, "$1."); // "B.E" → "B.E."
       if (degree && !row.degrees.includes(degree)) row.degrees.push(degree);
       row.label = row.levels.map((l) => LEVEL_LABEL[l]).join(" & ");
     }

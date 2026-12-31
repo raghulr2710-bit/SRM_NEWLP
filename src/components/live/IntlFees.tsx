@@ -324,7 +324,7 @@ export function IntlFees({ data, items, feeLabels }: { data: LiveInternational; 
             {view && data.feeTable && <FeeMatrix key={tab} table={pickColumns(data.feeTable, view)} />}
             {tab === "nri" && !view && <FeeMatrix table={nri} />}
             {tab === "international" && data.feeTable && !view && (
-              <FeeMatrix table={data.feeTable} note={c.payment ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined} />
+              <FeeMatrix table={data.feeTable} note={c.payment && !data.guidelines ? `Payment: ${c.payment.replace(/\s+\|\s+/, " | ")}` : undefined} />
             )}
             {tab === "international" && !data.feeTable && (
               <FeeTable
@@ -486,23 +486,12 @@ function LevelCard({ l, index }: { l: LevelEligibility; index: number }) {
 export function EligibilityBlock({ pg, ug, lateral, intl, levels = [], intro }: { pg?: PgHighlightData; ug?: UgEligibility; lateral?: { eligibility: string }; intl?: LiveInternational; levels?: LevelEligibility[]; intro?: string }) {
   const noteLine = ug?.text.find((t) => /^Note:/i.test(t)) ?? intl?.applicantNote;
   const regular = ug?.text.filter((t) => t !== noteLine) ?? [];
-  const showIntl = Boolean(noteLine || intl?.concessions.payment);
   const cats = intl?.admissionCategories;
-  if (cats)
-    return (
-      <section id="eligibility" className="scroll-mt-10 bg-white py-12 lg:py-16">
-        <div className="container-x">
-          <Heading eyebrow="Eligibility" Icon={GraduationCap} intro={cats.intro}>
-            {cats.heading}
-          </Heading>
-          <AdmissionCategories items={cats.items} />
-        </div>
-      </section>
-    );
+  const showIntl = !cats && Boolean(noteLine || intl?.concessions.payment);
   return (
     <section id="eligibility" className="scroll-mt-10 bg-white py-12 lg:py-16">
       <div className="container-x">
-        <Heading eyebrow="Eligibility" Icon={GraduationCap} intro={intro}>
+        <Heading eyebrow="Eligibility" Icon={GraduationCap} intro={cats ? undefined : intro}>
           Eligibility Criteria
         </Heading>
         {!ug && levels.length ? (
@@ -518,6 +507,12 @@ export function EligibilityBlock({ pg, ug, lateral, intl, levels = [], intro }: 
         {!ug && pg && (
           <div className={`mx-auto max-w-5xl ${levels.length ? "mt-6" : ""}`}>
             <PgEligibilityCard data={pg} wide />
+          </div>
+        )}
+        {/* applicant categories with their document lists (TRP) */}
+        {cats && (
+          <div className="mx-auto mt-6 max-w-5xl">
+            <AdmissionCategories items={cats.items} />
           </div>
         )}
         <div className={`grid gap-4 lg:grid-cols-3 ${!ug && !showIntl && !lateral?.eligibility ? "hidden" : !ug && levels.length ? "mt-6" : ""}`}>

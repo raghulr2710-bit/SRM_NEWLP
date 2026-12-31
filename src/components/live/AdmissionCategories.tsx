@@ -1,45 +1,57 @@
-import { ChevronDown, FileText, Globe2, IdCard, Users, type LucideIcon } from "lucide-react";
+"use client";
+
+import { useState } from "react";
+import { ChevronDown, FileText } from "lucide-react";
 import type { LiveInternational } from "./types";
 
-const ICONS: LucideIcon[] = [Globe2, Users, IdCard];
-
 /**
- * Eligibility by applicant category (e.g. Foreign Nationals, NRI / OCI / PIO); the document list opens from a toggle row.
- * Desktop: the cards share their rows (subgrid), so headers, texts and toggles line up. Each card ends with its own
- * toggle panel, so opening one does not leave empty space in the others.
+ * One "Documents Required" toggle; inside, a tab per applicant category (e.g. Foreign Nationals, NRI / OCI / PIO)
+ * with its eligibility text and document list. The tab shows the title up to " & ", the panel shows it in full.
  */
 export function AdmissionCategories({ items }: { items: NonNullable<LiveInternational["admissionCategories"]>["items"] }) {
+  const [active, setActive] = useState(0);
   return (
-    <ul className={`grid gap-5 ${items.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3"} lg:grid-rows-[auto_auto_auto] lg:gap-y-0`}>
-      {items.map((c, i) => {
-        const Icon = ICONS[i % ICONS.length];
-        return (
-          <li key={c.title} className="grid min-w-0 lg:row-span-3 lg:grid-rows-subgrid">
-            <div className="flex items-center gap-3.5 rounded-t-2xl bg-brand px-5 py-4 text-white">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[var(--hl)] text-brand-ink">
-                <Icon aria-hidden="true" className="h-5 w-5" />
-              </span>
-              <h3 className="font-display text-lg font-semibold leading-snug">{c.title}</h3>
-            </div>
-            <p className="border-x border-line bg-white p-5 text-sm leading-relaxed text-ink/85">{c.text}</p>
-            <details className="group self-start overflow-hidden rounded-b-2xl border border-line bg-white">
-              <summary className="flex min-h-14 cursor-pointer list-none items-center gap-2.5 bg-brand-soft/60 px-5 py-3 text-sm font-bold text-brand transition-colors hover:bg-brand-soft focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand [&::-webkit-details-marker]:hidden">
-                <FileText aria-hidden="true" className="h-4 w-4 shrink-0" />
-                <span className="flex-1">Documents Required</span>
-                <ChevronDown aria-hidden="true" className="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" />
-              </summary>
-              <ul className="space-y-2.5 border-t border-line p-5 text-sm leading-relaxed text-ink/85">
-                {c.documents.map((t) => (
-                  <li key={t} className="flex gap-2.5">
-                    <span aria-hidden="true" className="mt-[0.5rem] h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--hl-deep)]" />
-                    <span>{t}</span>
-                  </li>
-                ))}
-              </ul>
-            </details>
-          </li>
-        );
-      })}
-    </ul>
+    <details className="group overflow-hidden rounded-[var(--radius-card)] border border-line bg-white">
+      <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 bg-brand-soft/60 px-5 py-3 font-display text-lg text-brand transition-colors hover:bg-brand-soft focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand [&::-webkit-details-marker]:hidden">
+        <FileText aria-hidden="true" className="h-5 w-5 shrink-0" />
+        <span className="flex-1">Documents Required</span>
+        <ChevronDown aria-hidden="true" className="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" />
+      </summary>
+      <div className="border-t border-line p-4 sm:p-5">
+        <div role="tablist" aria-label="Admission categories" className="grid grid-cols-2 gap-1 rounded-xl bg-surface-alt p-1 sm:inline-grid">
+          {items.map((c, i) => {
+            const on = i === active;
+            return (
+              <button
+                key={c.title}
+                id={`docs-tab-${i}`}
+                type="button"
+                role="tab"
+                aria-selected={on}
+                aria-controls={`docs-panel-${i}`}
+                onClick={() => setActive(i)}
+                className={`min-h-11 rounded-lg px-3 py-2 text-sm font-semibold leading-snug transition-colors focus-visible:outline-2 focus-visible:outline-brand sm:px-6 ${on ? "bg-brand text-white" : "text-ink hover:bg-white"}`}
+              >
+                {c.title.split(" & ")[0]}
+              </button>
+            );
+          })}
+        </div>
+        {items.map((c, i) => (
+          <div key={c.title} id={`docs-panel-${i}`} role="tabpanel" aria-labelledby={`docs-tab-${i}`} hidden={i !== active} className="pt-5">
+            <h3 className="font-semibold leading-snug text-brand">{c.title}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-ink/85">{c.text}</p>
+            <ul className="mt-4 gap-x-8 border-t border-line pt-4 text-sm leading-relaxed text-ink/85 md:columns-2">
+              {c.documents.map((t) => (
+                <li key={t} className="flex break-inside-avoid gap-2.5 pb-2.5">
+                  <span aria-hidden="true" className="mt-[0.5rem] h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--hl-deep)]" />
+                  <span>{t}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </details>
   );
 }

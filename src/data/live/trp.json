@@ -124,7 +124,7 @@
         "faculty": "UNDERGRADUATE",
         "section": null,
         "title": "B.E Civil Engineering",
-        "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
+        "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
@@ -155,7 +155,7 @@
         "faculty": "UNDERGRADUATE",
         "section": null,
         "title": "B.E Computer Science and Engineering",
-        "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
+        "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
@@ -186,7 +186,7 @@
         "faculty": "UNDERGRADUATE",
         "section": null,
         "title": "B.E Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
-        "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
+        "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
@@ -217,7 +217,7 @@
         "faculty": "UNDERGRADUATE",
         "section": null,
         "title": "B.E Electrical and Electronics Engineering",
-        "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
+        "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
@@ -248,7 +248,7 @@
         "faculty": "UNDERGRADUATE",
         "section": null,
         "title": "B.E Electronics and Communication Engineering",
-        "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
+        "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
@@ -282,7 +282,7 @@
         "faculty": "UNDERGRADUATE",
         "section": null,
         "title": "B.E Mechanical Engineering",
-        "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
+        "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
@@ -313,7 +313,7 @@
         "faculty": "UNDERGRADUATE",
         "section": null,
         "title": "B.Tech Artificial Intelligence and Data Science",
-        "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
+        "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
@@ -344,7 +344,7 @@
         "faculty": "UNDERGRADUATE",
         "section": null,
         "title": "B.Tech Information Technology",
-        "eligibility": "As per AICTE & Govt. of Tamil Nadu, Anna University, A Pass in Higher Secondary Examinations of (10+2) Curriculum with Mathematics, Physics and Chemistry is required.",
+        "eligibility": "As per AICTE, Government of Tamil Nadu and Anna University norms, a pass in the Higher Secondary Examination (10+2) with Mathematics, Physics and Chemistry is required.",
         "lateralEntry": true,
         "partTime": false,
         "level": "UG",
@@ -552,7 +552,7 @@
       "note": "For full-time M.E. programmes, subject to the approved college stipend policy and applicable AICTE conditions, where relevant.",
       "eligibility": {
         "heading": "Postgraduate eligibility – M.E.",
-        "text": "Candidates must have passed a recognised B.E./B.Tech. degree or an equivalent qualification in the relevant discipline with at least 50% marks in the qualifying degree examination (45% for eligible BC, BCM, MBC, SC, SCA and ST candidates belonging to Tamil Nadu), as per Anna University, AICTE and applicable Government of Tamil Nadu norms."
+        "text": "Candidates must have passed a recognised B.E./B.Tech. degree or equivalent in the relevant discipline, with a minimum of 50% aggregate marks (45% for eligible BC, BCM, MBC, SC, SCA and ST candidates belonging to Tamil Nadu), as per the applicable norms of Anna University, AICTE and the Directorate of Technical Education (DoTE)."
       }
     }
   },
@@ -901,6 +901,78 @@
           "width": 227,
           "height": 70
         }
+      },
+      {
+        "name": "Goldman Sachs",
+        "logo": {
+          "src": "/assets/trp/recruiters/goldman-sachs.png",
+          "alt": "Goldman Sachs",
+          "width": 256,
+          "height": 92
+        }
+      },
+      {
+        "name": "Caterpillar",
+        "logo": {
+          "src": "/assets/trp/recruiters/caterpillar.png",
+          "alt": "Caterpillar",
+          "width": 256,
+          "height": 92
+        }
+      },
+      {
+        "name": "Juspay",
+        "logo": {
+          "src": "/assets/trp/recruiters/juspay.png",
+          "alt": "Juspay",
+          "width": 256,
+          "height": 92
+        }
+      },
+      {
+        "name": "Mr. Cooper / Rocket",
+        "logo": {
+          "src": "/assets/trp/recruiters/mr-cooper-rocket.jpg",
+          "alt": "Mr. Cooper / Rocket",
+          "width": 500,
+          "height": 180
+        }
+      },
+      {
+        "name": "Accenture",
+        "logo": {
+          "src": "/assets/trp/recruiters/accenture.png",
+          "alt": "Accenture",
+          "width": 256,
+          "height": 92
+        }
+      },
+      {
+        "name": "Prodapt",
+        "logo": {
+          "src": "/assets/trp/recruiters/prodapt.png",
+          "alt": "Prodapt",
+          "width": 256,
+          "height": 92
+        }
+      },
+      {
+        "name": "KONE",
+        "logo": {
+          "src": "/assets/trp/recruiters/kone.png",
+          "alt": "KONE",
+          "width": 256,
+          "height": 92
+        }
+      },
+      {
+        "name": "L&T Infotech",
+        "logo": {
+          "src": "/assets/trp/recruiters/lt-infotech.jpg",
+          "alt": "L&T Infotech",
+          "width": 200,
+          "height": 72
+        }
       }
     ]
   },
@@ -1206,7 +1278,8 @@
     "30 Dec 2026 'SRM TRP - Landing page corrections.docx': Eligibility section = international.admissionCategories (replaces UG / PG cards and the M.E. eligibility block); M.E. PDF download removed (driveId was 1Zt2znXRfXAzNXPozzltkioakpv4R0-jg); separate fee tabs NRI / OCI / PIO, Foreign Nationals, Nepal / Bhutan; registration fee also 180 USD; office phone 0431-2258980 / 2258990.",
     "30 Dec 2026: 0431-2258980 removed, then added back on request. Documents Required is a toggle in each Eligibility card.",
     "30 Dec 2026 'SRM TRP - Landing page corrections (2).docx': fee tabs show duration, INR and USD (NRI / OCI / PIO) and full-course packages; Nepal & Bhutan PG = ₹1,00,000 a year, ₹2,00,000 for the course; Eligibility = two categories (NRI / OCI / PIO in one card).",
-    "30 Dec 2026 client message: documents added – Citizenship Card, Required Mark Sheet (Original) for Foreign Nationals; Valid Visa / PIO Card / OCI Card (replaces 'Copy of the valid Visa and PIO or OCI card of the candidate') and Required Mark Sheet (Original) for NRI / OCI / PIO. Registration fee: ₹18,000 (INR)."
+    "30 Dec 2026 client message: documents added – Citizenship Card, Required Mark Sheet (Original) for Foreign Nationals; Valid Visa / PIO Card / OCI Card (replaces 'Copy of the valid Visa and PIO or OCI card of the candidate') and Required Mark Sheet (Original) for NRI / OCI / PIO. Registration fee: ₹18,000 (INR).",
+    "31 Dec 2026 client document 'Landing page corrections (4)': one combined fee table (EEC columns) instead of the NRI / Foreign Nationals / Nepal tabs; UG and PG & Ph.D. eligibility cards + M.E. eligibility in the EEC format above the admission categories (documents kept); guidelines from EEC; 8 recruiter logos; why card 'International Internship opportunities'. MCA is in the client's EEC screenshot but not offered at TRP, so it is not listed."
   ],
   "steps": {
     "heading": "Your admission, step by step",
@@ -1600,215 +1673,256 @@
   },
   "international": {
     "tabs": [
-      "nri",
       "international",
-      "nepal",
       "hostel",
       "scholarships"
     ],
     "feeTable": {
+      "intro": "NRI / OCI & Foreign Nationals Fee Structure",
       "columns": [
         {
-          "label": "Annual Fee",
-          "sub": "INR"
+          "label": "Foreign Nationals annual fee (INR)"
         },
         {
-          "label": "Annual Fee",
-          "sub": "USD"
+          "label": "Foreign Nationals full programme fee (INR)"
         },
         {
-          "label": "Annual Fee + Hostel",
-          "sub": "INR"
+          "label": "Foreign Nationals annual fee (USD)"
         },
         {
-          "label": "Annual Fee + Hostel",
-          "sub": "USD"
+          "label": "Foreign Nationals full programme fee (USD)"
         },
         {
-          "label": "Annual package",
-          "sub": "USD, incl. hostel/mess"
+          "label": "NRI / OCI annual fee without hostel (USD)"
         },
         {
-          "label": "Full-course package",
-          "sub": "USD"
-        },
-        {
-          "label": "Annual package",
-          "sub": "INR, incl. hostel/mess"
-        },
-        {
-          "label": "Full-course package",
-          "sub": "INR"
+          "label": "NRI / OCI annual fee with hostel (USD)"
         }
       ],
       "rows": [
         {
           "group": "UNDERGRADUATE",
-          "title": "B.E Civil Engineering",
-          "duration": "4",
+          "title": "B.E. Civil Engineering",
           "values": [
             "₹1,50,000",
-            "$1,650",
-            "₹2,50,000",
-            "$2,750",
+            "₹6,00,000",
             "$1,650",
             "$6,600",
-            "₹1,50,000",
-            "₹6,00,000"
+            "$1,650",
+            "$2,750"
+          ],
+          "subs": [
+            null,
+            "4 years",
+            null,
+            "4 years",
+            null,
+            null
           ]
         },
         {
           "group": "UNDERGRADUATE",
-          "title": "B.E Computer Science and Engineering",
-          "duration": "4",
+          "title": "B.E. Computer Science and Engineering",
           "values": [
-            "₹2,05,000",
-            "$2,300",
-            "₹3,05,000",
-            "$3,400",
+            "₹2,00,000",
+            "₹8,00,000",
             "$2,200",
             "$8,800",
-            "₹2,00,000",
-            "₹8,00,000"
+            "$2,300",
+            "$3,400"
+          ],
+          "subs": [
+            null,
+            "4 years",
+            null,
+            "4 years",
+            null,
+            null
           ]
         },
         {
           "group": "UNDERGRADUATE",
-          "title": "B.E Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
-          "duration": "4",
+          "title": "B.E. CSE (Artificial Intelligence and Machine Learning)",
           "values": [
-            "₹2,05,000",
-            "$2,300",
-            "₹3,05,000",
-            "$3,400",
+            "₹2,00,000",
+            "₹8,00,000",
             "$2,200",
             "$8,800",
-            "₹2,00,000",
-            "₹8,00,000"
+            "$2,300",
+            "$3,400"
+          ],
+          "subs": [
+            null,
+            "4 years",
+            null,
+            "4 years",
+            null,
+            null
           ]
         },
         {
           "group": "UNDERGRADUATE",
-          "title": "B.E Electronics and Communication Engineering",
-          "duration": "4",
+          "title": "B.E. Electronics and Communication Engineering",
           "values": [
-            "₹2,05,000",
-            "$2,300",
-            "₹3,05,000",
-            "$3,400",
+            "₹1,75,000",
+            "₹7,00,000",
             "$1,950",
             "$7,800",
-            "₹1,75,000",
-            "₹7,00,000"
-          ]
-        },
-        {
-          "group": "UNDERGRADUATE",
-          "title": "B.E Electrical and Electronics Engineering",
-          "duration": "4",
-          "values": [
-            "₹1,50,000",
-            "$1,650",
-            "₹2,50,000",
-            "$2,750",
-            "$1,650",
-            "$6,600",
-            "₹1,50,000",
-            "₹6,00,000"
-          ]
-        },
-        {
-          "group": "UNDERGRADUATE",
-          "title": "B.E Mechanical Engineering",
-          "duration": "4",
-          "values": [
-            "₹1,50,000",
-            "$1,650",
-            "₹2,50,000",
-            "$2,750",
-            "$1,650",
-            "$6,600",
-            "₹1,50,000",
-            "₹6,00,000"
-          ]
-        },
-        {
-          "group": "UNDERGRADUATE",
-          "title": "B.Tech Artificial Intelligence and Data Science",
-          "duration": "4",
-          "values": [
-            "₹2,05,000",
             "$2,300",
-            "₹3,05,000",
-            "$3,400",
+            "$3,400"
+          ],
+          "subs": [
+            null,
+            "4 years",
+            null,
+            "4 years",
+            null,
+            null
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E. Electrical and Electronics Engineering",
+          "values": [
+            "₹1,50,000",
+            "₹6,00,000",
+            "$1,650",
+            "$6,600",
+            "$1,650",
+            "$2,750"
+          ],
+          "subs": [
+            null,
+            "4 years",
+            null,
+            "4 years",
+            null,
+            null
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.E. Mechanical Engineering",
+          "values": [
+            "₹1,50,000",
+            "₹6,00,000",
+            "$1,650",
+            "$6,600",
+            "$1,650",
+            "$2,750"
+          ],
+          "subs": [
+            null,
+            "4 years",
+            null,
+            "4 years",
+            null,
+            null
+          ]
+        },
+        {
+          "group": "UNDERGRADUATE",
+          "title": "B.Tech. Artificial Intelligence and Data Science",
+          "values": [
+            "₹2,00,000",
+            "₹8,00,000",
             "$2,200",
             "$8,800",
-            "₹2,00,000",
-            "₹8,00,000"
+            "$2,300",
+            "$3,400"
+          ],
+          "subs": [
+            null,
+            "4 years",
+            null,
+            "4 years",
+            null,
+            null
           ]
         },
         {
           "group": "UNDERGRADUATE",
-          "title": "B.Tech Information Technology",
-          "duration": "4",
+          "title": "B.Tech. Information Technology",
           "values": [
-            "₹2,05,000",
-            "$2,300",
-            "₹3,05,000",
-            "$3,400",
+            "₹1,75,000",
+            "₹7,00,000",
             "$1,950",
             "$7,800",
-            "₹1,75,000",
-            "₹7,00,000"
+            "$2,300",
+            "$3,400"
+          ],
+          "subs": [
+            null,
+            "4 years",
+            null,
+            "4 years",
+            null,
+            null
           ]
         },
         {
           "group": "POSTGRADUATE",
-          "title": "M.E Thermal Engineering",
-          "duration": "2",
+          "title": "M.E. – Thermal",
           "values": [
             "₹1,00,000",
-            "$1,100",
             "₹2,00,000",
-            "$2,200",
             "$1,100",
             "$2,200",
-            "₹1,00,000",
-            "₹2,00,000"
+            "$1,100",
+            "$2,200"
+          ],
+          "subs": [
+            null,
+            "2 years",
+            null,
+            "2 years",
+            null,
+            null
           ]
         },
         {
           "group": "POSTGRADUATE",
-          "title": "M.E VLSI Design",
-          "duration": "2",
+          "title": "M.E. – VLSI Design",
           "values": [
             "₹1,00,000",
-            "$1,100",
             "₹2,00,000",
-            "$2,200",
             "$1,100",
             "$2,200",
-            "₹1,00,000",
-            "₹2,00,000"
+            "$1,100",
+            "$2,200"
+          ],
+          "subs": [
+            null,
+            "2 years",
+            null,
+            "2 years",
+            null,
+            null
           ]
         },
         {
           "group": "POSTGRADUATE",
           "title": "MBA – Master of Business Administration",
-          "duration": "2",
           "values": [
-            "₹95,000",
-            "$1,050",
-            "₹1,95,000",
-            "$2,150",
+            "₹1,00,000",
+            "₹2,00,000",
             "$1,100",
             "$2,200",
-            "₹1,00,000",
-            "₹2,00,000"
+            "$1,050",
+            "$2,150"
+          ],
+          "subs": [
+            null,
+            "2 years",
+            null,
+            "2 years",
+            null,
+            null
           ]
         }
       ],
       "notes": [
+        "Note: All the fees mentioned above are after scholarship.",
         "Registration fee (one time): ₹18,000 (INR), (or) 180 USD for NRI/OCI/PIO, Foreign National, Nepal and Bhutan students."
       ]
     },
@@ -1829,7 +1943,7 @@
       "75% Economic Scholarship for international students (SAARC / Africa)",
       "40% Chairman – Merit Scholarship for NRI / OCI / PIO students",
       "NAAC ‘A+’ Grade, autonomous and affiliated to Anna University",
-      "India–Malaysia International Internship Program"
+      "International Internship opportunities"
     ],
     "photo": {
       "src": "/assets/trp/events/international-internship-parliament-malaysia.webp",
@@ -1975,34 +2089,18 @@
       ]
     },
     "tabLabels": {
-      "nri": "NRI / OCI / PIO",
-      "international": "Foreign Nationals",
-      "nepal": "Nepal / Bhutan"
+      "international": "NRI / OCI & Foreign Nationals Fee Structure"
     },
-    "feeTableTabs": {
-      "nri": {
-        "intro": "NRI / OCI / PIO: after applicable 40% merit scholarship (eligible students)",
-        "columns": [
-          0,
-          1,
-          2,
-          3
-        ]
-      },
-      "international": {
-        "intro": "Annual Fee for Foreign Nationals (USD)",
-        "columns": [
-          4,
-          5
-        ]
-      },
-      "nepal": {
-        "intro": "Annual Fee for Nepal and Bhutan Students (INR)",
-        "columns": [
-          6,
-          7
-        ]
-      }
-    }
+    "guidelines": {
+      "heading": "Guidelines for NRI/OCI, Foreign National and Other Eligible Students",
+      "items": [
+        "Fee Remittance – NRI/OCI Students: NRI and OCI students are permitted to remit their tuition fees either in US Dollars (USD) or Indian Rupees (INR).",
+        "Students from Nepal and Bhutan: Students holding Nepalese or Bhutanese nationality may remit their fees either in Indian Rupees (INR) or US Dollars (USD). Submission of a valid citizenship card is mandatory.",
+        "Students from Other Foreign Countries: Students holding the nationality of countries other than India, Nepal and Bhutan must remit their fees exclusively in US Dollars (USD). Registration on the Study in India (SII) Portal is compulsory for visa processing and issuance of the Confirmed Admission Letter (CAL).",
+        "Determination of Nationality: A student's nationality shall be determined based on the details furnished in their valid passport or citizenship card, as applicable.",
+        "Indian Citizens Residing Abroad: Indian citizens residing outside India shall not be classified as Foreign Nationals, irrespective of their country of residence. Their admission category (NRI or Domestic) shall be determined based on the country in which they completed their qualifying examination."
+      ]
+    },
+    "shortTabLabels": true
   }
 }
